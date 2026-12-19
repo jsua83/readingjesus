@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>예수님을 읽다, 예수님을 살다 · Reading Jesus 165 · 에스겔 33~36장</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+            font-size: 20px; 
+            line-height: 1.9;
+            color: #222222;
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* --- 1. 상단 타이틀 섹션 --- */
+        .header-section {
+            text-align: center;
+            background-color: #1a365d;
+            color: #ffffff;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(26, 54, 93, 0.2);
+        }
+        .header-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 15px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 15px;
+        }
+        .header-section .sub-title {
+            font-size: 22px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin: 8px 0;
+        }
+
+        /* --- 공통 박스 디자인 --- */
+        .confession-box {
+            background-color: #fef8ec;
+            border: 2px solid #f6e0b5;
+            border-left: 8px solid #d69e2e;
+            padding: 20px 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .confession-title {
+            font-weight: 800;
+            color: #975a16;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-decoration: underline;
+            text-underline-position: under;
+        }
+        
+        .lords-prayer-box {
+            background-color: #ebf8ff;
+            border: 2px solid #bee3f8;
+            border-left: 8px solid #3182ce;
+        }
+        .lords-prayer-box .confession-title {
+            color: #2b6cb0;
+        }
+
+        /* --- 2. 찬송가 섹션 --- */
+        .hymn-section {
+            text-align: center;
+            margin: 50px 0;
+            background-color: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .hymn-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .hymn-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 3. 5가지 포인트 섹션 --- */
+        .points-wrapper {
+            background-color: #f0fdf4;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            border: 1px solid #bbf7d0;
+        }
+        .points-main-title {
+            color: #166534;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #86efac;
+            padding-bottom: 15px;
+        }
+        
+        .point-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 6px solid #22c55e;
+            font-size: 20px;
+        }
+        .point-title {
+            display: block;
+            font-weight: 800;
+            color: #15803d;
+            font-size: 22px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0fdf4;
+        }
+        .quote {
+            background-color: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 10px 15px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* --- 도입 문구 --- */
+        .intro-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #2b6cb0;
+            margin: 50px 0;
+            background-color: #ebf8ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* --- 4. 성경 본문 섹션 --- */
+        .bible-section {
+            margin-top: 60px;
+        }
+        .bible-main-title {
+            color: #2c5282;
+            font-size: 28px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chapter-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #c53030;
+            margin: 50px 0 20px 0;
+            background-color: #fff5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 6px solid #c53030;
+        }
+        .verse {
+            margin-bottom: 12px;
+            font-size: 22px; 
+            text-align: justify;
+        }
+        .verse-num {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-weight: bold;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .amen-text {
+            text-align: right;
+            font-weight: 800;
+            font-size: 24px;
+            color: #e53e3e;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #e2e8f0;
+        }
+
+        /* --- 5. 마무리 및 푸터 --- */
+        .closing-words {
+            text-align: center;
+            margin: 60px 0 40px 0;
+            padding: 40px 30px;
+            background-color: #2d3748;
+            color: #f7fafc;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .closing-highlight {
+            color: #ecc94b;
+            font-size: 26px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #718096;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; }
+            .header-section h1 { font-size: 24px; }
+            .header-section .sub-title { font-size: 18px; }
+            .points-main-title { font-size: 22px; }
+            .point-title { font-size: 20px; }
+            .verse { font-size: 20px; }
+        }
+    
+        .header-section .series { font-size: 18px; color: #fbd38d; letter-spacing: 2px; font-weight: 700; margin: 0 0 6px 0; }
+        .hymn-pick { text-align:left; background:#fff; border:1px dashed #a0aec0; border-radius:10px; padding:15px 20px; margin:15px auto 0; max-width:560px; font-size:18px; }
+        .hymn-pick b { color:#2b6cb0; }
+        .hymn-placeholder { margin:15px auto 0; max-width:560px; height:180px; border:2px dashed #cbd5e0; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#a0aec0; font-size:18px; background:#fff; }
+        .help-box { background:#fffaf0; border:2px solid #fbd38d; border-left:8px solid #dd6b20; border-radius:12px; padding:25px 25px; margin:40px 0; }
+        .help-title { font-size:24px; font-weight:800; color:#c05621; margin-bottom:15px; }
+        .help-box p { margin:0 0 16px 0; font-size:21px; text-align:justify; }
+        .help-box p { line-height:1.9; text-align:left; word-break:keep-all; }
+        .help-box .hl { font-weight:800; color:#1a202c; background:linear-gradient(transparent 58%, #fde68a 58%); padding:0 2px; }
+        .help-box .hl-key { font-weight:800; color:#c53030; background:linear-gradient(transparent 58%, #fed7d7 58%); padding:0 2px; }
+        .read-tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+        .rt { font-size:17px; padding:5px 12px; border-radius:20px; background:#fff; border:1px solid #fbd38d; color:#4a5568; }
+        .rt b { margin-right:4px; }
+        .rt.basic b { color:#2b6cb0; }
+        .rt.core { background:#fff5f5; border-color:#feb2b2; }
+        .rt.core b { color:#c53030; }
+        .help-theme { font-size:23px; font-weight:800; color:#1a202c; margin:4px 0 14px; padding-left:12px; border-left:5px solid #dd6b20; line-height:1.5; }
+        .src-note { font-size:15px; color:#718096; text-align:right; margin-top:5px; }
+        .listen-btn { display:inline-block; margin-left:10px; padding:2px 14px; font-size:16px; border-radius:20px; border:1px solid #3182ce; background:#ebf8ff; color:#2b6cb0; cursor:pointer; vertical-align:middle; }
+        .listen-btn.on { background:#3182ce; color:#fff; }
+        .nav-row { display:flex; justify-content:space-between; gap:10px; margin:30px 0 10px; flex-wrap:wrap; }
+        .nav-row a { flex:1; text-align:center; padding:12px; border-radius:10px; background:#edf2f7; color:#1a365d; text-decoration:none; font-weight:700; font-size:18px; }
+        .home-btn { position:fixed; right:16px; bottom:18px; z-index:50; background:#1a365d; color:#fff; text-decoration:none; font-weight:800; font-size:18px; padding:12px 20px; border-radius:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+        .font-ctrl { position:fixed; left:16px; bottom:18px; z-index:50; display:flex; align-items:center; gap:4px; background:#fff; border:1px solid #cbd5e0; border-radius:30px; padding:4px; box-shadow:0 4px 12px rgba(0,0,0,0.18); font-family:inherit; }
+        .font-ctrl button { border:none; background:#edf2f7; color:#1a365d; font-weight:800; font-size:18px; width:48px; height:40px; border-radius:22px; cursor:pointer; font-family:inherit; }
+        .font-ctrl button small { font-size:14px; margin-left:1px; }
+        .font-ctrl span { font-size:13px; color:#4a5568; min-width:40px; text-align:center; }
+        .home-btn:hover { background:#2b6cb0; }
+        body { padding-bottom:70px; }
+        .slides { display:grid; grid-template-columns:1fr; gap:18px; }
+        .slide { border-radius:10px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.12); background:#fff; position:relative; cursor:zoom-in; }
+        .slide img { width:100%; display:block; }
+        .slide .no { position:absolute; top:8px; right:10px; background:rgba(26,54,93,0.85); color:#fff; font-size:14px; padding:2px 10px; border-radius:12px; }
+        .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:99; align-items:center; justify-content:center; flex-direction:column; }
+        .lightbox.show { display:flex; }
+        .lightbox img { max-width:100vw; max-height:85vh; }
+        .lightbox .bar { color:#fff; margin-top:12px; font-size:18px; display:flex; gap:20px; align-items:center; }
+        .lightbox button { font-size:20px; padding:8px 18px; border-radius:8px; border:none; background:#e2e8f0; cursor:pointer; }
+        .sheet-head { background:#ea580c; color:#fff; font-weight:800; font-size:22px; padding:8px 15px; border-radius:6px; margin:35px 0 15px; }
+        .sheet-item { font-size:21px; margin:0 0 18px 0; line-height:2.1; }
+        .blank { display:inline-block; min-width:90px; border-bottom:2px solid #1a365d; text-align:center; color:transparent; cursor:pointer; padding:0 6px; border-radius:4px; background:#f7fafc; }
+        .blank.open { color:#c53030; font-weight:800; background:#fff5f5; }
+        .think { background:#ebf8ff; border-left:8px solid #2b6cb0; border-radius:10px; padding:18px 20px; color:#1e40af; font-weight:700; font-size:21px; margin:25px 0; }
+        .think .t { color:#c53030; font-size:22px; margin-bottom:8px; }
+        .memo { width:100%; box-sizing:border-box; min-height:90px; font-size:18px; padding:10px; border:1px solid #cbd5e0; border-radius:8px; font-family:inherit; margin:6px 0 4px; }
+        .memo-note { font-size:14px; color:#a0aec0; }
+        .week-card { border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin:20px 0; }
+        .week-card h3 { margin:0 0 12px; color:#1a365d; font-size:22px; }
+        .week-card a { display:block; padding:10px 14px; margin:6px 0; border-radius:8px; background:#f7fafc; color:#2d3748; text-decoration:none; font-size:19px; }
+        .week-card a.rj { background:#ebf8ff; font-weight:700; }
+        .week-card a.lj { background:#fff7ed; font-weight:700; }
+        .intro-card { background:#f7fafc; }
+        .intro-head { font-size:20px; font-weight:800; color:#1a365d; margin-bottom:10px; word-break:keep-all; line-height:1.5; }
+        .week-card summary { font-size:21px; font-weight:800; color:#1a365d; cursor:pointer; padding:4px 0; }
+        .week-card[open] summary { margin-bottom:10px; }
+        .week-card a.off { color:#a0aec0; font-weight:400; }
+        .week-card a.off small { font-size:14px; }
+        .week-card a.vid { background:#fff5f5; color:#9b2c2c; font-weight:700; border:1px solid #fed7d7; }
+        .vid-ic { display:inline-block; background:#e53e3e; color:#fff; border-radius:6px; font-size:13px; padding:1px 7px; margin-right:4px; vertical-align:middle; }
+
+        /* ===== 화면 크기 자동 맞춤 (휴대폰 · 태블릿 · PC) ===== */
+        html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+        img { max-width:100%; height:auto; }
+        .verse, .help-box p, .sheet-item, .closing-words, .intro-text, .help-title, .help-theme, .hymn-pick, .think { word-break:keep-all; overflow-wrap:break-word; }
+        .verse { text-align:left; padding-left:44px; text-indent:-44px; }
+        .verse-num { text-indent:0; }
+        /* 휴대폰 (세로) */
+        @media (max-width: 600px) {
+            body { padding:0; font-size:18px; }
+            .container { border-radius:0; box-shadow:none; padding:18px 14px 30px; }
+            .header-section { padding:26px 14px; border-radius:12px; }
+            .header-section h1 { font-size:23px; }
+            .chapter-title { font-size:22px; }
+            .verse { font-size:19px; line-height:1.85; }
+            .help-box { padding:18px 16px; margin:28px 0; border-left-width:6px; }
+            .help-title { font-size:21px; }
+            .help-box p { font-size:19px; }
+            .sheet-item, .think { font-size:19px; }
+            .sheet-head { font-size:20px; }
+            .home-btn { font-size:16px; padding:10px 16px; right:12px; bottom:14px; }
+        }
+        /* 작은 휴대폰 */
+        @media (max-width: 360px) {
+            .verse, .help-box p, .sheet-item { font-size:18px; }
+            .header-section h1 { font-size:21px; }
+        }
+        /* 태블릿 (갤럭시탭 · 아이패드) */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body { padding:20px 16px; }
+            .container { max-width:none; padding:36px 40px; }
+            .verse { font-size:23px; line-height:1.95; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+        /* PC · 태블릿 가로 */
+        @media (min-width: 1025px) {
+            .container { max-width:960px; padding:44px 56px; }
+            .verse { font-size:23px; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <p class="series">READING JESUS 165</p>
+        <h1>예수님을 읽다, 예수님을 살다</h1>
+        <p class="sub-title">찬송가 570장 주는 나를 기르시는 목자</p>
+        <p class="sub-title">에스겔 33~36장</p>
+    </div>
+
+    <div class="confession-box">
+        <div class="confession-title">사도신경</div>
+        나는 전능하신 아버지 하나님, 천지의 창조주를 믿습니다.<br>
+        나는 그의 유일하신 아들, 우리 주 예수 그리스도를 믿습니다.<br>
+        그는 성령으로 잉태되어 동정녀 마리아에게서 나시고,<br>
+        본디오 빌라도에게 고난을 받아 십자가에 못 박혀 죽으시고,<br>
+        장사된 지 사흘만에 죽은 자 가운데서 다시 살아나셨으며,<br>
+        하늘에 오르시어 전능하신 아버지 하나님 우편에 앉아 계시다가,<br>
+        거기로 부터 살아있는 자와 죽은 자를 심판하러 오십니다.<br>
+        나는 성령을 믿으며, 거룩한 공교회와 성도의 교제와<br>
+        죄를 용서 받는 것과 몸의 부활과 영생을 믿습니다. 아멘.
+    </div>
+
+    <div class="hymn-section">
+        <div class="hymn-title">찬송가 570장 주는 나를 기르시는 목자</div>
+        <img class="hymn-image" src="img/hymn/570.jpg" alt="찬송가 570장 악보" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.outerHTML='<div class=&quot;hymn-placeholder&quot;>🎼 악보 이미지 자리</div>'}">
+        <img class="hymn-image" src="img/hymn/570-2.jpg" alt="찬송가 570장 악보 2" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+        <img class="hymn-image" src="img/hymn/570-3.jpg" alt="찬송가 570장 악보 3" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+    </div>
+
+    <div class="help-box">
+        <div class="help-title">오늘의 말씀, 에스겔 33~36장을 읽기에 도움을 주는 말씀</div>
+        <div class="read-tags"><span class="rt basic"><b>기본읽기</b> 에스겔 33~36장</span><span class="rt core"><b>핵심읽기</b> 에스겔 34장, 36장</span></div>
+        <div class="help-theme">내가 친히 내 양의 목자가 되어</div>
+
+        <p>하나님은 에스겔을 다시 파수꾼으로 세우십니다. <strong class="hl-key">인자야 내가 너를 이스라엘 족속의 파수꾼으로 삼음이 이와 같으니라</strong> 그리고 하나님의 마음을 전하게 하십니다. <strong class="hl-key">나는 악인이 죽는 것을 기뻐하지 아니하고 악인이 그의 길에서 돌이켜 떠나 사는 것을 기뻐하노라 이스라엘 족속아 돌이키고 돌이키라</strong></p>
+        <p>마침내 예루살렘 함락 소식이 포로들에게 전해집니다. 그러나 백성은 말씀을 들어도 행하지 않았습니다. <strong class="hl-key">이는 그 입으로는 사랑을 나타내어도 마음으로는 이익을 따름이라</strong> 지도자들은 양 떼를 먹이지 않고 자기만 먹는 목자들이었습니다. <strong class="hl-key">자기만 먹는 이스라엘 목자들은 화 있을진저</strong></p>
+        <p>하나님은 친히 목자가 되겠다고 약속하십니다. <strong class="hl-key">내가 친히 내 양의 목자가 되어 그것들을 누워 있게 할지라</strong> <strong class="hl-key">그 잃어버린 자를 내가 찾으며 쫓기는 자를 내가 돌아오게 하며 상한 자를 내가 싸매 주며</strong> <strong class="hl-key">내가 한 목자를 그들 위에 세워 먹이게 하리니 그는 내 종 다윗이라</strong> 이 목자는 다윗의 자손으로 오신 <strong class="hl">예수님</strong>이십니다. <strong class="hl-key">나는 선한 목자라 선한 목자는 양들을 위하여 목숨을 버리거니와</strong>(요 10:11)</p>
+        <p>36장에서 회복은 더 깊어집니다. <strong class="hl-key">또 새 영을 너희 속에 두고 새 마음을 너희에게 주되 너희 육신에서 굳은 마음을 제거하고 부드러운 마음을 줄 것이며</strong> <strong class="hl-key">또 내 영을 너희 속에 두어 너희로 내 율례를 행하게 하리니</strong> 이 약속은 예수님이 보내신 <strong class="hl">성령</strong>으로 말미암아 우리 안에서 이루어집니다.</p>
+    </div>
+
+    <div class="bible-section">
+        <h2 class="bible-main-title">📖 성경 본문 읽기</h2>
+        <div class="chapter-title">에스겔 33장 (1~33절)<button class="listen-btn" onclick="listen(this,'ch33')">🔊 듣기</button></div>
+        <div id="ch33">
+        <div class="verse"><span class="verse-num">1</span> 여호와의 말씀이 내게 임하여 이르시되</div>
+        <div class="verse"><span class="verse-num">2</span> 인자야 너는 네 민족에게 말하여 이르라 가령 내가 칼을 한 땅에 임하게 한다 하자 그 땅 백성이 자기들 가운데의 하나를 택하여 파수꾼을 삼은</div>
+        <div class="verse"><span class="verse-num">3</span> 그 사람이 그 땅에 칼이 임함을 보고 나팔을 불어 백성에게 경고하되</div>
+        <div class="verse"><span class="verse-num">4</span> 그들이 나팔 소리를 듣고도 정신차리지 아니하므로 그 임하는 칼에 제거함을 당하면 그 피가 자기의 머리로 돌아갈 것이라</div>
+        <div class="verse"><span class="verse-num">5</span> 그가 경고를 받았던들 자기 생명을 보전하였을 것이나 나팔 소리를 듣고도 경고를 받지 아니하였으니 그 피가 자기에게로 돌아가리라</div>
+        <div class="verse"><span class="verse-num">6</span> 그러나 칼이 임함을 파수꾼이 보고도 나팔을 불지 아니하여 백성에게 경고하지 아니하므로 그 중의 한 사람이 그 임하는 칼에 제거 당하면 그는 자기 죄악으로 말미암아 제거되려니와 그 죄는 내가 파수꾼의 손에서 찾으리라</div>
+        <div class="verse"><span class="verse-num">7</span> 인자야 내가 너를 이스라엘 족속의 파수꾼으로 삼음이 이와 같으니라 그런즉 너는 내 입의 말을 듣고 나를 대신하여 그들에게 경고할지어다</div>
+        <div class="verse"><span class="verse-num">8</span> 가령 내가 악인에게 이르기를 악인아 너는 반드시 죽으리라 하였다 하자 네가 그 악인에게 말로 경고하여 그의 길에서 떠나게 하지 아니하면 그 악인은 자기 죄악으로 말미암아 죽으려니와 내가 그의 피를 네 손에서 찾으리라</div>
+        <div class="verse"><span class="verse-num">9</span> 그러나 너는 악인에게 경고하여 돌이켜 그의 길에서 떠나라고 하되 그가 돌이켜 그의 길에서 떠나지 아니하면 그는 자기 죄악으로 말미암아 죽으려니와 너는 네 생명을 보전하리라</div>
+        <div class="verse"><span class="verse-num">10</span> 그런즉 인자야 너는 이스라엘 족속에게 이르기를 너희가 말하여 이르되 우리의 허물과 죄가 이미 우리에게 있어 우리로 그 가운데에서 쇠퇴하게 하니 어찌 능히 살리요 하거니와</div>
+        <div class="verse"><span class="verse-num">11</span> 너는 그들에게 말하라 주 여호와의 말씀이니라 나의 삶을 두고 맹세하노니 나는 악인이 죽는 것을 기뻐하지 아니하고 악인이 그의 길에서 돌이켜 떠나 사는 것을 기뻐하노라 이스라엘 족속아 돌이키고 돌이키라 너희 악한 길에서 떠나라 어찌 죽고자 하느냐 하셨다 하라</div>
+        <div class="verse"><span class="verse-num">12</span> 인자야 너는 네 민족에게 이르기를 의인이 범죄하는 날에는 그 공의가 구원하지 못할 것이요 악인이 돌이켜 그 악에서 떠나는 날에는 그 악이 그를 엎드러뜨리지 못할 것인즉 의인이 범죄하는 날에는 그 의로 말미암아 살지 못하리라</div>
+        <div class="verse"><span class="verse-num">13</span> 가령 내가 의인에게 말하기를 너는 살리라 하였다 하자 그가 그 공의를 스스로 믿고 죄악을 행하면 그 모든 의로운 행위가 하나도 기억되지 아니하리니 그가 그 지은 죄악으로 말미암아 곧 그 안에서 죽으리라</div>
+        <div class="verse"><span class="verse-num">14</span> 가령 내가 악인에게 말하기를 너는 죽으리라 하였다 하자 그가 돌이켜 자기의 죄에서 떠나서 정의와 공의로 행하여</div>
+        <div class="verse"><span class="verse-num">15</span> 저당물을 도로 주며 강탈한 물건을 돌려 보내고 생명의 율례를 지켜 행하여 죄악을 범하지 아니하면 그가 반드시 살고 죽지 아니할지라</div>
+        <div class="verse"><span class="verse-num">16</span> 그가 본래 범한 모든 죄가 기억되지 아니하리니 그가 반드시 살리라 이는 정의와 공의를 행하였음이라 하라</div>
+        <div class="verse"><span class="verse-num">17</span> 그래도 네 민족은 말하기를 주의 길이 바르지 아니하다 하는도다 그러나 실상은 그들의 길이 바르지 아니하니라</div>
+        <div class="verse"><span class="verse-num">18</span> 만일 의인이 돌이켜 그 공의에서 떠나 죄악을 범하면 그가 그 가운데에서 죽을 것이고</div>
+        <div class="verse"><span class="verse-num">19</span> 만일 악인이 돌이켜 그 악에서 떠나 정의와 공의대로 행하면 그가 그로 말미암아 살리라</div>
+        <div class="verse"><span class="verse-num">20</span> 그러나 너희가 이르기를 주의 길이 바르지 아니하다 하는도다 이스라엘 족속아 나는 너희가 각기 행한 대로 심판하리라 하시니라</div>
+        <div class="verse"><span class="verse-num">21</span> 우리가 사로잡힌 지 열두째 해 열째 달 다섯째 날에 예루살렘에서부터 도망하여 온 자가 내게 나아와 말하기를 그 성이 함락되었다 하였는데</div>
+        <div class="verse"><span class="verse-num">22</span> 그 도망한 자가 내게 나아오기 전날 저녁에 여호와의 손이 내게 임하여 내 입을 여시더니 다음 아침 그 사람이 내게 나아올 그 때에 내 입이 열리기로 내가 다시는 잠잠하지 아니하였노라</div>
+        <div class="verse"><span class="verse-num">23</span> 여호와의 말씀이 내게 임하여 이르시되</div>
+        <div class="verse"><span class="verse-num">24</span> 인자야 이 이스라엘의 이 황폐한 땅에 거주하는 자들이 말하여 이르기를 아브라함은 오직 한 사람이라도 이 땅을 기업으로 얻었나니 우리가 많은즉 더욱 이 땅을 우리에게 기업으로 주신 것이 되느니라 하는도다</div>
+        <div class="verse"><span class="verse-num">25</span> 그러므로 너는 그들에게 이르기를 주 여호와께서 이같이 말씀하시되 너희가 고기를 피째 먹으며 너희 우상들에게 눈을 들며 피를 흘리니 그 땅이 너희의 기업이 될까보냐</div>
+        <div class="verse"><span class="verse-num">26</span> 너희가 칼을 믿어 가증한 일을 행하며 각기 이웃의 아내를 더럽히니 그 땅이 너희의 기업이 될까보냐 하고</div>
+        <div class="verse"><span class="verse-num">27</span> 너는 그들에게 이르기를 주 여호와께서 이같이 말씀하시되 내가 나의 삶을 두고 맹세하노니 황무지에 있는 자는 칼에 엎드러뜨리고 들에 있는 자는 들짐승에게 넘겨 먹히게 하고 산성과 굴에 있는 자는 전염병에 죽게 하리라</div>
+        <div class="verse"><span class="verse-num">28</span> 내가 그 땅이 황무지와 공포의 대상이 되게 하고 그 권능의 교만을 그치게 하리니 이스라엘의 산들이 황폐하여 지나갈 사람이 없으리라</div>
+        <div class="verse"><span class="verse-num">29</span> 내가 그들이 행한 모든 가증한 일로 말미암아 그 땅을 황무지와 공포의 대상이 되게 하면 그 때에 내가 여호와인 줄을 그들이 알리라 하라</div>
+        <div class="verse"><span class="verse-num">30</span> 인자야 네 민족이 담 곁에서와 집 문에서 너에 대하여 말하며 각각 그 형제와 더불어 말하여 이르기를 자, 가서 여호와께로부터 무슨 말씀이 나오는가 들어 보자 하고</div>
+        <div class="verse"><span class="verse-num">31</span> 백성이 모이는 것 같이 네게 나아오며 내 백성처럼 네 앞에 앉아서 네 말을 들으나 그대로 행하지 아니하니 이는 그 입으로는 사랑을 나타내어도 마음으로는 이익을 따름이라</div>
+        <div class="verse"><span class="verse-num">32</span> 그들은 네가 고운 음성으로 사랑의 노래를 하며 음악을 잘하는 자 같이 여겼나니 네 말을 듣고도 행하지 아니하거니와</div>
+        <div class="verse"><span class="verse-num">33</span> 그 말이 응하리니 응할 때에는 그들이 한 선지자가 자기 가운데에 있었음을 알리라</div>
+        </div>
+        <div class="chapter-title">에스겔 34장 (1~31절)<button class="listen-btn" onclick="listen(this,'ch34')">🔊 듣기</button></div>
+        <div id="ch34">
+        <div class="verse"><span class="verse-num">1</span> 여호와의 말씀이 내게 임하여 이르시되</div>
+        <div class="verse"><span class="verse-num">2</span> 인자야 너는 이스라엘 목자들에게 예언하라 그들 곧 목자들에게 예언하여 이르기를 주 여호와께서 이같이 말씀하시되 자기만 먹는 이스라엘 목자들은 화 있을진저 목자들이 양 떼를 먹이는 것이 마땅하지 아니하냐</div>
+        <div class="verse"><span class="verse-num">3</span> 너희가 살진 양을 잡아 그 기름을 먹으며 그 털을 입되 양 떼는 먹이지 아니하는도다</div>
+        <div class="verse"><span class="verse-num">4</span> 너희가 그 연약한 자를 강하게 아니하며 병든 자를 고치지 아니하며 상한 자를 싸매 주지 아니하며 쫓기는 자를 돌아오게 하지 아니하며 잃어버린 자를 찾지 아니하고 다만 포악으로 그것들을 다스렸도다</div>
+        <div class="verse"><span class="verse-num">5</span> 목자가 없으므로 그것들이 흩어지고 흩어져서 모든 들짐승의 밥이 되었도다</div>
+        <div class="verse"><span class="verse-num">6</span> 내 양 떼가 모든 산과 높은 멧부리에마다 유리되었고 내 양 떼가 온 지면에 흩어졌으되 찾고 찾는 자가 없었도다</div>
+        <div class="verse"><span class="verse-num">7</span> 그러므로 목자들아 여호와의 말씀을 들을지어다</div>
+        <div class="verse"><span class="verse-num">8</span> 주 여호와의 말씀에 내가 나의 삶을 두고 맹세하노라 내 양 떼가 노략거리가 되고 모든 들짐승의 밥이 된 것은 목자가 없기 때문이라 내 목자들이 내 양을 찾지 아니하고 자기만 먹이고 내 양 떼를 먹이지 아니하였도다</div>
+        <div class="verse"><span class="verse-num">9</span> 그러므로 너희 목자들아 여호와의 말씀을 들을지어다</div>
+        <div class="verse"><span class="verse-num">10</span> 주 여호와께서 이같이 말씀하시되 내가 목자들을 대적하여 내 양 떼를 그들의 손에서 찾으리니 목자들이 양을 먹이지 못할 뿐 아니라 그들이 다시는 자기도 먹이지 못할지라 내가 내 양을 그들의 입에서 건져내어서 다시는 그 먹이가 되지 아니하게 하리라</div>
+        <div class="verse"><span class="verse-num">11</span> 주 여호와께서 이같이 말씀하셨느니라 나 곧 내가 내 양을 찾고 찾되</div>
+        <div class="verse"><span class="verse-num">12</span> 목자가 양 가운데에 있는 날에 양이 흩어졌으면 그 떼를 찾는 것 같이 내가 내 양을 찾아서 흐리고 캄캄한 날에 그 흩어진 모든 곳에서 그것들을 건져낼지라</div>
+        <div class="verse"><span class="verse-num">13</span> 내가 그것들을 만민 가운데에서 끌어내며 여러 백성 가운데에서 모아 그 본토로 데리고 가서 이스라엘 산 위에와 시냇가에와 그 땅 모든 거주지에서 먹이되</div>
+        <div class="verse"><span class="verse-num">14</span> 좋은 꼴을 먹이고 그 우리를 이스라엘 높은 산에 두리니 그것들이 그 곳에 있는 좋은 우리에 누워 있으며 이스라엘 산에서 살진 꼴을 먹으리라</div>
+        <div class="verse"><span class="verse-num">15</span> 내가 친히 내 양의 목자가 되어 그것들을 누워 있게 할지라 주 여호와의 말씀이니라</div>
+        <div class="verse"><span class="verse-num">16</span> 그 잃어버린 자를 내가 찾으며 쫓기는 자를 내가 돌아오게 하며 상한 자를 내가 싸매 주며 병든 자를 내가 강하게 하려니와 살진 자와 강한 자는 내가 없애고 정의대로 그것들을 먹이리라</div>
+        <div class="verse"><span class="verse-num">17</span> 주 여호와께서 이같이 말씀하셨느니라 나의 양 떼 너희여 내가 양과 양 사이와 숫양과 숫염소 사이에서 심판하노라</div>
+        <div class="verse"><span class="verse-num">18</span> 너희가 좋은 꼴을 먹는 것을 작은 일로 여기느냐 어찌하여 남은 꼴을 발로 밟았느냐 너희가 맑은 물을 마시는 것을 작은 일로 여기느냐 어찌하여 남은 물을 발로 더럽혔느냐</div>
+        <div class="verse"><span class="verse-num">19</span> 나의 양은 너희 발로 밟은 것을 먹으며 너희 발로 더럽힌 것을 마시는도다 하셨느니라</div>
+        <div class="verse"><span class="verse-num">20</span> 그러므로 주 여호와께서 그들에게 이같이 말씀하시되 나 곧 내가 살진 양과 파리한 양 사이에서 심판하리라</div>
+        <div class="verse"><span class="verse-num">21</span> 너희가 옆구리와 어깨로 밀어뜨리고 모든 병든 자를 뿔로 받아 무리를 밖으로 흩어지게 하는도다</div>
+        <div class="verse"><span class="verse-num">22</span> 그러므로 내가 내 양 떼를 구원하여 그들로 다시는 노략거리가 되지 아니하게 하고 양과 양 사이에 심판하리라</div>
+        <div class="verse"><span class="verse-num">23</span> 내가 한 목자를 그들 위에 세워 먹이게 하리니 그는 내 종 다윗이라 그가 그들을 먹이고 그들의 목자가 될지라</div>
+        <div class="verse"><span class="verse-num">24</span> 나 여호와는 그들의 하나님이 되고 내 종 다윗은 그들 중에 왕이 되리라 나 여호와의 말이니라</div>
+        <div class="verse"><span class="verse-num">25</span> 내가 또 그들과 화평의 언약을 맺고 악한 짐승을 그 땅에서 그치게 하리니 그들이 빈 들에 평안히 거하며 수풀 가운데에서 잘지라</div>
+        <div class="verse"><span class="verse-num">26</span> 내가 그들에게 복을 내리고 내 산 사방에 복을 내리며 때를 따라 소낙비를 내리되 복된 소낙비를 내리리라</div>
+        <div class="verse"><span class="verse-num">27</span> 그리한즉 밭에 나무가 열매를 맺으며 땅이 그 소산을 내리니 그들이 그 땅에서 평안할지라 내가 그들의 멍에의 나무를 꺾고 그들을 종으로 삼은 자의 손에서 그들을 건져낸 후에 내가 여호와인 줄을 그들이 알겠고</div>
+        <div class="verse"><span class="verse-num">28</span> 그들이 다시는 이방의 노략거리가 되지 아니하며 땅의 짐승들에게 잡아먹히지도 아니하고 평안히 거주하리니 놀랠 사람이 없으리라</div>
+        <div class="verse"><span class="verse-num">29</span> 내가 그들을 위하여 파종할 좋은 땅을 일으키리니 그들이 다시는 그 땅에서 기근으로 멸망하지 아니할지며 다시는 여러 나라의 수치를 받지 아니할지라</div>
+        <div class="verse"><span class="verse-num">30</span> 그들이 내가 여호와 그들의 하나님이며 그들과 함께 있는 줄을 알고 그들 곧 이스라엘 족속이 내 백성인 줄 알리라 주 여호와의 말씀이라</div>
+        <div class="verse"><span class="verse-num">31</span> 내 양 곧 내 초장의 양 너희는 사람이요 나는 너희 하나님이라 주 여호와의 말씀이니라</div>
+        </div>
+        <div class="chapter-title">에스겔 35장 (1~15절)<button class="listen-btn" onclick="listen(this,'ch35')">🔊 듣기</button></div>
+        <div id="ch35">
+        <div class="verse"><span class="verse-num">1</span> 또 여호와의 말씀이 내게 임하여 이르시되</div>
+        <div class="verse"><span class="verse-num">2</span> 인자야 네 얼굴을 세일 산으로 향하고 그에게 예언하여</div>
+        <div class="verse"><span class="verse-num">3</span> 이르기를 주 여호와께서 이같이 말씀하시되 세일 산아 내가 너를 대적하여 내 손을 네 위에 펴서 네가 황무지와 공포의 대상이 되게 할지라</div>
+        <div class="verse"><span class="verse-num">4</span> 내가 네 성읍들을 무너뜨리며 네가 황폐하게 되리니 네가 나를 여호와인 줄을 알리라</div>
+        <div class="verse"><span class="verse-num">5</span> 네가 옛날부터 한을 품고 이스라엘 족속의 환난 때 곧 죄악의 마지막 때에 칼의 위력에 그들을 넘겼도다</div>
+        <div class="verse"><span class="verse-num">6</span> 그러므로 주 여호와의 말씀이니라 내가 나의 삶을 두고 맹세하노니 내가 너에게 피를 만나게 한즉 피가 너를 따르리라 네가 피를 미워하지 아니하였은즉 피가 너를 따르리라</div>
+        <div class="verse"><span class="verse-num">7</span> 내가 세일 산이 황무지와 폐허가 되게 하여 그 위에 왕래하는 자를 다 끊을지라</div>
+        <div class="verse"><span class="verse-num">8</span> 내가 그 죽임 당한 자를 그 여러 산에 채우되 칼에 죽임 당한 자를 네 여러 멧부리와, 골짜기와, 모든 시내에 엎드러지게 하고</div>
+        <div class="verse"><span class="verse-num">9</span> 너를 영원히 황폐하게 하여 네 성읍들에 다시는 거주하는 자가 없게 하리니 내가 여호와인 줄을 너희가 알리라</div>
+        <div class="verse"><span class="verse-num">10</span> 네가 말하기를 이 두 민족과 두 땅은 다 내 것이며 내 기업이 되리라 하였도다 그러나 여호와께서 거기에 계셨느니라</div>
+        <div class="verse"><span class="verse-num">11</span> 그러므로 주 여호와의 말씀이니라 내가 나의 삶을 두고 맹세하노니 네가 그들을 미워하여 노하며 질투한 대로 내가 네게 행하여 너를 심판할 때에 그들이 나를 알게 하리라</div>
+        <div class="verse"><span class="verse-num">12</span> 네가 이스라엘 산들을 가리켜 말하기를 저 산들이 황폐하였으므로 우리에게 넘겨 주어서 삼키게 되었다 하여 욕하는 모든 말을 나 여호와가 들은 줄을 네가 알리로다</div>
+        <div class="verse"><span class="verse-num">13</span> 너희가 나를 대적하여 입으로 자랑하며 나를 대적하여 여러 가지로 말한 것을 내가 들었노라</div>
+        <div class="verse"><span class="verse-num">14</span> 주 여호와께서 이같이 말씀하셨느니라 온 땅이 즐거워할 때에 내가 너를 황폐하게 하되</div>
+        <div class="verse"><span class="verse-num">15</span> 이스라엘 족속의 기업이 황폐하므로 네가 즐거워한 것 같이 내가 너를 황폐하게 하리라 세일 산아 너와 에돔 온 땅이 황폐하리니 내가 여호와인 줄을 무리가 알리라 하셨다 하라</div>
+        </div>
+        <div class="chapter-title">에스겔 36장 (1~38절)<button class="listen-btn" onclick="listen(this,'ch36')">🔊 듣기</button></div>
+        <div id="ch36">
+        <div class="verse"><span class="verse-num">1</span> 인자야 너는 이스라엘 산들에게 예언하여 이르기를 이스라엘 산들아 여호와의 말씀을 들으라</div>
+        <div class="verse"><span class="verse-num">2</span> 주 여호와께서 이같이 말씀하시기를 원수들이 네게 대하여 말하기를 아하 옛적 높은 곳이 우리의 기업이 되었도다 하였느니라</div>
+        <div class="verse"><span class="verse-num">3</span> 그러므로 너는 예언하여 이르기를 주 여호와께서 이같이 말씀하시기를 그들이 너희를 황폐하게 하고 너희 사방을 삼켜 너희가 남은 이방인의 기업이 되게 하여 사람의 말거리와 백성의 비방거리가 되게 하였도다</div>
+        <div class="verse"><span class="verse-num">4</span> 그러므로 이스라엘 산들아 주 여호와의 말씀을 들을지어다 산들과 멧부리들과 시내들과 골짜기들과 황폐한 사막들과 사방에 남아 있는 이방인의 노략거리와 조롱거리가 된 버린 성읍들에게 주 여호와께서 이같이 말씀하셨느니라</div>
+        <div class="verse"><span class="verse-num">5</span> 주 여호와께서 이같이 말씀하시기를 내가 진실로 내 맹렬한 질투로 남아 있는 이방인과 에돔 온 땅을 쳐서 말하였노니 이는 그들이 심히 즐거워하는 마음과 멸시하는 심령으로 내 땅을 빼앗아 노략하여 자기 소유를 삼았음이라</div>
+        <div class="verse"><span class="verse-num">6</span> 그러므로 너는 이스라엘 땅에 대하여 예언하되 그 산들과 멧부리들과 시내들과 골짜기들에 관하여 이르기를 주 여호와께서 이같이 말씀하시기를 내가 내 질투와 내 분노로 말하였나니 이는 너희가 이방의 수치를 당하였음이라</div>
+        <div class="verse"><span class="verse-num">7</span> 그러므로 주 여호와께서 이같이 말씀하시기를 내가 맹세하였은즉 너희 사방에 있는 이방인이 자신들의 수치를 반드시 당하리라</div>
+        <div class="verse"><span class="verse-num">8</span> 그러나 너희 이스라엘 산들아 너희는 가지를 내고 내 백성 이스라엘을 위하여 열매를 맺으리니 그들이 올 때가 가까이 이르렀음이라</div>
+        <div class="verse"><span class="verse-num">9</span> 내가 돌이켜 너희와 함께 하리니 사람이 너희를 갈고 심을 것이며</div>
+        <div class="verse"><span class="verse-num">10</span> 내가 또 사람을 너희 위에 많게 하리니 이들은 이스라엘 온 족속이라 그들을 성읍들에 거주하게 하며 빈 땅에 건축하게 하리라</div>
+        <div class="verse"><span class="verse-num">11</span> 내가 너희 위에 사람과 짐승을 많게 하되 그들의 수가 많고 번성하게 할 것이라 너희 전 지위대로 사람이 거주하게 하여 너희를 처음보다 낫게 대우하리니 내가 여호와인 줄을 너희가 알리라</div>
+        <div class="verse"><span class="verse-num">12</span> 내가 사람을 너희 위에 다니게 하리니 그들은 내 백성 이스라엘이라 그들은 너를 얻고 너는 그 기업이 되어 다시는 그들이 자식들을 잃어버리지 않게 하리라</div>
+        <div class="verse"><span class="verse-num">13</span> 주 여호와께서 이같이 말씀하셨느니라 그들이 너희에게 이르기를 너는 사람을 삼키는 자요 네 나라 백성을 제거한 자라 하거니와</div>
+        <div class="verse"><span class="verse-num">14</span> 네가 다시는 사람을 삼키지 아니하며 다시는 네 나라 백성을 제거하지 아니하리라 주 여호와의 말씀이니라</div>
+        <div class="verse"><span class="verse-num">15</span> 내가 또 너를 여러 나라의 수치를 듣지 아니하게 하며 만민의 비방을 다시 받지 아니하게 하며 네 나라 백성을 다시 넘어뜨리지 아니하게 하리라 주 여호와의 말씀이니라 하셨다 하라</div>
+        <div class="verse"><span class="verse-num">16</span> 여호와의 말씀이 또 내게 임하여 이르시되</div>
+        <div class="verse"><span class="verse-num">17</span> 인자야 이스라엘 족속이 그들의 고국 땅에 거주할 때에 그들의 행위로 그 땅을 더럽혔나니 나 보기에 그 행위가 월경 중에 있는 여인의 부정함과 같았느니라</div>
+        <div class="verse"><span class="verse-num">18</span> 그들이 땅 위에 피를 쏟았으며 그 우상들로 말미암아 자신들을 더럽혔으므로 내가 분노를 그들 위에 쏟아</div>
+        <div class="verse"><span class="verse-num">19</span> 그들을 그 행위대로 심판하여 각국에 흩으며 여러 나라에 헤쳤더니</div>
+        <div class="verse"><span class="verse-num">20</span> 그들이 이른바 그 여러 나라에서 내 거룩한 이름이 그들로 말미암아 더러워졌나니 곧 사람들이 그들을 가리켜 이르기를 이들은 여호와의 백성이라도 여호와의 땅에서 떠난 자라 하였음이라</div>
+        <div class="verse"><span class="verse-num">21</span> 그러나 이스라엘 족속이 들어간 그 여러 나라에서 더럽힌 내 거룩한 이름을 내가 아꼈노라</div>
+        <div class="verse"><span class="verse-num">22</span> 그러므로 너는 이스라엘 족속에게 이르기를 주 여호와께서 이같이 말씀하시기를 이스라엘 족속아 내가 이렇게 행함은 너희를 위함이 아니요 너희가 들어간 그 여러 나라에서 더럽힌 나의 거룩한 이름을 위함이라</div>
+        <div class="verse"><span class="verse-num">23</span> 여러 나라 가운데에서 더럽혀진 이름 곧 너희가 그들 가운데에서 더럽힌 나의 큰 이름을 내가 거룩하게 할지라 내가 그들의 눈 앞에서 너희로 말미암아 나의 거룩함을 나타내리니 내가 여호와인 줄을 여러 나라 사람이 알리라 주 여호와의 말씀이니라</div>
+        <div class="verse"><span class="verse-num">24</span> 내가 너희를 여러 나라 가운데에서 인도하여 내고 여러 민족 가운데에서 모아 데리고 고국 땅에 들어가서</div>
+        <div class="verse"><span class="verse-num">25</span> 맑은 물을 너희에게 뿌려서 너희로 정결하게 하되 곧 너희 모든 더러운 것에서와 모든 우상 숭배에서 너희를 정결하게 할 것이며</div>
+        <div class="verse"><span class="verse-num">26</span> 또 새 영을 너희 속에 두고 새 마음을 너희에게 주되 너희 육신에서 굳은 마음을 제거하고 부드러운 마음을 줄 것이며</div>
+        <div class="verse"><span class="verse-num">27</span> 또 내 영을 너희 속에 두어 너희로 내 율례를 행하게 하리니 너희가 내 규례를 지켜 행할지라</div>
+        <div class="verse"><span class="verse-num">28</span> 내가 너희 조상들에게 준 땅에서 너희가 거주하면서 내 백성이 되고 나는 너희 하나님이 되리라</div>
+        <div class="verse"><span class="verse-num">29</span> 내가 너희를 모든 더러운 데에서 구원하고 곡식이 풍성하게 하여 기근이 너희에게 닥치지 아니하게 할 것이며</div>
+        <div class="verse"><span class="verse-num">30</span> 또 나무의 열매와 밭의 소산을 풍성하게 하여 너희가 다시는 기근의 욕을 여러 나라에게 당하지 아니하게 하리니</div>
+        <div class="verse"><span class="verse-num">31</span> 그 때에 너희가 너희 악한 길과 너희 좋지 못한 행위를 기억하고 너희 모든 죄악과 가증한 일로 말미암아 스스로 밉게 보리라</div>
+        <div class="verse"><span class="verse-num">32</span> 주 여호와의 말씀이니라 내가 이렇게 행함은 너희를 위함이 아닌 줄을 너희가 알리라 이스라엘 족속아 너희 행위로 말미암아 부끄러워하고 한탄할지어다</div>
+        <div class="verse"><span class="verse-num">33</span> 주 여호와께서 이같이 말씀하셨느니라 내가 너희를 모든 죄악에서 정결하게 하는 날에 성읍들에 사람이 거주하게 하며 황폐한 것이 건축되게 할 것인즉</div>
+        <div class="verse"><span class="verse-num">34</span> 전에는 지나가는 자의 눈에 황폐하게 보이던 그 황폐한 땅이 장차 경작이 될지라</div>
+        <div class="verse"><span class="verse-num">35</span> 사람이 이르기를 이 땅이 황폐하더니 이제는 에덴 동산 같이 되었고 황량하고 적막하고 무너진 성읍들에 성벽과 주민이 있다 하리니</div>
+        <div class="verse"><span class="verse-num">36</span> 너희 사방에 남은 이방 사람이 나 여호와가 무너진 곳을 건축하며 황폐한 자리에 심은 줄을 알리라 나 여호와가 말하였으니 이루리라</div>
+        <div class="verse"><span class="verse-num">37</span> 주 여호와께서 이같이 말씀하셨느니라 그래도 이스라엘 족속이 이같이 자기들에게 이루어 주기를 내게 구하여야 할지라 내가 그들의 수효를 양 떼 같이 많아지게 하되</div>
+        <div class="verse"><span class="verse-num">38</span> 제사 드릴 양 떼 곧 예루살렘이 정한 절기의 양 무리 같이 황폐한 성읍을 사람의 떼로 채우리라 그리한즉 그들이 나를 여호와인 줄 알리라 하셨느니라</div>
+        </div>
+        <p class="amen-text">
+            이 말씀은 살아계신 하나님의 말씀입니다. 아멘
+        </p>
+    </div>
+
+    <div class="confession-box lords-prayer-box">
+        <div class="confession-title">주기도문</div>
+        하늘에 계신 우리 아버지,<br>
+        아버지의 이름을 거룩하게 하시며 아버지의 나라가 오게 하시며,<br>
+        아버지의 뜻이 하늘에서와 같이 땅에서도 이루어지게 하소서.<br>
+        오늘 우리에게 일용할 양식을 주시고,<br>
+        우리가 우리에게 잘못한 사람을 용서하여 준 것같이 우리 죄를 용서하여 주시고,<br>
+        우리를 시험에 빠지지 않게 하시고 악에서 구하소서.<br>
+        나라와 권능과 영광이 영원히 아버지의 것입니다. 아멘.
+    </div>
+
+    <div class="closing-words">
+        모든 성경은 유익합니다.<br>
+        모든 성경을 모든 가정에서<br>
+        성경 말씀을 읽고 듣게 되면 성경말씀은 마음판에 새겨져 삶이 말씀을 증거할 것입니다.<br>
+        <span class="closing-highlight">성경 한 권이면 충분합니다.</span>
+    </div>
+
+    <div class="footer">
+        &copy; 예수님을 읽다, 예수님을 살다 · 정재학 목사
+    </div>
+
+</div>
+
+    <div class="nav-row"><a href="G164E2932.html">◀ 이전</a><a href="G166E3740.html">다음 ▶</a></div>
+
+
+</div>
+<a class="home-btn" href="index.html">☰ 목록</a>
+<div class="font-ctrl" aria-label="글자 크기">
+    <button type="button" onclick="fontStep(-1)" aria-label="글자 작게">가<small>−</small></button>
+    <span id="fontLv">100%</span>
+    <button type="button" onclick="fontStep(1)" aria-label="글자 크게">가<small>+</small></button>
+</div>
+<script>
+// 글자 크기: 이 기기에 저장되어 다음에 열어도 유지됩니다
+(function(){
+  var LV=[0.85,1,1.15,1.3,1.5], KEY='rj-font', c=document.querySelector('.container');
+  var i=parseInt(localStorage.getItem(KEY)||'1',10); if(!(i>=0&&i<LV.length)) i=1;
+  function apply(){ c.style.zoom=LV[i]; document.getElementById('fontLv').textContent=Math.round(LV[i]*100)+'%'; }
+  window.fontStep=function(d){ i=Math.max(0,Math.min(LV.length-1,i+d)); localStorage.setItem(KEY,i); apply(); };
+  apply();
+})();
+</script>
+
+<script>
+// 성경 듣기: 임시로 기기의 음성 읽기 기능을 사용합니다 (추후 리딩지저스 앱 음성으로 교체 예정)
+function listen(btn, id){
+  const s = window.speechSynthesis;
+  if(!s){ alert('이 기기에서는 음성 읽기를 지원하지 않습니다.'); return; }
+  const wasOn = btn.classList.contains('on');
+  s.cancel(); document.querySelectorAll('.listen-btn.on').forEach(b=>{b.classList.remove('on'); b.textContent='🔊 듣기';});
+  if(wasOn) return;
+  const el = document.getElementById(id);
+  const text = [...el.querySelectorAll('.verse')].map(v=>v.textContent.replace(/^\s*[\d\-]+\s*/,'')).join(' ');
+  const u = new SpeechSynthesisUtterance(text); u.lang='ko-KR'; u.rate=0.95;
+  u.onend = ()=>{btn.classList.remove('on'); btn.textContent='🔊 듣기';};
+  btn.classList.add('on'); btn.textContent='⏹ 멈춤'; s.speak(u);
+}
+</script>
+</body>
+</html>

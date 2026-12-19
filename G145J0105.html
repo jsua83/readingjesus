@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>예수님을 읽다, 예수님을 살다 · Reading Jesus 145 · 예레미야 1~5장</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+            font-size: 20px; 
+            line-height: 1.9;
+            color: #222222;
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* --- 1. 상단 타이틀 섹션 --- */
+        .header-section {
+            text-align: center;
+            background-color: #1a365d;
+            color: #ffffff;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(26, 54, 93, 0.2);
+        }
+        .header-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 15px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 15px;
+        }
+        .header-section .sub-title {
+            font-size: 22px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin: 8px 0;
+        }
+
+        /* --- 공통 박스 디자인 --- */
+        .confession-box {
+            background-color: #fef8ec;
+            border: 2px solid #f6e0b5;
+            border-left: 8px solid #d69e2e;
+            padding: 20px 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .confession-title {
+            font-weight: 800;
+            color: #975a16;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-decoration: underline;
+            text-underline-position: under;
+        }
+        
+        .lords-prayer-box {
+            background-color: #ebf8ff;
+            border: 2px solid #bee3f8;
+            border-left: 8px solid #3182ce;
+        }
+        .lords-prayer-box .confession-title {
+            color: #2b6cb0;
+        }
+
+        /* --- 2. 찬송가 섹션 --- */
+        .hymn-section {
+            text-align: center;
+            margin: 50px 0;
+            background-color: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .hymn-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .hymn-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 3. 5가지 포인트 섹션 --- */
+        .points-wrapper {
+            background-color: #f0fdf4;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            border: 1px solid #bbf7d0;
+        }
+        .points-main-title {
+            color: #166534;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #86efac;
+            padding-bottom: 15px;
+        }
+        
+        .point-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 6px solid #22c55e;
+            font-size: 20px;
+        }
+        .point-title {
+            display: block;
+            font-weight: 800;
+            color: #15803d;
+            font-size: 22px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0fdf4;
+        }
+        .quote {
+            background-color: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 10px 15px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* --- 도입 문구 --- */
+        .intro-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #2b6cb0;
+            margin: 50px 0;
+            background-color: #ebf8ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* --- 4. 성경 본문 섹션 --- */
+        .bible-section {
+            margin-top: 60px;
+        }
+        .bible-main-title {
+            color: #2c5282;
+            font-size: 28px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chapter-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #c53030;
+            margin: 50px 0 20px 0;
+            background-color: #fff5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 6px solid #c53030;
+        }
+        .verse {
+            margin-bottom: 12px;
+            font-size: 22px; 
+            text-align: justify;
+        }
+        .verse-num {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-weight: bold;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .amen-text {
+            text-align: right;
+            font-weight: 800;
+            font-size: 24px;
+            color: #e53e3e;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #e2e8f0;
+        }
+
+        /* --- 5. 마무리 및 푸터 --- */
+        .closing-words {
+            text-align: center;
+            margin: 60px 0 40px 0;
+            padding: 40px 30px;
+            background-color: #2d3748;
+            color: #f7fafc;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .closing-highlight {
+            color: #ecc94b;
+            font-size: 26px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #718096;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; }
+            .header-section h1 { font-size: 24px; }
+            .header-section .sub-title { font-size: 18px; }
+            .points-main-title { font-size: 22px; }
+            .point-title { font-size: 20px; }
+            .verse { font-size: 20px; }
+        }
+    
+        .header-section .series { font-size: 18px; color: #fbd38d; letter-spacing: 2px; font-weight: 700; margin: 0 0 6px 0; }
+        .hymn-pick { text-align:left; background:#fff; border:1px dashed #a0aec0; border-radius:10px; padding:15px 20px; margin:15px auto 0; max-width:560px; font-size:18px; }
+        .hymn-pick b { color:#2b6cb0; }
+        .hymn-placeholder { margin:15px auto 0; max-width:560px; height:180px; border:2px dashed #cbd5e0; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#a0aec0; font-size:18px; background:#fff; }
+        .help-box { background:#fffaf0; border:2px solid #fbd38d; border-left:8px solid #dd6b20; border-radius:12px; padding:25px 25px; margin:40px 0; }
+        .help-title { font-size:24px; font-weight:800; color:#c05621; margin-bottom:15px; }
+        .help-box p { margin:0 0 16px 0; font-size:21px; text-align:justify; }
+        .help-box p { line-height:1.9; text-align:left; word-break:keep-all; }
+        .help-box .hl { font-weight:800; color:#1a202c; background:linear-gradient(transparent 58%, #fde68a 58%); padding:0 2px; }
+        .help-box .hl-key { font-weight:800; color:#c53030; background:linear-gradient(transparent 58%, #fed7d7 58%); padding:0 2px; }
+        .read-tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+        .rt { font-size:17px; padding:5px 12px; border-radius:20px; background:#fff; border:1px solid #fbd38d; color:#4a5568; }
+        .rt b { margin-right:4px; }
+        .rt.basic b { color:#2b6cb0; }
+        .rt.core { background:#fff5f5; border-color:#feb2b2; }
+        .rt.core b { color:#c53030; }
+        .help-theme { font-size:23px; font-weight:800; color:#1a202c; margin:4px 0 14px; padding-left:12px; border-left:5px solid #dd6b20; line-height:1.5; }
+        .src-note { font-size:15px; color:#718096; text-align:right; margin-top:5px; }
+        .listen-btn { display:inline-block; margin-left:10px; padding:2px 14px; font-size:16px; border-radius:20px; border:1px solid #3182ce; background:#ebf8ff; color:#2b6cb0; cursor:pointer; vertical-align:middle; }
+        .listen-btn.on { background:#3182ce; color:#fff; }
+        .nav-row { display:flex; justify-content:space-between; gap:10px; margin:30px 0 10px; flex-wrap:wrap; }
+        .nav-row a { flex:1; text-align:center; padding:12px; border-radius:10px; background:#edf2f7; color:#1a365d; text-decoration:none; font-weight:700; font-size:18px; }
+        .home-btn { position:fixed; right:16px; bottom:18px; z-index:50; background:#1a365d; color:#fff; text-decoration:none; font-weight:800; font-size:18px; padding:12px 20px; border-radius:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+        .font-ctrl { position:fixed; left:16px; bottom:18px; z-index:50; display:flex; align-items:center; gap:4px; background:#fff; border:1px solid #cbd5e0; border-radius:30px; padding:4px; box-shadow:0 4px 12px rgba(0,0,0,0.18); font-family:inherit; }
+        .font-ctrl button { border:none; background:#edf2f7; color:#1a365d; font-weight:800; font-size:18px; width:48px; height:40px; border-radius:22px; cursor:pointer; font-family:inherit; }
+        .font-ctrl button small { font-size:14px; margin-left:1px; }
+        .font-ctrl span { font-size:13px; color:#4a5568; min-width:40px; text-align:center; }
+        .home-btn:hover { background:#2b6cb0; }
+        body { padding-bottom:70px; }
+        .slides { display:grid; grid-template-columns:1fr; gap:18px; }
+        .slide { border-radius:10px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.12); background:#fff; position:relative; cursor:zoom-in; }
+        .slide img { width:100%; display:block; }
+        .slide .no { position:absolute; top:8px; right:10px; background:rgba(26,54,93,0.85); color:#fff; font-size:14px; padding:2px 10px; border-radius:12px; }
+        .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:99; align-items:center; justify-content:center; flex-direction:column; }
+        .lightbox.show { display:flex; }
+        .lightbox img { max-width:100vw; max-height:85vh; }
+        .lightbox .bar { color:#fff; margin-top:12px; font-size:18px; display:flex; gap:20px; align-items:center; }
+        .lightbox button { font-size:20px; padding:8px 18px; border-radius:8px; border:none; background:#e2e8f0; cursor:pointer; }
+        .sheet-head { background:#ea580c; color:#fff; font-weight:800; font-size:22px; padding:8px 15px; border-radius:6px; margin:35px 0 15px; }
+        .sheet-item { font-size:21px; margin:0 0 18px 0; line-height:2.1; }
+        .blank { display:inline-block; min-width:90px; border-bottom:2px solid #1a365d; text-align:center; color:transparent; cursor:pointer; padding:0 6px; border-radius:4px; background:#f7fafc; }
+        .blank.open { color:#c53030; font-weight:800; background:#fff5f5; }
+        .think { background:#ebf8ff; border-left:8px solid #2b6cb0; border-radius:10px; padding:18px 20px; color:#1e40af; font-weight:700; font-size:21px; margin:25px 0; }
+        .think .t { color:#c53030; font-size:22px; margin-bottom:8px; }
+        .memo { width:100%; box-sizing:border-box; min-height:90px; font-size:18px; padding:10px; border:1px solid #cbd5e0; border-radius:8px; font-family:inherit; margin:6px 0 4px; }
+        .memo-note { font-size:14px; color:#a0aec0; }
+        .week-card { border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin:20px 0; }
+        .week-card h3 { margin:0 0 12px; color:#1a365d; font-size:22px; }
+        .week-card a { display:block; padding:10px 14px; margin:6px 0; border-radius:8px; background:#f7fafc; color:#2d3748; text-decoration:none; font-size:19px; }
+        .week-card a.rj { background:#ebf8ff; font-weight:700; }
+        .week-card a.lj { background:#fff7ed; font-weight:700; }
+        .intro-card { background:#f7fafc; }
+        .intro-head { font-size:20px; font-weight:800; color:#1a365d; margin-bottom:10px; word-break:keep-all; line-height:1.5; }
+        .week-card summary { font-size:21px; font-weight:800; color:#1a365d; cursor:pointer; padding:4px 0; }
+        .week-card[open] summary { margin-bottom:10px; }
+        .week-card a.off { color:#a0aec0; font-weight:400; }
+        .week-card a.off small { font-size:14px; }
+        .week-card a.vid { background:#fff5f5; color:#9b2c2c; font-weight:700; border:1px solid #fed7d7; }
+        .vid-ic { display:inline-block; background:#e53e3e; color:#fff; border-radius:6px; font-size:13px; padding:1px 7px; margin-right:4px; vertical-align:middle; }
+
+        /* ===== 화면 크기 자동 맞춤 (휴대폰 · 태블릿 · PC) ===== */
+        html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+        img { max-width:100%; height:auto; }
+        .verse, .help-box p, .sheet-item, .closing-words, .intro-text, .help-title, .help-theme, .hymn-pick, .think { word-break:keep-all; overflow-wrap:break-word; }
+        .verse { text-align:left; padding-left:44px; text-indent:-44px; }
+        .verse-num { text-indent:0; }
+        /* 휴대폰 (세로) */
+        @media (max-width: 600px) {
+            body { padding:0; font-size:18px; }
+            .container { border-radius:0; box-shadow:none; padding:18px 14px 30px; }
+            .header-section { padding:26px 14px; border-radius:12px; }
+            .header-section h1 { font-size:23px; }
+            .chapter-title { font-size:22px; }
+            .verse { font-size:19px; line-height:1.85; }
+            .help-box { padding:18px 16px; margin:28px 0; border-left-width:6px; }
+            .help-title { font-size:21px; }
+            .help-box p { font-size:19px; }
+            .sheet-item, .think { font-size:19px; }
+            .sheet-head { font-size:20px; }
+            .home-btn { font-size:16px; padding:10px 16px; right:12px; bottom:14px; }
+        }
+        /* 작은 휴대폰 */
+        @media (max-width: 360px) {
+            .verse, .help-box p, .sheet-item { font-size:18px; }
+            .header-section h1 { font-size:21px; }
+        }
+        /* 태블릿 (갤럭시탭 · 아이패드) */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body { padding:20px 16px; }
+            .container { max-width:none; padding:36px 40px; }
+            .verse { font-size:23px; line-height:1.95; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+        /* PC · 태블릿 가로 */
+        @media (min-width: 1025px) {
+            .container { max-width:960px; padding:44px 56px; }
+            .verse { font-size:23px; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <p class="series">READING JESUS 145</p>
+        <h1>예수님을 읽다, 예수님을 살다</h1>
+        <p class="sub-title">찬송가 527장 어서 돌아오오</p>
+        <p class="sub-title">예레미야 1~5장</p>
+    </div>
+
+    <div class="confession-box">
+        <div class="confession-title">사도신경</div>
+        나는 전능하신 아버지 하나님, 천지의 창조주를 믿습니다.<br>
+        나는 그의 유일하신 아들, 우리 주 예수 그리스도를 믿습니다.<br>
+        그는 성령으로 잉태되어 동정녀 마리아에게서 나시고,<br>
+        본디오 빌라도에게 고난을 받아 십자가에 못 박혀 죽으시고,<br>
+        장사된 지 사흘만에 죽은 자 가운데서 다시 살아나셨으며,<br>
+        하늘에 오르시어 전능하신 아버지 하나님 우편에 앉아 계시다가,<br>
+        거기로 부터 살아있는 자와 죽은 자를 심판하러 오십니다.<br>
+        나는 성령을 믿으며, 거룩한 공교회와 성도의 교제와<br>
+        죄를 용서 받는 것과 몸의 부활과 영생을 믿습니다. 아멘.
+    </div>
+
+    <div class="hymn-section">
+        <div class="hymn-title">찬송가 527장 어서 돌아오오</div>
+        <img class="hymn-image" src="img/hymn/527.jpg" alt="찬송가 527장 악보" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.outerHTML='<div class=&quot;hymn-placeholder&quot;>🎼 악보 이미지 자리</div>'}">
+        <img class="hymn-image" src="img/hymn/527-2.jpg" alt="찬송가 527장 악보 2" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+        <img class="hymn-image" src="img/hymn/527-3.jpg" alt="찬송가 527장 악보 3" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+    </div>
+
+    <div class="help-box">
+        <div class="help-title">오늘의 말씀, 예레미야 1~5장을 읽기에 도움을 주는 말씀</div>
+        <div class="read-tags"><span class="rt basic"><b>기본읽기</b> 예레미야 1~5장</span><span class="rt core"><b>핵심읽기</b> 예레미야 1~2장</span></div>
+        <div class="help-theme">생수의 근원되는 나를 버린 것과</div>
+
+        <p><strong class="hl-key">베냐민 땅 아나돗의 제사장들 중 힐기야의 아들 예레미야의 말이라</strong> 예레미야는 유다가 멸망하기 전 40년 동안 말씀을 전한 <strong class="hl">눈물의 선지자</strong>입니다. 하나님은 그를 부르십니다. <strong class="hl-key">내가 너를 모태에 짓기 전에 너를 알았고 네가 배에서 나오기 전에 너를 성별하였고</strong></p>
+        <p>예레미야는 두려워합니다. <strong class="hl-key">나는 아이라 말할 줄을 알지 못하나이다</strong> 하나님은 말씀하십니다. <strong class="hl-key">너는 그들 때문에 두려워하지 말라 내가 너와 함께 하여 너를 구원하리라</strong> <strong class="hl-key">보라 내가 내 말을 네 입에 두었노라</strong> 사명을 감당하게 하시는 분은 <strong class="hl">함께하시는 하나님</strong>입니다.</p>
+        <p>하나님은 백성의 죄를 고발하십니다. <strong class="hl-key">내 백성이 두 가지 악을 행하였나니 곧 그들이 생수의 근원되는 나를 버린 것과 스스로 웅덩이를 판 것인데 그것은 그 물을 가두지 못할 터진 웅덩이들이니라</strong> 생수의 근원을 버린 백성에게, 예수님은 친히 생수가 되어 오셨습니다(요 4:10, 7:38).</p>
+        <p>그래도 하나님은 부르십니다. <strong class="hl-key">배역한 이스라엘아 돌아오라</strong> <strong class="hl-key">나는 긍휼이 있는 자라 노를 한없이 품지 아니하느니라</strong> <strong class="hl-key">예루살렘아 네 마음의 악을 씻어 버리라 그리하면 구원을 얻으리라</strong> <strong class="hl-key">너희가 만일 정의를 행하며 진리를 구하는 자를 한 사람이라도 찾으면 내가 이 성읍을 용서하리라</strong></p>
+    </div>
+
+    <div class="bible-section">
+        <h2 class="bible-main-title">📖 성경 본문 읽기</h2>
+        <div class="chapter-title">예레미야 1장 (1~19절)<button class="listen-btn" onclick="listen(this,'ch1')">🔊 듣기</button></div>
+        <div id="ch1">
+        <div class="verse"><span class="verse-num">1</span> 베냐민 땅 아나돗의 제사장들 중 힐기야의 아들 예레미야의 말이라</div>
+        <div class="verse"><span class="verse-num">2</span> 아몬의 아들 유다 왕 요시야가 다스린 지 십삼 년에<br>여호와의 말씀이 예레미야에게 임하였고</div>
+        <div class="verse"><span class="verse-num">3</span> 요시야의 아들 유다의 왕 여호야김 시대부터<br>요시야의 아들 유다의 왕 시드기야의 십일년 말까지<br>곧 오월에 예루살렘이 사로잡혀 가기까지 임하니라</div>
+        <div class="verse"><span class="verse-num">4</span> 여호와의 말씀이 내게 임하니라 이르시되</div>
+        <div class="verse"><span class="verse-num">5</span> 내가 너를 모태에 짓기 전에 너를 알았고 네가 배에서 나오기 전에 너를 성별하였고<br>너를 여러 나라의 선지자로 세웠노라 하시기로</div>
+        <div class="verse"><span class="verse-num">6</span> 내가 이르되 슬프도소이다 주 여호와여 보소서<br>나는 아이라 말할 줄을 알지 못하나이다 하니</div>
+        <div class="verse"><span class="verse-num">7</span> 여호와께서 내게 이르시되 너는 아이라 말하지 말고<br>내가 너를 누구에게 보내든지 너는 가며 내가 네게 무엇을 명령하든지 너는 말할지니라</div>
+        <div class="verse"><span class="verse-num">8</span> 너는 그들 때문에 두려워하지 말라<br>내가 너와 함께 하여 너를 구원하리라 나 여호와의 말이니라 하시고</div>
+        <div class="verse"><span class="verse-num">9</span> 여호와께서 그의 손을 내밀어 내 입에 대시며 여호와께서 내게 이르시되<br>보라 내가 내 말을 네 입에 두었노라</div>
+        <div class="verse"><span class="verse-num">10</span> 보라 내가 오늘 너를 여러 나라와 여러 왕국 위에 세워 네가 그것들을 뽑고<br>파괴하며 파멸하고 넘어뜨리며 건설하고 심게 하였느니라 하시니라</div>
+        <div class="verse"><span class="verse-num">11</span> 여호와의 말씀이 또 내게 임하니라 이르시되 예레미야야 네가 무엇을 보느냐 하시매<br>내가 대답하되 내가 살구나무 가지를 보나이다</div>
+        <div class="verse"><span class="verse-num">12</span> 여호와께서 내게 이르시되 네가 잘 보았도다<br>이는 내가 내 말을 지켜 그대로 이루려 함이라 하시니라</div>
+        <div class="verse"><span class="verse-num">13</span> 여호와의 말씀이 다시 내게 임하니라 이르시되 네가 무엇을 보느냐 대답하되<br>끓는 가마를 보나이다 그 윗면이 북에서부터 기울어졌나이다 하니</div>
+        <div class="verse"><span class="verse-num">14</span> 여호와께서 내게 이르시되<br>재앙이 북방에서 일어나 이 땅의 모든 주민들에게 부어지리라</div>
+        <div class="verse"><span class="verse-num">15</span> 내가 북방 왕국들의 모든 족속들을 부를 것인즉 그들이 와서 예루살렘 성문 어귀에<br>각기 자리를 정하고 그 사방 모든 성벽과 유다 모든 성읍들을 치리라<br>여호와의 말이니라</div>
+        <div class="verse"><span class="verse-num">16</span> 무리가 나를 버리고 다른 신들에게 분향하며 자기 손으로 만든 것들에 절하였은즉<br>내가 나의 심판을 그들에게 선고하여 그들의 모든 죄악을 징계하리라</div>
+        <div class="verse"><span class="verse-num">17</span> 그러므로 너는 네 허리를 동이고 일어나 내가 네게 명령한 바를 다 그들에게 말하라<br>그들 때문에 두려워하지 말라 네가 그들 앞에서 두려움을 당하지 않게 하리라</div>
+        <div class="verse"><span class="verse-num">18</span> 보라 내가 오늘 너를 그 온 땅과 유다 왕들과 그 지도자들과 그 제사장들과<br>그 땅 백성 앞에 견고한 성읍, 쇠기둥, 놋성벽이 되게 하였은즉</div>
+        <div class="verse"><span class="verse-num">19</span> 그들이 너를 치나 너를 이기지 못하리니<br>이는 내가 너와 함께 하여 너를 구원할 것임이니라 여호와의 말이니라</div>
+        </div>
+        <div class="chapter-title">예레미야 2장 (1~37절)<button class="listen-btn" onclick="listen(this,'ch2')">🔊 듣기</button></div>
+        <div id="ch2">
+        <div class="verse"><span class="verse-num">1</span> 여호와의 말씀이 내게 임하니라 이르시되</div>
+        <div class="verse"><span class="verse-num">2</span> 가서 예루살렘의 귀에 외칠지니라 여호와께서 이와 같이 말씀하시기를<br>내가 너를 위하여 네 청년 때의 인애와 네 신혼 때의 사랑을 기억하노니<br>곧 씨 뿌리지 못하는 땅, 그 광야에서 나를 따랐음이니라</div>
+        <div class="verse"><span class="verse-num">3</span> 이스라엘은 여호와를 위한 성물 곧 그의 소산 중 첫 열매이니<br>그를 삼키는 자면 모두 벌을 받아 재앙이 그들에게 닥치리라 여호와의 말씀이니라</div>
+        <div class="verse"><span class="verse-num">4</span> 야곱의 집과 이스라엘의 집 모든 족속들아 여호와의 말씀을 들으라</div>
+        <div class="verse"><span class="verse-num">5</span> 나 여호와가 이와 같이 말하노라 너희 조상들이 내게서 무슨 불의함을 보았기에<br>나를 멀리 하고 가서 헛된 것을 따라 헛되이 행하였느냐</div>
+        <div class="verse"><span class="verse-num">6</span> 그들이 우리를 애굽 땅에서 인도하여 내시고 광야<br>곧 사막과 구덩이 땅, 건조하고 사망의 그늘진 땅, 사람이 그 곳으로 다니지 아니하고<br>그 곳에 사람이 거주하지 아니하는 땅을<br>우리가 통과하게 하시던 여호와께서 어디 계시냐 하고 말하지 아니하였도다</div>
+        <div class="verse"><span class="verse-num">7</span> 내가 너희를 기름진 땅에 인도하여 그것의 열매와 그것의 아름다운 것을 먹게 하였거늘<br>너희가 이리로 들어와서는 내 땅을 더럽히고 내 기업을 역겨운 것으로 만들었으며</div>
+        <div class="verse"><span class="verse-num">8</span> 제사장들은 여호와께서 어디 계시냐 말하지 아니하였으며<br>율법을 다루는 자들은 나를 알지 못하며 관리들도 나에게 반역하며<br>선지자들은 바알의 이름으로 예언하고 무익한 것들을 따랐느니라</div>
+        <div class="verse"><span class="verse-num">9</span> 그러므로 내가 다시 싸우고 너희 자손들과도 싸우리라 여호와의 말씀이니라</div>
+        <div class="verse"><span class="verse-num">10</span> 너희는 깃딤 섬들에 건너가 보며 게달에도 사람을 보내<br>이같은 일이 있었는지를 자세히 살펴보라</div>
+        <div class="verse"><span class="verse-num">11</span> 어느 나라가 그들의 신들을 신 아닌 것과 바꾼 일이 있느냐<br>그러나 나의 백성은 그의 영광을 무익한 것과 바꾸었도다</div>
+        <div class="verse"><span class="verse-num">12</span> 너 하늘아 이 일로 말미암아 놀랄지어다<br>심히 떨지어다 두려워할지어다 여호와의 말씀이니라</div>
+        <div class="verse"><span class="verse-num">13</span> 내 백성이 두 가지 악을 행하였나니 곧 그들이 생수의 근원되는 나를 버린 것과<br>스스로 웅덩이를 판 것인데 그것은 그 물을 가두지 못할 터진 웅덩이들이니라</div>
+        <div class="verse"><span class="verse-num">14</span> 이스라엘이 종이냐 씨종이냐 어찌하여 포로가 되었느냐</div>
+        <div class="verse"><span class="verse-num">15</span> 어린 사자들이 그를 향하여 부르짖으며 소리를 질러 그의 땅을 황폐하게 하였으며<br>그의 성읍들은 불타서 주민이 없게 되었으며</div>
+        <div class="verse"><span class="verse-num">16</span> 놉과 다바네스의 자손도 네 정수리를 상하였으니</div>
+        <div class="verse"><span class="verse-num">17</span> 네 하나님 여호와가 너를 길로 인도할 때에 네가 그를 떠남으로 이를 자취함이 아니냐</div>
+        <div class="verse"><span class="verse-num">18</span> 네가 시홀의 물을 마시려고 애굽으로 가는 길에 있음은 어찌 됨이며<br>또 네가 그 강물을 마시려고 앗수르로 가는 길에 있음은 어찌 됨이냐</div>
+        <div class="verse"><span class="verse-num">19</span> 네 악이 너를 징계하겠고 네 반역이 너를 책망할 것이라<br>그런즉 네 하나님 여호와를 버림과 네 속에 나를 경외함이 없는 것이 악이요<br>고통인 줄 알라 주 만군의 여호와의 말씀이니라</div>
+        <div class="verse"><span class="verse-num">20</span> 네가 옛적부터 네 멍에를 꺾고 네 결박을 끊으며 말하기를<br>나는 순종하지 아니하리라 하고<br>모든 높은 산 위에서와 모든 푸른 나무 아래에서 너는 몸을 굽혀 행음하도다</div>
+        <div class="verse"><span class="verse-num">21</span> 내가 너를 순전한 참 종자 곧 귀한 포도나무로 심었거늘<br>내게 대하여 이방 포도나무의 악한 가지가 됨은 어찌 됨이냐</div>
+        <div class="verse"><span class="verse-num">22</span> 주 여호와의 말씀이니라 네가 잿물로 스스로 씻으며 네가 많은 비누를 쓸지라도<br>네 죄악이 내 앞에 그대로 있으리니</div>
+        <div class="verse"><span class="verse-num">23</span> 네가 어찌 말하기를 나는 더럽혀지지 아니하였다<br>바알들의 뒤를 따르지 아니하였다 하겠느냐<br>골짜기 속에 있는 네 길을 보라 네 행한 바를 알 것이니라<br>발이 빠른 암낙타가 그의 길을 어지러이 달리는 것과 같았으며</div>
+        <div class="verse"><span class="verse-num">24</span> 너는 광야에 익숙한 들암나귀들이 그들의 성욕이 일어나므로 헐떡거림 같았도다<br>그 발정기에 누가 그것을 막으리요<br>그것을 찾는 것들이 수고하지 아니하고 그 발정기에 만나리라</div>
+        <div class="verse"><span class="verse-num">25</span> 내가 또 말하기를 네 발을 제어하여 벗은 발이 되게 하지 말며<br>목을 갈하게 하지 말라 하였으나 오직 너는 말하기를 아니라 이는 헛된 말이라<br>내가 이방 신들을 사랑하였은즉 그를 따라 가겠노라 하도다</div>
+        <div class="verse"><span class="verse-num">26</span> 도둑이 붙들리면 수치를 당함 같이 이스라엘 집<br>곧 그들의 왕들과 지도자들과 제사장들과 선지자들이 수치를 당하였느니라</div>
+        <div class="verse"><span class="verse-num">27</span> 그들이 나무를 향하여 너는 나의 아버지라 하며 돌을 향하여 너는 나를 낳았다 하고<br>그들의 등을 내게로 돌리고 그들의 얼굴은 내게로 향하지 아니하다가<br>그들이 환난을 당할 때에는 이르기를 일어나 우리를 구원하소서 하리라</div>
+        <div class="verse"><span class="verse-num">28</span> 너를 위하여 네가 만든 네 신들이 어디 있느냐<br>그들이 네가 환난을 당할 때에 구원할 수 있으면 일어날 것이니라<br>유다여 너의 신들이 너의 성읍 수와 같도다</div>
+        <div class="verse"><span class="verse-num">29</span> 너희가 나에게 대항함은 어찌 됨이냐 너희가 다 내게 잘못하였느니라<br>여호와의 말씀이니라</div>
+        <div class="verse"><span class="verse-num">30</span> 내가 너희 자녀들을 때린 것이 무익함은 그들이 징계를 받아들이지 아니함이라<br>너희 칼이 사나운 사자 같이 너희 선지자들을 삼켰느니라</div>
+        <div class="verse"><span class="verse-num">31</span> 너희 이 세대여 여호와의 말을 들어 보라 내가 이스라엘에게 광야가 되었었느냐<br>캄캄한 땅이 되었었느냐 무슨 이유로 내 백성이 말하기를 우리는 놓였으니<br>다시 주께로 가지 아니하겠다 하느냐</div>
+        <div class="verse"><span class="verse-num">32</span> 처녀가 어찌 그의 패물을 잊겠느냐 신부가 어찌 그의 예복을 잊겠느냐<br>오직 내 백성은 나를 잊었나니 그 날 수는 셀 수 없거늘</div>
+        <div class="verse"><span class="verse-num">33</span> 네가 어찌 사랑을 얻으려고 네 행위를 아름답게 꾸미느냐<br>그러므로 네 행위를 악한 여자들에게까지 가르쳤으며</div>
+        <div class="verse"><span class="verse-num">34</span> 또 네 옷단에는 죄 없는 가난한 자를 죽인 피가 묻었나니<br>그들이 담 구멍을 뚫었기 때문이 아니라 오직 이 모든 일 때문이니라</div>
+        <div class="verse"><span class="verse-num">35</span> 그러나 너는 말하기를 나는 무죄하니 그의 진노가 참으로 내게서 떠났다 하거니와<br>보라 네 말이 나는 죄를 범하지 아니하였다 하였으므로 내가 너를 심판하리라</div>
+        <div class="verse"><span class="verse-num">36</span> 네가 어찌하여 네 길을 바꾸어 부지런히 돌아다니느냐<br>네가 앗수르로 말미암아 수치를 당함 같이<br>또한 애굽으로 말미암아 수치를 당할 것이라</div>
+        <div class="verse"><span class="verse-num">37</span> 네가 두 손으로 네 머리를 싸고 거기서도 나가리니<br>이는 네가 의지하는 자들을 나 여호와가 버렸으므로<br>네가 그들로 말미암아 형통하지 못할 것임이라</div>
+        </div>
+        <div class="chapter-title">예레미야 3장 (1~25절)<button class="listen-btn" onclick="listen(this,'ch3')">🔊 듣기</button></div>
+        <div id="ch3">
+        <div class="verse"><span class="verse-num">1</span> 그들이 말하기를 가령 사람이 그의 아내를 버리므로<br>그가 그에게서 떠나 타인의 아내가 된다 하자 남편이 그를 다시 받겠느냐<br>그리하면 그 땅이 크게 더러워지지 아니하겠느냐 하느니라<br>네가 많은 무리와 행음하고서도 내게로 돌아오려느냐 여호와의 말씀이니라</div>
+        <div class="verse"><span class="verse-num">2</span> 네 눈을 들어 헐벗은 산을 보라 네가 행음하지 아니한 곳이 어디 있느냐<br>네가 길 가에 앉아 사람들을 기다린 것이 광야에 있는 아라바 사람 같아서<br>음란과 행악으로 이 땅을 더럽혔도다</div>
+        <div class="verse"><span class="verse-num">3</span> 그러므로 단비가 그쳤고 늦은 비가 없어졌느니라<br>그럴지라도 네가 창녀의 낯을 가졌으므로 수치를 알지 못하느니라</div>
+        <div class="verse"><span class="verse-num">4</span> 네가 이제부터는 내게 부르짖기를<br>나의 아버지여 아버지는 나의 청년 시절의 보호자이시오니</div>
+        <div class="verse"><span class="verse-num">5</span> 노여움을 한없이 계속하시겠으며 끝까지 품으시겠나이까 하지 아니하겠느냐<br>보라 네가 이같이 말하여도 악을 행하여 네 욕심을 이루었느니라 하시니라</div>
+        <div class="verse"><span class="verse-num">6</span> 요시야 왕 때에 여호와께서 또 내게 이르시되<br>너는 배역한 이스라엘이 행한 바를 보았느냐<br>그가 모든 높은 산에 오르며 모든 푸른 나무 아래로 가서 거기서 행음하였도다</div>
+        <div class="verse"><span class="verse-num">7</span> 그가 이 모든 일들을 행한 후에 내가 말하기를 그가 내게로 돌아오리라 하였으나<br>아직도 내게로 돌아오지 아니하였고 그의 반역한 자매 유다는 그것을 보았느니라</div>
+        <div class="verse"><span class="verse-num">8</span> 내게 배역한 이스라엘이 간음을 행하였으므로<br>내가 그를 내쫓고 그에게 이혼서까지 주었으되<br>그의 반역한 자매 유다가 두려워하지 아니하고 자기도 가서 행음함을 내가 보았노라</div>
+        <div class="verse"><span class="verse-num">9</span> 그가 돌과 나무와 더불어 행음함을 가볍게 여기고 행음하여 이 땅을 더럽혔거늘</div>
+        <div class="verse"><span class="verse-num">10</span> 이 모든 일이 있어도 그의 반역한 자매<br>유다가 진심으로 내게 돌아오지 아니하고 거짓으로 할 뿐이니라 여호와의 말씀이니라</div>
+        <div class="verse"><span class="verse-num">11</span> 여호와께서 내게 이르시되<br>배역한 이스라엘은 반역한 유다보다 자신이 더 의로움이 나타났나니</div>
+        <div class="verse"><span class="verse-num">12</span> 너는 가서 북을 향하여 이 말을 선포하여 이르라 여호와께서 이르시되<br>배역한 이스라엘아 돌아오라 나의 노한 얼굴을 너희에게로 향하지 아니하리라<br>나는 긍휼이 있는 자라 노를 한없이 품지 아니하느니라 여호와의 말씀이니라</div>
+        <div class="verse"><span class="verse-num">13</span> 너는 오직 네 죄를 자복하라 이는 네 하나님 여호와를 배반하고<br>네 길로 달려 이방인들에게로 나아가<br>모든 푸른 나무 아래로 가서 내 목소리를 듣지 아니하였음이라 여호와의 말씀이니라</div>
+        <div class="verse"><span class="verse-num">14</span> 여호와의 말씀이니라 배역한 자식들아 돌아오라 나는 너희 남편임이라<br>내가 너희를 성읍에서 하나와 족속 중에서 둘을 택하여 너희를 시온으로 데려오겠고</div>
+        <div class="verse"><span class="verse-num">15</span> 내가 또 내 마음에 합한 목자들을 너희에게 주리니<br>그들이 지식과 명철로 너희를 양육하리라</div>
+        <div class="verse"><span class="verse-num">16</span> 여호와의 말씀이니라 너희가 이 땅에서 번성하여 많아질 때에는<br>사람들이 여호와의 언약궤를 다시는 말하지 아니할 것이요 생각하지 아니할 것이요<br>기억하지 아니할 것이요 찾지 아니할 것이요 다시는 만들지 아니할 것이며</div>
+        <div class="verse"><span class="verse-num">17</span> 그 때에 예루살렘이 그들에게 여호와의 보좌라 일컬음이 되며<br>모든 백성이 그리로 모이리니 곧 여호와의 이름으로 말미암아 예루살렘에 모이고<br>다시는 그들의 악한 마음의 완악한 대로 그들이 행하지 아니할 것이며</div>
+        <div class="verse"><span class="verse-num">18</span> 그 때에 유다 족속이 이스라엘 족속과 동행하여 북에서부터 나와서<br>내가 너희 조상들에게 기업으로 준 땅에 그들이 함께 이르리라</div>
+        <div class="verse"><span class="verse-num">19</span> 내가 말하기를 내가 어떻게 하든지 너를 자녀들 중에 두며<br>허다한 나라들 중에 아름다운 기업인 이 귀한 땅을 네게 주리라 하였고<br>내가 다시 말하기를<br>너희가 나를 나의 아버지라 하고 나를 떠나지 말 것이니라 하였노라</div>
+        <div class="verse"><span class="verse-num">20</span> 그런데 이스라엘 족속아 마치 아내가 그의 남편을 속이고 떠나감 같이<br>너희가 확실히 나를 속였느니라 여호와의 말씀이니라</div>
+        <div class="verse"><span class="verse-num">21</span> 소리가 헐벗은 산 위에서 들리니 곧 이스라엘 자손이 애곡하며 간구하는 것이라<br>그들이 그들의 길을 굽게 하며 자기 하나님 여호와를 잊어버렸음이로다</div>
+        <div class="verse"><span class="verse-num">22</span> 배역한 자식들아 돌아오라 내가 너희의 배역함을 고치리라 하시니라<br>보소서 우리가 주께 왔사오니 주는 우리 하나님 여호와이심이니이다</div>
+        <div class="verse"><span class="verse-num">23</span> 작은 산들과 큰 산 위에서 떠드는 것은 참으로 헛된 일이라<br>이스라엘의 구원은 진실로 우리 하나님 여호와께 있나이다</div>
+        <div class="verse"><span class="verse-num">24</span> 부끄러운 그것이 우리가 청년의 때로부터<br>우리 조상들의 산업인 양 떼와 소 떼와 아들들과 딸들을 삼켰사온즉</div>
+        <div class="verse"><span class="verse-num">25</span> 우리는 수치 중에 눕겠고 우리의 치욕이 우리를 덮을 것이니<br>이는 우리와 우리 조상들이 청년의 때로부터<br>오늘까지 우리 하나님 여호와께 범죄하여<br>우리 하나님 여호와의 목소리에 순종하지 아니하였음이니이다</div>
+        </div>
+        <div class="chapter-title">예레미야 4장 (1~31절)<button class="listen-btn" onclick="listen(this,'ch4')">🔊 듣기</button></div>
+        <div id="ch4">
+        <div class="verse"><span class="verse-num">1</span> 여호와께서 이르시되 이스라엘아 네가 돌아오려거든 내게로 돌아오라<br>네가 만일 나의 목전에서 가증한 것을 버리고 네가 흔들리지 아니하며</div>
+        <div class="verse"><span class="verse-num">2</span> 진실과 정의와 공의로 여호와의 삶을 두고 맹세하면<br>나라들이 나로 말미암아 스스로 복을 빌며 나로 말미암아 자랑하리라</div>
+        <div class="verse"><span class="verse-num">3</span> 여호와께서 유다와 예루살렘 사람에게 이와 같이 이르노라<br>너희 묵은 땅을 갈고 가시덤불에 파종하지 말라</div>
+        <div class="verse"><span class="verse-num">4</span> 유다인과 예루살렘 주민들아 너희는 스스로 할례를 행하여<br>너희 마음 가죽을 베고 나 여호와께 속하라 그리하지 아니하면<br>너희 악행으로 말미암아 나의 분노가 불 같이 일어나 사르리니 그것을 끌 자가 없으리라</div>
+        <div class="verse"><span class="verse-num">5</span> 너희는 유다에 선포하며 예루살렘에 공포하여 이르기를 이 땅에서 나팔을 불라 하며<br>또 크게 외쳐 이르기를 너희는 모이라 우리가 견고한 성으로 들어가자 하고</div>
+        <div class="verse"><span class="verse-num">6</span> 시온을 향하여 깃발을 세우라, 도피하라, 지체하지 말라,<br>내가 북방에서 재난과 큰 멸망을 가져오리라</div>
+        <div class="verse"><span class="verse-num">7</span> 사자가 그 수풀에서 올라왔으며 나라들을 멸하는 자가 나아 왔으되<br>네 땅을 황폐하게 하려고 이미 그의 처소를 떠났은즉<br>네 성읍들이 황폐하여 주민이 없게 되리니</div>
+        <div class="verse"><span class="verse-num">8</span> 이로 말미암아 너희는 굵은 베를 두르고 애곡하라<br>이는 여호와의 맹렬한 노가 아직 너희에게서 돌이키지 아니하였음이라</div>
+        <div class="verse"><span class="verse-num">9</span> 여호와의 말씀이니라 그 날에 왕과 지도자들은 낙심할 것이며<br>제사장들은 놀랄 것이며 선지자들은 깜짝 놀라리라</div>
+        <div class="verse"><span class="verse-num">10</span> 내가 이르되 슬프도소이다<br>주 여호와여 주께서 진실로 이 백성과 예루살렘을 크게 속이셨나이다 이르시기를<br>너희에게 평강이 있으리라 하시더니 칼이 생명에 이르렀나이다</div>
+        <div class="verse"><span class="verse-num">11</span> 그 때에 이 백성과 예루살렘에 전할 자가 있어서<br>뜨거운 바람이 광야에 있는 헐벗은 산에서 내 딸 백성에게 불어온다 하리라<br>이는 키질하기 위함도 아니요 정결하게 하려 함도 아니며</div>
+        <div class="verse"><span class="verse-num">12</span> 이보다 더 강한 바람이 나를 위하여 오리니 이제 내가 그들에게 심판을 행할 것이라</div>
+        <div class="verse"><span class="verse-num">13</span> 보라 그가 구름 같이 올라오나니 그의 병거는 회오리바람 같고<br>그의 말들은 독수리보다 빠르도다 우리에게 화 있도다 우리는 멸망하도다 하리라</div>
+        <div class="verse"><span class="verse-num">14</span> 예루살렘아 네 마음의 악을 씻어 버리라 그리하면 구원을 얻으리라<br>네 악한 생각이 네 속에 얼마나 오래 머물겠느냐</div>
+        <div class="verse"><span class="verse-num">15</span> 단에서 소리를 선포하며 에브라임 산에서 재앙을 공포하는도다</div>
+        <div class="verse"><span class="verse-num">16</span> 너희는 여러 나라에 전하며 또 예루살렘에 알리기를 에워싸고 치는 자들이<br>먼 땅에서부터 와서 유다 성읍들을 향하여 소리를 지른다 하라</div>
+        <div class="verse"><span class="verse-num">17</span> 그들이 밭을 지키는 자 같이 예루살렘을 에워싸나니<br>이는 그가 나를 거역했기 때문이니라 여호와의 말씀이니라</div>
+        <div class="verse"><span class="verse-num">18</span> 네 길과 행위가 이 일들을 부르게 하였나니 이는 네가 악함이라<br>그 고통이 네 마음에까지 미치느니라</div>
+        <div class="verse"><span class="verse-num">19</span> 슬프고 아프다 내 마음속이 아프고 내 마음이 답답하여 잠잠할 수 없으니<br>이는 나의 심령이 나팔 소리와 전쟁의 경보를 들음이로다</div>
+        <div class="verse"><span class="verse-num">20</span> 패망에 패망이 연속하여 온 땅이 탈취를 당하니<br>나의 장막과 휘장은 갑자기 파멸되도다</div>
+        <div class="verse"><span class="verse-num">21</span> 내가 저 깃발을 보며 나팔 소리 듣기를 어느 때까지 할꼬</div>
+        <div class="verse"><span class="verse-num">22</span> 내 백성은 나를 알지 못하는 어리석은 자요 지각이 없는 미련한 자식이라<br>악을 행하기에는 지각이 있으나 선을 행하기에는 무지하도다</div>
+        <div class="verse"><span class="verse-num">23</span> 보라 내가 땅을 본즉 혼돈하고 공허하며 하늘에는 빛이 없으며</div>
+        <div class="verse"><span class="verse-num">24</span> 내가 산들을 본즉 다 진동하며 작은 산들도 요동하며</div>
+        <div class="verse"><span class="verse-num">25</span> 내가 본즉 사람이 없으며 공중의 새가 다 날아갔으며</div>
+        <div class="verse"><span class="verse-num">26</span> 보라 내가 본즉 좋은 땅이 황무지가 되었으며<br>그 모든 성읍이 여호와의 앞 그의 맹렬한 진노 앞에 무너졌으니</div>
+        <div class="verse"><span class="verse-num">27</span> 여호와께서 이와 같이 말씀하시길 이 온 땅이 황폐할 것이나<br>내가 진멸하지는 아니할 것이며</div>
+        <div class="verse"><span class="verse-num">28</span> 이로 말미암아 땅이 슬퍼할 것이며 위의 하늘이 어두울 것이라<br>내가 이미 말하였으며 작정하였고 후회하지 아니하였은즉<br>또한 거기서 돌이키지 아니하리라 하셨음이로다</div>
+        <div class="verse"><span class="verse-num">29</span> 기병과 활 쏘는 자의 함성으로 말미암아 모든 성읍 사람들이 도망하여<br>수풀에 들어가고 바위에 기어오르며<br>각 성읍이 버림을 당하여 거기 사는 사람이 없나니</div>
+        <div class="verse"><span class="verse-num">30</span> 멸망을 당한 자여 네가 어떻게 하려느냐 네가 붉은 옷을 입고 금장식으로 단장하고<br>눈을 그려 꾸밀지라도 네가 화장한 것이 헛된 일이라<br>연인들이 너를 멸시하여 네 생명을 찾느니라</div>
+        <div class="verse"><span class="verse-num">31</span> 내가 소리를 들은즉 여인의 해산하는 소리 같고 초산하는 자의 고통하는 소리 같으니<br>이는 시온의 딸의 소리라 그가 헐떡이며 그의 손을 펴고 이르기를<br>내게 화가 있도다 죽이는 자로 말미암아 나의 심령이 피곤하도다 하는도다</div>
+        </div>
+        <div class="chapter-title">예레미야 5장 (1~31절)<button class="listen-btn" onclick="listen(this,'ch5')">🔊 듣기</button></div>
+        <div id="ch5">
+        <div class="verse"><span class="verse-num">1</span> 너희는 예루살렘 거리로 빨리 다니며 그 넓은 거리에서 찾아보고 알라<br>너희가 만일 정의를 행하며 진리를 구하는 자를 한 사람이라도 찾으면<br>내가 이 성읍을 용서하리라</div>
+        <div class="verse"><span class="verse-num">2</span> 그들이 여호와께서 살아 계심을 두고 맹세할지라도 실상은 거짓 맹세니라</div>
+        <div class="verse"><span class="verse-num">3</span> 여호와여 주의 눈이 진리를 찾지 아니하시나이까 주께서 그들을 치셨을지라도<br>그들이 아픈 줄을 알지 못하며 그들을 멸하셨을지라도 그들이 징계를 받지 아니하고<br>그들의 얼굴을 바위보다 굳게 하여 돌아오기를 싫어하므로</div>
+        <div class="verse"><span class="verse-num">4</span> 내가 말하기를 이 무리는 비천하고 어리석은 것뿐이라<br>여호와의 길, 자기 하나님의 법을 알지 못하니</div>
+        <div class="verse"><span class="verse-num">5</span> 내가 지도자들에게 가서 그들에게 말하리라 그들은 여호와의 길,<br>자기 하나님의 법을 안다 하였더니 그들도 일제히 멍에를 꺾고 결박을 끊은지라</div>
+        <div class="verse"><span class="verse-num">6</span> 그러므로 수풀에서 나오는 사자가 그들을 죽이며 사막의 이리가 그들을 멸하며<br>표범이 성읍들을 엿본즉 그리로 나오는 자마다 찢기리니<br>이는 그들의 허물이 많고 반역이 심함이니이다</div>
+        <div class="verse"><span class="verse-num">7</span> 내가 어찌 너를 용서하겠느냐 네 자녀가 나를 버리고 신이 아닌 것들로 맹세하였으며<br>내가 그들을 배불리 먹인즉 그들이 간음하며 창기의 집에 허다히 모이며</div>
+        <div class="verse"><span class="verse-num">8</span> 그들은 두루 다니는 살진 수말 같이 각기 이웃의 아내를 따르며 소리지르는도다</div>
+        <div class="verse"><span class="verse-num">9</span> 여호와의 말씀이니라 내가 어찌 이 일들에 대하여 벌하지 아니하겠으며<br>내 마음이 이런 나라에 보복하지 않겠느냐</div>
+        <div class="verse"><span class="verse-num">10</span> 너희는 그 성벽에 올라가 무너뜨리되 다 무너뜨리지 말고 그 가지만 꺾어 버리라<br>여호와의 것이 아님이니라</div>
+        <div class="verse"><span class="verse-num">11</span> 여호와의 말씀이니라 이스라엘의 집과 유다의 집이 내게 심히 반역하였느니라</div>
+        <div class="verse"><span class="verse-num">12</span> 그들이 여호와를 인정하지 아니하며 말하기를 여호와께서는 계시지 아니하니<br>재앙이 우리에게 임하지 아니할 것이요 우리가 칼과 기근을 보지 아니할 것이며</div>
+        <div class="verse"><span class="verse-num">13</span> 선지자들은 바람이라 말씀이 그들의 속에 있지 아니한즉<br>그같이 그들이 당하리라 하느니라</div>
+        <div class="verse"><span class="verse-num">14</span> 그러므로 만군의 하나님 여호와께서 이와 같이 말씀하시니라<br>너희가 이 말을 하였은즉 볼지어다 내가 네 입에 있는 나의 말을 불이 되게 하고<br>이 백성을 나무가 되게 하여 불사르리라</div>
+        <div class="verse"><span class="verse-num">15</span> 여호와의 말씀이니라 이스라엘 집이여 보라<br>내가 한 나라를 먼 곳에서 너희에게로 오게 하리니 곧 강하고 오랜 민족이라<br>그 나라 말을 네가 알지 못하며 그 말을 네가 깨닫지 못하느니라</div>
+        <div class="verse"><span class="verse-num">16</span> 그 화살통은 열린 무덤이요 그 사람들은 다 용사라</div>
+        <div class="verse"><span class="verse-num">17</span> 그들이 네 자녀들이 먹을 추수 곡물과 양식을 먹으며 네 양 떼와 소 떼를 먹으며<br>네 포도나무와 무화과나무 열매를 먹으며 네가 믿는 견고한 성들을 칼로 파멸하리라</div>
+        <div class="verse"><span class="verse-num">18</span> 여호와의 말씀이니라 그 때에도 내가 너희를 진멸하지는 아니하리라</div>
+        <div class="verse"><span class="verse-num">19</span> 그들이 만일 이르기를 우리 하나님 여호와께서 어찌하여 이 모든 일을<br>우리에게 행하셨느냐 하거든 너는 그들에게 이르기를 너희가 여호와를 버리고<br>너희 땅에서 이방 신들을 섬겼은즉<br>이와 같이 너희 것이 아닌 땅에서 이방인들을 섬기리라 하라</div>
+        <div class="verse"><span class="verse-num">20</span> 너는 이를 야곱 집에 선포하며 유다에 공포하여 이르기를</div>
+        <div class="verse"><span class="verse-num">21</span> 어리석고 지각이 없으며 눈이 있어도 보지 못하며 귀가 있어도 듣지 못하는 백성이여<br>이를 들을지어다</div>
+        <div class="verse"><span class="verse-num">22</span> 여호와의 말씀이니라 너희가 나를 두려워하지 아니하느냐<br>내 앞에서 떨지 아니하겠느냐 내가 모래를 두어 바다의 한계를 삼되<br>그것으로 영원한 한계를 삼고 지나치지 못하게 하였으므로<br>파도가 거세게 이나 그것을 이기지 못하며 뛰노나 그것을 넘지 못하느니라</div>
+        <div class="verse"><span class="verse-num">23</span> 그러나 너희 백성은 배반하며 반역하는 마음이 있어서 이미 배반하고 갔으며</div>
+        <div class="verse"><span class="verse-num">24</span> 또 너희 마음으로 우리에게 이른 비와 늦은 비를 때를 따라 주시며<br>우리를 위하여 추수 기한을 정하시는<br>우리 하나님 여호와를 경외하자 말하지도 아니하니</div>
+        <div class="verse"><span class="verse-num">25</span> 너희 허물이 이러한 일들을 물리쳤고 너희 죄가 너희로부터 좋은 것을 막았느니라</div>
+        <div class="verse"><span class="verse-num">26</span> 내 백성 가운데 악인이 있어서<br>새 사냥꾼이 매복함 같이 지키며 덫을 놓아 사람을 잡으며</div>
+        <div class="verse"><span class="verse-num">27</span> 새장에 새들이 가득함 같이 너희 집들에 속임이 가득하도다<br>그러므로 너희가 번창하고 거부가 되어</div>
+        <div class="verse"><span class="verse-num">28</span> 살지고 윤택하며 또 행위가 심히 악하여 자기 이익을 얻으려고 송사<br>곧 고아의 송사를 공정하게 하지 아니하며 빈민의 재판을 공정하게 판결하지 아니하니</div>
+        <div class="verse"><span class="verse-num">29</span> 내가 이 일들에 대하여 벌하지 아니하겠으며<br>내 마음이 이같은 나라에 보복하지 아니하겠느냐 여호와의 말씀이니라</div>
+        <div class="verse"><span class="verse-num">30</span> 이 땅에 무섭고 놀라운 일이 있도다</div>
+        <div class="verse"><span class="verse-num">31</span> 선지자들은 거짓을 예언하며 제사장들은 자기 권력으로 다스리며<br>내 백성은 그것을 좋게 여기니 마지막에는 너희가 어찌하려느냐</div>
+        </div>
+        <p class="amen-text">
+            이 말씀은 살아계신 하나님의 말씀입니다. 아멘
+        </p>
+    </div>
+
+    <div class="confession-box lords-prayer-box">
+        <div class="confession-title">주기도문</div>
+        하늘에 계신 우리 아버지,<br>
+        아버지의 이름을 거룩하게 하시며 아버지의 나라가 오게 하시며,<br>
+        아버지의 뜻이 하늘에서와 같이 땅에서도 이루어지게 하소서.<br>
+        오늘 우리에게 일용할 양식을 주시고,<br>
+        우리가 우리에게 잘못한 사람을 용서하여 준 것같이 우리 죄를 용서하여 주시고,<br>
+        우리를 시험에 빠지지 않게 하시고 악에서 구하소서.<br>
+        나라와 권능과 영광이 영원히 아버지의 것입니다. 아멘.
+    </div>
+
+    <div class="closing-words">
+        모든 성경은 유익합니다.<br>
+        모든 성경을 모든 가정에서<br>
+        성경 말씀을 읽고 듣게 되면 성경말씀은 마음판에 새겨져 삶이 말씀을 증거할 것입니다.<br>
+        <span class="closing-highlight">성경 한 권이면 충분합니다.</span>
+    </div>
+
+    <div class="footer">
+        &copy; 예수님을 읽다, 예수님을 살다 · 정재학 목사
+    </div>
+
+</div>
+
+    <div class="nav-row"><a href="G144I6166.html">◀ 이전</a><a href="G146J0610.html">다음 ▶</a></div>
+
+
+</div>
+<a class="home-btn" href="index.html">☰ 목록</a>
+<div class="font-ctrl" aria-label="글자 크기">
+    <button type="button" onclick="fontStep(-1)" aria-label="글자 작게">가<small>−</small></button>
+    <span id="fontLv">100%</span>
+    <button type="button" onclick="fontStep(1)" aria-label="글자 크게">가<small>+</small></button>
+</div>
+<script>
+// 글자 크기: 이 기기에 저장되어 다음에 열어도 유지됩니다
+(function(){
+  var LV=[0.85,1,1.15,1.3,1.5], KEY='rj-font', c=document.querySelector('.container');
+  var i=parseInt(localStorage.getItem(KEY)||'1',10); if(!(i>=0&&i<LV.length)) i=1;
+  function apply(){ c.style.zoom=LV[i]; document.getElementById('fontLv').textContent=Math.round(LV[i]*100)+'%'; }
+  window.fontStep=function(d){ i=Math.max(0,Math.min(LV.length-1,i+d)); localStorage.setItem(KEY,i); apply(); };
+  apply();
+})();
+</script>
+
+<script>
+// 성경 듣기: 임시로 기기의 음성 읽기 기능을 사용합니다 (추후 리딩지저스 앱 음성으로 교체 예정)
+function listen(btn, id){
+  const s = window.speechSynthesis;
+  if(!s){ alert('이 기기에서는 음성 읽기를 지원하지 않습니다.'); return; }
+  const wasOn = btn.classList.contains('on');
+  s.cancel(); document.querySelectorAll('.listen-btn.on').forEach(b=>{b.classList.remove('on'); b.textContent='🔊 듣기';});
+  if(wasOn) return;
+  const el = document.getElementById(id);
+  const text = [...el.querySelectorAll('.verse')].map(v=>v.textContent.replace(/^\s*[\d\-]+\s*/,'')).join(' ');
+  const u = new SpeechSynthesisUtterance(text); u.lang='ko-KR'; u.rate=0.95;
+  u.onend = ()=>{btn.classList.remove('on'); btn.textContent='🔊 듣기';};
+  btn.classList.add('on'); btn.textContent='⏹ 멈춤'; s.speak(u);
+}
+</script>
+</body>
+</html>

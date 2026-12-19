@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>LIVING JESUS 06 Weekly 소그룹 모임 나눔지 · 신명기 1~34장</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+            font-size: 20px; 
+            line-height: 1.9;
+            color: #222222;
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* --- 1. 상단 타이틀 섹션 --- */
+        .header-section {
+            text-align: center;
+            background-color: #1a365d;
+            color: #ffffff;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(26, 54, 93, 0.2);
+        }
+        .header-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 15px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 15px;
+        }
+        .header-section .sub-title {
+            font-size: 22px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin: 8px 0;
+        }
+
+        /* --- 공통 박스 디자인 --- */
+        .confession-box {
+            background-color: #fef8ec;
+            border: 2px solid #f6e0b5;
+            border-left: 8px solid #d69e2e;
+            padding: 20px 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .confession-title {
+            font-weight: 800;
+            color: #975a16;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-decoration: underline;
+            text-underline-position: under;
+        }
+        
+        .lords-prayer-box {
+            background-color: #ebf8ff;
+            border: 2px solid #bee3f8;
+            border-left: 8px solid #3182ce;
+        }
+        .lords-prayer-box .confession-title {
+            color: #2b6cb0;
+        }
+
+        /* --- 2. 찬송가 섹션 --- */
+        .hymn-section {
+            text-align: center;
+            margin: 50px 0;
+            background-color: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .hymn-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .hymn-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 3. 5가지 포인트 섹션 --- */
+        .points-wrapper {
+            background-color: #f0fdf4;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            border: 1px solid #bbf7d0;
+        }
+        .points-main-title {
+            color: #166534;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #86efac;
+            padding-bottom: 15px;
+        }
+        
+        .point-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 6px solid #22c55e;
+            font-size: 20px;
+        }
+        .point-title {
+            display: block;
+            font-weight: 800;
+            color: #15803d;
+            font-size: 22px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0fdf4;
+        }
+        .quote {
+            background-color: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 10px 15px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* --- 도입 문구 --- */
+        .intro-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #2b6cb0;
+            margin: 50px 0;
+            background-color: #ebf8ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* --- 4. 성경 본문 섹션 --- */
+        .bible-section {
+            margin-top: 60px;
+        }
+        .bible-main-title {
+            color: #2c5282;
+            font-size: 28px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chapter-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #c53030;
+            margin: 50px 0 20px 0;
+            background-color: #fff5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 6px solid #c53030;
+        }
+        .verse {
+            margin-bottom: 12px;
+            font-size: 22px; 
+            text-align: justify;
+        }
+        .verse-num {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-weight: bold;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .amen-text {
+            text-align: right;
+            font-weight: 800;
+            font-size: 24px;
+            color: #e53e3e;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #e2e8f0;
+        }
+
+        /* --- 5. 마무리 및 푸터 --- */
+        .closing-words {
+            text-align: center;
+            margin: 60px 0 40px 0;
+            padding: 40px 30px;
+            background-color: #2d3748;
+            color: #f7fafc;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .closing-highlight {
+            color: #ecc94b;
+            font-size: 26px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #718096;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; }
+            .header-section h1 { font-size: 24px; }
+            .header-section .sub-title { font-size: 18px; }
+            .points-main-title { font-size: 22px; }
+            .point-title { font-size: 20px; }
+            .verse { font-size: 20px; }
+        }
+    
+        .header-section .series { font-size: 18px; color: #fbd38d; letter-spacing: 2px; font-weight: 700; margin: 0 0 6px 0; }
+        .hymn-pick { text-align:left; background:#fff; border:1px dashed #a0aec0; border-radius:10px; padding:15px 20px; margin:15px auto 0; max-width:560px; font-size:18px; }
+        .hymn-pick b { color:#2b6cb0; }
+        .hymn-placeholder { margin:15px auto 0; max-width:560px; height:180px; border:2px dashed #cbd5e0; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#a0aec0; font-size:18px; background:#fff; }
+        .help-box { background:#fffaf0; border:2px solid #fbd38d; border-left:8px solid #dd6b20; border-radius:12px; padding:25px 25px; margin:40px 0; }
+        .help-title { font-size:24px; font-weight:800; color:#c05621; margin-bottom:15px; }
+        .help-box p { margin:0 0 16px 0; font-size:21px; text-align:justify; }
+        .help-box p { line-height:1.9; text-align:left; word-break:keep-all; }
+        .help-box .hl { font-weight:800; color:#1a202c; background:linear-gradient(transparent 58%, #fde68a 58%); padding:0 2px; }
+        .help-box .hl-key { font-weight:800; color:#c53030; background:linear-gradient(transparent 58%, #fed7d7 58%); padding:0 2px; }
+        .read-tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+        .rt { font-size:17px; padding:5px 12px; border-radius:20px; background:#fff; border:1px solid #fbd38d; color:#4a5568; }
+        .rt b { margin-right:4px; }
+        .rt.basic b { color:#2b6cb0; }
+        .rt.core { background:#fff5f5; border-color:#feb2b2; }
+        .rt.core b { color:#c53030; }
+        .help-theme { font-size:23px; font-weight:800; color:#1a202c; margin:4px 0 14px; padding-left:12px; border-left:5px solid #dd6b20; line-height:1.5; }
+        .src-note { font-size:15px; color:#718096; text-align:right; margin-top:5px; }
+        .listen-btn { display:inline-block; margin-left:10px; padding:2px 14px; font-size:16px; border-radius:20px; border:1px solid #3182ce; background:#ebf8ff; color:#2b6cb0; cursor:pointer; vertical-align:middle; }
+        .listen-btn.on { background:#3182ce; color:#fff; }
+        .nav-row { display:flex; justify-content:space-between; gap:10px; margin:30px 0 10px; flex-wrap:wrap; }
+        .nav-row a { flex:1; text-align:center; padding:12px; border-radius:10px; background:#edf2f7; color:#1a365d; text-decoration:none; font-weight:700; font-size:18px; }
+        .home-btn { position:fixed; right:16px; bottom:18px; z-index:50; background:#1a365d; color:#fff; text-decoration:none; font-weight:800; font-size:18px; padding:12px 20px; border-radius:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+        .font-ctrl { position:fixed; left:16px; bottom:18px; z-index:50; display:flex; align-items:center; gap:4px; background:#fff; border:1px solid #cbd5e0; border-radius:30px; padding:4px; box-shadow:0 4px 12px rgba(0,0,0,0.18); font-family:inherit; }
+        .font-ctrl button { border:none; background:#edf2f7; color:#1a365d; font-weight:800; font-size:18px; width:48px; height:40px; border-radius:22px; cursor:pointer; font-family:inherit; }
+        .font-ctrl button small { font-size:14px; margin-left:1px; }
+        .font-ctrl span { font-size:13px; color:#4a5568; min-width:40px; text-align:center; }
+        .home-btn:hover { background:#2b6cb0; }
+        body { padding-bottom:70px; }
+        .slides { display:grid; grid-template-columns:1fr; gap:18px; }
+        .slide { border-radius:10px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.12); background:#fff; position:relative; cursor:zoom-in; }
+        .slide img { width:100%; display:block; }
+        .slide .no { position:absolute; top:8px; right:10px; background:rgba(26,54,93,0.85); color:#fff; font-size:14px; padding:2px 10px; border-radius:12px; }
+        .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:99; align-items:center; justify-content:center; flex-direction:column; }
+        .lightbox.show { display:flex; }
+        .lightbox img { max-width:100vw; max-height:85vh; }
+        .lightbox .bar { color:#fff; margin-top:12px; font-size:18px; display:flex; gap:20px; align-items:center; }
+        .lightbox button { font-size:20px; padding:8px 18px; border-radius:8px; border:none; background:#e2e8f0; cursor:pointer; }
+        .sheet-head { background:#ea580c; color:#fff; font-weight:800; font-size:22px; padding:8px 15px; border-radius:6px; margin:35px 0 15px; }
+        .sheet-item { font-size:21px; margin:0 0 18px 0; line-height:2.1; }
+        .blank { display:inline-block; min-width:90px; border-bottom:2px solid #1a365d; text-align:center; color:transparent; cursor:pointer; padding:0 6px; border-radius:4px; background:#f7fafc; }
+        .blank.open { color:#c53030; font-weight:800; background:#fff5f5; }
+        .think { background:#ebf8ff; border-left:8px solid #2b6cb0; border-radius:10px; padding:18px 20px; color:#1e40af; font-weight:700; font-size:21px; margin:25px 0; }
+        .think .t { color:#c53030; font-size:22px; margin-bottom:8px; }
+        .memo { width:100%; box-sizing:border-box; min-height:90px; font-size:18px; padding:10px; border:1px solid #cbd5e0; border-radius:8px; font-family:inherit; margin:6px 0 4px; }
+        .memo-note { font-size:14px; color:#a0aec0; }
+        .week-card { border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin:20px 0; }
+        .week-card h3 { margin:0 0 12px; color:#1a365d; font-size:22px; }
+        .week-card a { display:block; padding:10px 14px; margin:6px 0; border-radius:8px; background:#f7fafc; color:#2d3748; text-decoration:none; font-size:19px; }
+        .week-card a.rj { background:#ebf8ff; font-weight:700; }
+        .week-card a.lj { background:#fff7ed; font-weight:700; }
+        .intro-card { background:#f7fafc; }
+        .intro-head { font-size:20px; font-weight:800; color:#1a365d; margin-bottom:10px; word-break:keep-all; line-height:1.5; }
+        .week-card summary { font-size:21px; font-weight:800; color:#1a365d; cursor:pointer; padding:4px 0; }
+        .week-card[open] summary { margin-bottom:10px; }
+        .week-card a.off { color:#a0aec0; font-weight:400; }
+        .week-card a.off small { font-size:14px; }
+        .week-card a.vid { background:#fff5f5; color:#9b2c2c; font-weight:700; border:1px solid #fed7d7; }
+        .vid-ic { display:inline-block; background:#e53e3e; color:#fff; border-radius:6px; font-size:13px; padding:1px 7px; margin-right:4px; vertical-align:middle; }
+
+        /* ===== 화면 크기 자동 맞춤 (휴대폰 · 태블릿 · PC) ===== */
+        html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+        img { max-width:100%; height:auto; }
+        .verse, .help-box p, .sheet-item, .closing-words, .intro-text, .help-title, .help-theme, .hymn-pick, .think { word-break:keep-all; overflow-wrap:break-word; }
+        .verse { text-align:left; padding-left:44px; text-indent:-44px; }
+        .verse-num { text-indent:0; }
+        /* 휴대폰 (세로) */
+        @media (max-width: 600px) {
+            body { padding:0; font-size:18px; }
+            .container { border-radius:0; box-shadow:none; padding:18px 14px 30px; }
+            .header-section { padding:26px 14px; border-radius:12px; }
+            .header-section h1 { font-size:23px; }
+            .chapter-title { font-size:22px; }
+            .verse { font-size:19px; line-height:1.85; }
+            .help-box { padding:18px 16px; margin:28px 0; border-left-width:6px; }
+            .help-title { font-size:21px; }
+            .help-box p { font-size:19px; }
+            .sheet-item, .think { font-size:19px; }
+            .sheet-head { font-size:20px; }
+            .home-btn { font-size:16px; padding:10px 16px; right:12px; bottom:14px; }
+        }
+        /* 작은 휴대폰 */
+        @media (max-width: 360px) {
+            .verse, .help-box p, .sheet-item { font-size:18px; }
+            .header-section h1 { font-size:21px; }
+        }
+        /* 태블릿 (갤럭시탭 · 아이패드) */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body { padding:20px 16px; }
+            .container { max-width:none; padding:36px 40px; }
+            .verse { font-size:23px; line-height:1.95; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+        /* PC · 태블릿 가로 */
+        @media (min-width: 1025px) {
+            .container { max-width:960px; padding:44px 56px; }
+            .verse { font-size:23px; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <p class="series">LIVING JESUS 06 Weekly</p>
+        <h1>예수님을 읽다, 예수님을 살다</h1>
+        <p class="sub-title">소그룹 모임 나눔지</p>
+        <p class="sub-title">신명기 1~34장</p>
+    </div>
+
+    <div class="sheet-head">1. 환영의 나눔 / 진행: 리더</div>
+    <div class="sheet-item">한 주간의 삶 속에서 누린 기쁨과 은혜와 근황을 나눕니다.</div>
+
+    <div class="sheet-head">2. 말씀의 나눔 <span style="font-size:17px;font-weight:700">· 이번 주 통독: 신명기 1~34장</span></div>
+    <div class="sheet-item" style="font-weight:700">* 이번 주 중요 말씀을 직접 찾으며 빈칸을 채웁니다. <span style="color:#718096;font-weight:400;font-size:17px">(빈칸을 누르면 정답이 보입니다)</span></div>
+    <div class="sheet-item">1) 신4:13 여호와께서 그의 언약을 너희에게 반포하시고 너희에게 지키라 명령하셨으니 곧 <span class="blank" onclick="this.classList.toggle('open')">십계명</span>이며 <span class="blank" onclick="this.classList.toggle('open')">두 돌판</span>에 친히 쓰신 것이라</div>
+    <div class="sheet-item">2) 신5:3 이 <span class="blank" onclick="this.classList.toggle('open')">언약</span>은 여호와께서 우리 조상들과 세우신 것이 아니요 오늘 여기 살아 있는 <span class="blank" onclick="this.classList.toggle('open')">우리</span> 곧 <span class="blank" onclick="this.classList.toggle('open')">우리</span>와 세우신 것이라</div>
+    <div class="sheet-item">3) 신6:4~6 이스라엘아 들으라 우리 하나님 여호와는 오직 <span class="blank" onclick="this.classList.toggle('open')">유일한 여호와</span>이시니 너는 <span class="blank" onclick="this.classList.toggle('open')">마음</span>을 다하고 <span class="blank" onclick="this.classList.toggle('open')">뜻</span>을 다하고 <span class="blank" onclick="this.classList.toggle('open')">힘</span>을 다하여 네 하나님 여호와를 <span class="blank" onclick="this.classList.toggle('open')">사랑</span>하라 오늘 내가 네게 명하는 이 말씀을 너는 마음에 새기고</div>
+    <div class="sheet-item">4) 신7:9~11 그런즉 너는 알라 오직 네 하나님 여호와는 하나님이시요 <span class="blank" onclick="this.classList.toggle('open')">신실</span>하신 하나님이시라 그를 <span class="blank" onclick="this.classList.toggle('open')">사랑</span>하고 그의 <span class="blank" onclick="this.classList.toggle('open')">계명</span>을 지키는 자에게는 <span class="blank" onclick="this.classList.toggle('open')">천 대</span>까지 그의 <span class="blank" onclick="this.classList.toggle('open')">언약</span>을 이행하시며 인애를 베푸시되 그를 미워하는 자에게는 당장에 보응하여 멸하시나니 여호와는 자기를 미워하는 자에게 지체하지 아니하시고 당장에 그에게 보응하시느니라 그런즉 너는 오늘 내가 네게 명하는 명령과 <span class="blank" onclick="this.classList.toggle('open')">규례와 법도</span>를 지켜 행할지니라</div>
+    <div class="sheet-item">5) 신8:18 네 하나님 여호와를 <span class="blank" onclick="this.classList.toggle('open')">기억</span>하라 그가 네게 <span class="blank" onclick="this.classList.toggle('open')">재물 얻을 능력</span>을 주셨음이라 이같이 하심은 네 조상들에게 맹세하신 언약을 오늘과 같이 이루려 하심이니라</div>
+    <div class="sheet-item">6) 신10:12~13 이스라엘아 네 하나님 여호와께서 네게 요구하시는 것이 무엇이냐 곧 네 하나님 여호와를 <span class="blank" onclick="this.classList.toggle('open')">경외</span>하여 그의 모든 <span class="blank" onclick="this.classList.toggle('open')">도</span>를 행하고 그를 <span class="blank" onclick="this.classList.toggle('open')">사랑</span>하며 <span class="blank" onclick="this.classList.toggle('open')">마음</span>을 다하고 <span class="blank" onclick="this.classList.toggle('open')">뜻</span>을 다하여 네 하나님 여호와를 섬기고 내가 오늘 네 <span class="blank" onclick="this.classList.toggle('open')">행복</span>을 위하여 네게 명하는 여호와의 명령과 규례를 지킬 것이 아니냐</div>
+    <div class="sheet-item">7) 신17:19 평생에 자기 옆에 두고 읽어 그의 하나님 여호와 경외하기를 배우며 이 <span class="blank" onclick="this.classList.toggle('open')">율법</span>의 모든 <span class="blank" onclick="this.classList.toggle('open')">말</span>과 이 <span class="blank" onclick="this.classList.toggle('open')">규례</span>를 지켜 행할 것이라</div>
+    <div class="sheet-item">8) 신31:9~11 또 모세가 이 율법을 써서 <span class="blank" onclick="this.classList.toggle('open')">여호와의 언약궤</span>를 메는 레위 자손 제사장들과 이스라엘 모든 장로에게 주고 모세가 그들에게 명령하여 이르기를 매 <span class="blank" onclick="this.classList.toggle('open')">칠</span> 년 끝 해 곧 면제년의 <span class="blank" onclick="this.classList.toggle('open')">초막절</span>에 온 이스라엘이 네 하나님 여호와 앞 그가 택하신 곳에 모일 때에 이 율법을 낭독하여 온 이스라엘에게 듣게 할지니</div>
+    <div class="sheet-item">9) 신33:29 이스라엘이여 너는 행복한 사람이로다 여호와의 구원을 너 같이 얻은 백성이 누구냐 그는 너를 돕는 <span class="blank" onclick="this.classList.toggle('open')">방패</span>시요 네 <span class="blank" onclick="this.classList.toggle('open')">영광의 칼</span>이시로다 네 대적이 네게 복종하리니 네가 그들의 높은 곳을 밟으리로다</div>
+    <div class="sheet-item">10) 신34:7 모세가 죽을 때 나이 <span class="blank" onclick="this.classList.toggle('open')">백이십 세</span>였으나 그의 눈이 흐리지 아니하였고 기력이 쇠하지 아니하였더라</div>
+
+    <div class="think"><div class="t">※ Think Jesus</div>모세는 “나와 같은 선지자 하나를 일으키시리니 너희는 그의 말을 들을지니라”(신 18:15) 하였습니다.<br>그 선지자는 예수 그리스도이십니다. “이는 내 사랑하는 아들이요 내 기뻐하는 자니 너희는 그의 말을 들으라”(마 17:5)<br>광야에서 말씀으로 시험을 이기신 예수님처럼, 우리도 하나님의 입에서 나오는 모든 말씀으로 삽니다(마 4:4).</div>
+
+    <div class="sheet-head">3. 묵상의 나눔</div>
+    <div class="sheet-item">1) 하나님의 말씀을 듣고도 마음이 닫히며 완고해지는 순간이 있습니다. <b>혹시 나의 삶에 형식적인 신앙의 순간이 있었나요? 그것을 어떻게 이겨내었을까요?</b>
+        <textarea class="memo" data-key="06W-m1" placeholder="여기에 적어 보세요"></textarea></div>
+    <div class="sheet-item">2) 신명기는 하나님의 말씀에 순종하고 생명의 복을 누리길 강조하지만, 목이 곧은 이스라엘 백성들은 실패할 때가 많습니다. 그런 인간의 실패 가운데 예수님이 우리에게 오십니다. <b>실패 가운데에 찾아오시는 예수님의 위로를 경험한 적이 있나요? 나누어 봅시다.</b>
+        <textarea class="memo" data-key="06W-m2" placeholder="여기에 적어 보세요"></textarea></div>
+
+    <div class="sheet-head">4. 은혜의 나눔</div>
+    <div class="sheet-item">1) 한 주간의 말씀에서 나에게 큰 깨달음을 준 말씀 구절은 무엇이며, 그 이유를 나누어 봅시다.
+        <textarea class="memo" data-key="06W-g1" placeholder="여기에 적어 보세요"></textarea></div>
+    <div class="sheet-item">2) 오후 강의, 주일 예배, 주중 예배에서 받은 은혜와 깨달음을 나누어 봅시다.
+        <textarea class="memo" data-key="06W-g2" placeholder="여기에 적어 보세요"></textarea></div>
+
+    <div class="sheet-head">5. 기도의 나눔</div>
+    <div class="sheet-item">1) 서로의 기도 제목을 나눕니다.
+        <textarea class="memo" data-key="06W-p1" placeholder="기도 제목"></textarea></div>
+    <div class="sheet-item">2) 서로의 기도 제목을 위해, 교회를 위해 함께 기도합니다.</div>
+    <div class="sheet-item">3) 팀원 중 한 명의 기도로 모임을 마무리 합니다.</div>
+    <div class="memo-note">※ 적은 내용은 이 기기에만 저장됩니다.</div>
+
+
+    <div class="footer">
+        &copy; 예수님을 읽다, 예수님을 살다 · 정재학 목사
+    </div>
+</div>
+<a class="home-btn" href="index.html">☰ 목록</a>
+<div class="font-ctrl" aria-label="글자 크기">
+    <button type="button" onclick="fontStep(-1)" aria-label="글자 작게">가<small>−</small></button>
+    <span id="fontLv">100%</span>
+    <button type="button" onclick="fontStep(1)" aria-label="글자 크게">가<small>+</small></button>
+</div>
+<script>
+// 글자 크기: 이 기기에 저장되어 다음에 열어도 유지됩니다
+(function(){
+  var LV=[0.85,1,1.15,1.3,1.5], KEY='rj-font', c=document.querySelector('.container');
+  var i=parseInt(localStorage.getItem(KEY)||'1',10); if(!(i>=0&&i<LV.length)) i=1;
+  function apply(){ c.style.zoom=LV[i]; document.getElementById('fontLv').textContent=Math.round(LV[i]*100)+'%'; }
+  window.fontStep=function(d){ i=Math.max(0,Math.min(LV.length-1,i+d)); localStorage.setItem(KEY,i); apply(); };
+  apply();
+})();
+</script>
+
+<script>
+document.querySelectorAll('.memo').forEach(m=>{
+  const k='lj-'+m.dataset.key; m.value=localStorage.getItem(k)||'';
+  m.addEventListener('input',()=>localStorage.setItem(k,m.value));
+});
+</script>
+</body>
+</html>

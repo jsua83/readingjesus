@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>예수님을 읽다, 예수님을 살다 · Reading Jesus 085 · 에스라 1~5장</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+            font-size: 20px; 
+            line-height: 1.9;
+            color: #222222;
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* --- 1. 상단 타이틀 섹션 --- */
+        .header-section {
+            text-align: center;
+            background-color: #1a365d;
+            color: #ffffff;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(26, 54, 93, 0.2);
+        }
+        .header-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 15px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 15px;
+        }
+        .header-section .sub-title {
+            font-size: 22px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin: 8px 0;
+        }
+
+        /* --- 공통 박스 디자인 --- */
+        .confession-box {
+            background-color: #fef8ec;
+            border: 2px solid #f6e0b5;
+            border-left: 8px solid #d69e2e;
+            padding: 20px 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .confession-title {
+            font-weight: 800;
+            color: #975a16;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-decoration: underline;
+            text-underline-position: under;
+        }
+        
+        .lords-prayer-box {
+            background-color: #ebf8ff;
+            border: 2px solid #bee3f8;
+            border-left: 8px solid #3182ce;
+        }
+        .lords-prayer-box .confession-title {
+            color: #2b6cb0;
+        }
+
+        /* --- 2. 찬송가 섹션 --- */
+        .hymn-section {
+            text-align: center;
+            margin: 50px 0;
+            background-color: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .hymn-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .hymn-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 3. 5가지 포인트 섹션 --- */
+        .points-wrapper {
+            background-color: #f0fdf4;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            border: 1px solid #bbf7d0;
+        }
+        .points-main-title {
+            color: #166534;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #86efac;
+            padding-bottom: 15px;
+        }
+        
+        .point-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 6px solid #22c55e;
+            font-size: 20px;
+        }
+        .point-title {
+            display: block;
+            font-weight: 800;
+            color: #15803d;
+            font-size: 22px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0fdf4;
+        }
+        .quote {
+            background-color: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 10px 15px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* --- 도입 문구 --- */
+        .intro-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #2b6cb0;
+            margin: 50px 0;
+            background-color: #ebf8ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* --- 4. 성경 본문 섹션 --- */
+        .bible-section {
+            margin-top: 60px;
+        }
+        .bible-main-title {
+            color: #2c5282;
+            font-size: 28px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chapter-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #c53030;
+            margin: 50px 0 20px 0;
+            background-color: #fff5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 6px solid #c53030;
+        }
+        .verse {
+            margin-bottom: 12px;
+            font-size: 22px; 
+            text-align: justify;
+        }
+        .verse-num {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-weight: bold;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .amen-text {
+            text-align: right;
+            font-weight: 800;
+            font-size: 24px;
+            color: #e53e3e;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #e2e8f0;
+        }
+
+        /* --- 5. 마무리 및 푸터 --- */
+        .closing-words {
+            text-align: center;
+            margin: 60px 0 40px 0;
+            padding: 40px 30px;
+            background-color: #2d3748;
+            color: #f7fafc;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .closing-highlight {
+            color: #ecc94b;
+            font-size: 26px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #718096;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; }
+            .header-section h1 { font-size: 24px; }
+            .header-section .sub-title { font-size: 18px; }
+            .points-main-title { font-size: 22px; }
+            .point-title { font-size: 20px; }
+            .verse { font-size: 20px; }
+        }
+    
+        .header-section .series { font-size: 18px; color: #fbd38d; letter-spacing: 2px; font-weight: 700; margin: 0 0 6px 0; }
+        .hymn-pick { text-align:left; background:#fff; border:1px dashed #a0aec0; border-radius:10px; padding:15px 20px; margin:15px auto 0; max-width:560px; font-size:18px; }
+        .hymn-pick b { color:#2b6cb0; }
+        .hymn-placeholder { margin:15px auto 0; max-width:560px; height:180px; border:2px dashed #cbd5e0; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#a0aec0; font-size:18px; background:#fff; }
+        .help-box { background:#fffaf0; border:2px solid #fbd38d; border-left:8px solid #dd6b20; border-radius:12px; padding:25px 25px; margin:40px 0; }
+        .help-title { font-size:24px; font-weight:800; color:#c05621; margin-bottom:15px; }
+        .help-box p { margin:0 0 16px 0; font-size:21px; text-align:justify; }
+        .help-box p { line-height:1.9; text-align:left; word-break:keep-all; }
+        .help-box .hl { font-weight:800; color:#1a202c; background:linear-gradient(transparent 58%, #fde68a 58%); padding:0 2px; }
+        .help-box .hl-key { font-weight:800; color:#c53030; background:linear-gradient(transparent 58%, #fed7d7 58%); padding:0 2px; }
+        .read-tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+        .rt { font-size:17px; padding:5px 12px; border-radius:20px; background:#fff; border:1px solid #fbd38d; color:#4a5568; }
+        .rt b { margin-right:4px; }
+        .rt.basic b { color:#2b6cb0; }
+        .rt.core { background:#fff5f5; border-color:#feb2b2; }
+        .rt.core b { color:#c53030; }
+        .help-theme { font-size:23px; font-weight:800; color:#1a202c; margin:4px 0 14px; padding-left:12px; border-left:5px solid #dd6b20; line-height:1.5; }
+        .src-note { font-size:15px; color:#718096; text-align:right; margin-top:5px; }
+        .listen-btn { display:inline-block; margin-left:10px; padding:2px 14px; font-size:16px; border-radius:20px; border:1px solid #3182ce; background:#ebf8ff; color:#2b6cb0; cursor:pointer; vertical-align:middle; }
+        .listen-btn.on { background:#3182ce; color:#fff; }
+        .nav-row { display:flex; justify-content:space-between; gap:10px; margin:30px 0 10px; flex-wrap:wrap; }
+        .nav-row a { flex:1; text-align:center; padding:12px; border-radius:10px; background:#edf2f7; color:#1a365d; text-decoration:none; font-weight:700; font-size:18px; }
+        .home-btn { position:fixed; right:16px; bottom:18px; z-index:50; background:#1a365d; color:#fff; text-decoration:none; font-weight:800; font-size:18px; padding:12px 20px; border-radius:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+        .font-ctrl { position:fixed; left:16px; bottom:18px; z-index:50; display:flex; align-items:center; gap:4px; background:#fff; border:1px solid #cbd5e0; border-radius:30px; padding:4px; box-shadow:0 4px 12px rgba(0,0,0,0.18); font-family:inherit; }
+        .font-ctrl button { border:none; background:#edf2f7; color:#1a365d; font-weight:800; font-size:18px; width:48px; height:40px; border-radius:22px; cursor:pointer; font-family:inherit; }
+        .font-ctrl button small { font-size:14px; margin-left:1px; }
+        .font-ctrl span { font-size:13px; color:#4a5568; min-width:40px; text-align:center; }
+        .home-btn:hover { background:#2b6cb0; }
+        body { padding-bottom:70px; }
+        .slides { display:grid; grid-template-columns:1fr; gap:18px; }
+        .slide { border-radius:10px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.12); background:#fff; position:relative; cursor:zoom-in; }
+        .slide img { width:100%; display:block; }
+        .slide .no { position:absolute; top:8px; right:10px; background:rgba(26,54,93,0.85); color:#fff; font-size:14px; padding:2px 10px; border-radius:12px; }
+        .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:99; align-items:center; justify-content:center; flex-direction:column; }
+        .lightbox.show { display:flex; }
+        .lightbox img { max-width:100vw; max-height:85vh; }
+        .lightbox .bar { color:#fff; margin-top:12px; font-size:18px; display:flex; gap:20px; align-items:center; }
+        .lightbox button { font-size:20px; padding:8px 18px; border-radius:8px; border:none; background:#e2e8f0; cursor:pointer; }
+        .sheet-head { background:#ea580c; color:#fff; font-weight:800; font-size:22px; padding:8px 15px; border-radius:6px; margin:35px 0 15px; }
+        .sheet-item { font-size:21px; margin:0 0 18px 0; line-height:2.1; }
+        .blank { display:inline-block; min-width:90px; border-bottom:2px solid #1a365d; text-align:center; color:transparent; cursor:pointer; padding:0 6px; border-radius:4px; background:#f7fafc; }
+        .blank.open { color:#c53030; font-weight:800; background:#fff5f5; }
+        .think { background:#ebf8ff; border-left:8px solid #2b6cb0; border-radius:10px; padding:18px 20px; color:#1e40af; font-weight:700; font-size:21px; margin:25px 0; }
+        .think .t { color:#c53030; font-size:22px; margin-bottom:8px; }
+        .memo { width:100%; box-sizing:border-box; min-height:90px; font-size:18px; padding:10px; border:1px solid #cbd5e0; border-radius:8px; font-family:inherit; margin:6px 0 4px; }
+        .memo-note { font-size:14px; color:#a0aec0; }
+        .week-card { border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin:20px 0; }
+        .week-card h3 { margin:0 0 12px; color:#1a365d; font-size:22px; }
+        .week-card a { display:block; padding:10px 14px; margin:6px 0; border-radius:8px; background:#f7fafc; color:#2d3748; text-decoration:none; font-size:19px; }
+        .week-card a.rj { background:#ebf8ff; font-weight:700; }
+        .week-card a.lj { background:#fff7ed; font-weight:700; }
+        .intro-card { background:#f7fafc; }
+        .intro-head { font-size:20px; font-weight:800; color:#1a365d; margin-bottom:10px; word-break:keep-all; line-height:1.5; }
+        .week-card summary { font-size:21px; font-weight:800; color:#1a365d; cursor:pointer; padding:4px 0; }
+        .week-card[open] summary { margin-bottom:10px; }
+        .week-card a.off { color:#a0aec0; font-weight:400; }
+        .week-card a.off small { font-size:14px; }
+        .week-card a.vid { background:#fff5f5; color:#9b2c2c; font-weight:700; border:1px solid #fed7d7; }
+        .vid-ic { display:inline-block; background:#e53e3e; color:#fff; border-radius:6px; font-size:13px; padding:1px 7px; margin-right:4px; vertical-align:middle; }
+
+        /* ===== 화면 크기 자동 맞춤 (휴대폰 · 태블릿 · PC) ===== */
+        html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+        img { max-width:100%; height:auto; }
+        .verse, .help-box p, .sheet-item, .closing-words, .intro-text, .help-title, .help-theme, .hymn-pick, .think { word-break:keep-all; overflow-wrap:break-word; }
+        .verse { text-align:left; padding-left:44px; text-indent:-44px; }
+        .verse-num { text-indent:0; }
+        /* 휴대폰 (세로) */
+        @media (max-width: 600px) {
+            body { padding:0; font-size:18px; }
+            .container { border-radius:0; box-shadow:none; padding:18px 14px 30px; }
+            .header-section { padding:26px 14px; border-radius:12px; }
+            .header-section h1 { font-size:23px; }
+            .chapter-title { font-size:22px; }
+            .verse { font-size:19px; line-height:1.85; }
+            .help-box { padding:18px 16px; margin:28px 0; border-left-width:6px; }
+            .help-title { font-size:21px; }
+            .help-box p { font-size:19px; }
+            .sheet-item, .think { font-size:19px; }
+            .sheet-head { font-size:20px; }
+            .home-btn { font-size:16px; padding:10px 16px; right:12px; bottom:14px; }
+        }
+        /* 작은 휴대폰 */
+        @media (max-width: 360px) {
+            .verse, .help-box p, .sheet-item { font-size:18px; }
+            .header-section h1 { font-size:21px; }
+        }
+        /* 태블릿 (갤럭시탭 · 아이패드) */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body { padding:20px 16px; }
+            .container { max-width:none; padding:36px 40px; }
+            .verse { font-size:23px; line-height:1.95; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+        /* PC · 태블릿 가로 */
+        @media (min-width: 1025px) {
+            .container { max-width:960px; padding:44px 56px; }
+            .verse { font-size:23px; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <p class="series">READING JESUS 085</p>
+        <h1>예수님을 읽다, 예수님을 살다</h1>
+        <p class="sub-title">찬송가 429장 세상 모든 풍파 너를 흔들어</p>
+        <p class="sub-title">에스라 1~5장</p>
+    </div>
+
+    <div class="confession-box">
+        <div class="confession-title">사도신경</div>
+        나는 전능하신 아버지 하나님, 천지의 창조주를 믿습니다.<br>
+        나는 그의 유일하신 아들, 우리 주 예수 그리스도를 믿습니다.<br>
+        그는 성령으로 잉태되어 동정녀 마리아에게서 나시고,<br>
+        본디오 빌라도에게 고난을 받아 십자가에 못 박혀 죽으시고,<br>
+        장사된 지 사흘만에 죽은 자 가운데서 다시 살아나셨으며,<br>
+        하늘에 오르시어 전능하신 아버지 하나님 우편에 앉아 계시다가,<br>
+        거기로 부터 살아있는 자와 죽은 자를 심판하러 오십니다.<br>
+        나는 성령을 믿으며, 거룩한 공교회와 성도의 교제와<br>
+        죄를 용서 받는 것과 몸의 부활과 영생을 믿습니다. 아멘.
+    </div>
+
+    <div class="hymn-section">
+        <div class="hymn-title">찬송가 429장 세상 모든 풍파 너를 흔들어</div>
+        <img class="hymn-image" src="img/hymn/429.jpg" alt="찬송가 429장 악보" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.outerHTML='<div class=&quot;hymn-placeholder&quot;>🎼 악보 이미지 자리</div>'}">
+        <img class="hymn-image" src="img/hymn/429-2.jpg" alt="찬송가 429장 악보 2" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+        <img class="hymn-image" src="img/hymn/429-3.jpg" alt="찬송가 429장 악보 3" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+    </div>
+
+    <div class="help-box">
+        <div class="help-title">오늘의 말씀, 에스라 1~5장을 읽기에 도움을 주는 말씀</div>
+        <div class="read-tags"><span class="rt basic"><b>기본읽기</b> 에스라 1~5장</span><span class="rt core"><b>핵심읽기</b> 에스라 3장</span></div>
+        <div class="help-theme">돌아온 백성, 다시 놓인 성전 기초</div>
+
+        <p>역대하의 마지막 구절이 에스라서의 첫 구절로 이어집니다. <strong class="hl-key">바사 왕 고레스 원년에 여호와께서 예레미야의 입을 통하여 하신 말씀을 이루게 하시려고 바사 왕 고레스의 마음을 감동시키시매</strong> 70년 포로 생활 끝에 <strong class="hl">귀환의 길</strong>이 열립니다. 하나님은 이방 왕의 마음까지 움직이시는 <strong class="hl">역사의 주관자</strong>이십니다.</p>
+        <p><strong class="hl-key">그 마음이 하나님께 감동을 받고</strong> 일어난 사람들이 <strong class="hl">스룹바벨과 예수아</strong>를 따라 돌아옵니다. 2장의 긴 명단은 그들 한 사람 한 사람을 하나님이 <strong class="hl">기억하신다</strong>는 증거입니다. 그들은 성전보다 먼저 <strong class="hl">제단</strong>을 쌓고 예배를 회복합니다.</p>
+        <p>성전 기초가 놓이던 날, 백성은 <strong class="hl-key">찬양으로 화답하며 여호와께 감사하여 이르되 주는 지극히 선하시므로 그의 인자하심이 이스라엘에게 영원하시도다</strong> 외칩니다. 그러나 첫 성전을 기억하는 노인들은 <strong class="hl-key">대성통곡하였으나 여러 사람은 기쁨으로 크게 함성을 지르니</strong> <strong class="hl">눈물과 기쁨</strong>이 함께 섞인 회복의 시작입니다.</p>
+        <p>그러나 <strong class="hl-key">그 땅 백성이 유다 백성의 손을 약하게 하여 그 건축을 방해하되</strong> 공사는 16년 동안 멈춥니다. 그때 하나님은 <strong class="hl">학개와 스가랴</strong> 선지자를 보내시고, 백성은 다시 일어섭니다. <strong class="hl-key">하나님이 유다 장로들을 돌보셨으므로 그들이 능히 공사를 막지 못하고</strong> 하나님의 일은 <strong class="hl">말씀으로 다시 시작</strong>됩니다.</p>
+    </div>
+
+    <div class="bible-section">
+        <h2 class="bible-main-title">📖 성경 본문 읽기</h2>
+        <div class="chapter-title">에스라 1장 (1~11절)<button class="listen-btn" onclick="listen(this,'ch1')">🔊 듣기</button></div>
+        <div id="ch1">
+        <div class="verse"><span class="verse-num">1</span> 바사 왕 고레스 원년에 여호와께서 예레미야의 입을 통하여 하신 말씀을 이루게 하시려고 바사 왕 고레스의 마음을 감동시키시매 그가 온 나라에 공포도 하고 조서도 내려 이르되</div>
+        <div class="verse"><span class="verse-num">2</span> 바사 왕 고레스는 말하노니 하늘의 하나님 여호와께서 세상 모든 나라를 내게 주셨고 나에게 명령하사 유다 예루살렘에 성전을 건축하라 하셨나니</div>
+        <div class="verse"><span class="verse-num">3</span> 이스라엘의 하나님은 참 신이시라 너희 중에 그의 백성 된 자는 다 유다 예루살렘으로 올라가서 이스라엘의 하나님 여호와의 성전을 건축하라 그는 예루살렘에 계신 하나님이시라</div>
+        <div class="verse"><span class="verse-num">4</span> 그 남아 있는 백성이 어느 곳에 머물러 살든지 그 곳 사람들이 마땅히 은과 금과 그 밖의 물건과 짐승으로 도와 주고 그 외에도 예루살렘에 세울 하나님의 성전을 위하여 예물을 기쁘게 드릴지니라 하였더라</div>
+        <div class="verse"><span class="verse-num">5</span> 이에 유다와 베냐민 족장들과 제사장들과 레위 사람들과 그 마음이 하나님께 감동을 받고 올라가서 예루살렘에 여호와의 성전을 건축하고자 하는 자가 다 일어나니</div>
+        <div class="verse"><span class="verse-num">6</span> 그 사면 사람들이 은 그릇과 금과 물품들과 짐승과 보물로 돕고 그 외에도 예물을 기쁘게 드렸더라</div>
+        <div class="verse"><span class="verse-num">7</span> 고레스 왕이 또 여호와의 성전 그릇을 꺼내니 옛적에 느부갓네살이 예루살렘에서 옮겨다가 자기 신들의 신당에 두었던 것이라</div>
+        <div class="verse"><span class="verse-num">8</span> 바사 왕 고레스가 창고지기 미드르닷에게 명령하여 그 그릇들을 꺼내어 세어서 유다 총독 세스바살에게 넘겨주니</div>
+        <div class="verse"><span class="verse-num">9</span> 그 수는 금 접시가 서른 개요 은 접시가 천 개요 칼이 스물아홉 개요</div>
+        <div class="verse"><span class="verse-num">10</span> 금 대접이 서른 개요 그보다 못한 은 대접이 사백열 개요 그밖의 그릇이 천 개이니</div>
+        <div class="verse"><span class="verse-num">11</span> 금, 은 그릇이 모두 오천사백 개라 사로잡힌 자를 바벨론에서 예루살렘으로 데리고 갈 때에 세스바살이 그 그릇들을 다 가지고 갔더라</div>
+        </div>
+        <div class="chapter-title">에스라 2장 (1~70절)<button class="listen-btn" onclick="listen(this,'ch2')">🔊 듣기</button></div>
+        <div id="ch2">
+        <div class="verse"><span class="verse-num">1</span> 옛적에 바벨론 왕 느부갓네살에게 사로잡혀 바벨론으로 갔던 자들의 자손들 중에서 놓임을 받고 예루살렘과 유다 도로 돌아와 각기 각자의 성읍으로 돌아간 자</div>
+        <div class="verse"><span class="verse-num">2</span> 곧 스룹바벨과 예수아와 느헤미야와 스라야와 르엘라야와 모르드개와 빌산과 미스발과 비그왜와 르훔과 바아나 등과 함께 나온 이스라엘 백성의 명수가 이러하니</div>
+        <div class="verse"><span class="verse-num">3</span> 바로스 자손이 이천백칠십이 명이요</div>
+        <div class="verse"><span class="verse-num">4</span> 스바댜 자손이 삼백칠십이 명이요</div>
+        <div class="verse"><span class="verse-num">5</span> 아라 자손이 칠백칠십오 명이요</div>
+        <div class="verse"><span class="verse-num">6</span> 바핫모압 자손 곧 예수아와 요압 자손이 이천팔백십이 명이요</div>
+        <div class="verse"><span class="verse-num">7</span> 엘람 자손이 천이백오십사 명이요</div>
+        <div class="verse"><span class="verse-num">8</span> 삿두 자손이 구백사십오 명이요</div>
+        <div class="verse"><span class="verse-num">9</span> 삭개 자손이 칠백육십 명이요</div>
+        <div class="verse"><span class="verse-num">10</span> 바니 자손이 육백사십이 명이요</div>
+        <div class="verse"><span class="verse-num">11</span> 브배 자손이 육백이십삼 명이요</div>
+        <div class="verse"><span class="verse-num">12</span> 아스갓 자손이 천이백이십이 명이요</div>
+        <div class="verse"><span class="verse-num">13</span> 아도니감 자손이 육백육십육 명이요</div>
+        <div class="verse"><span class="verse-num">14</span> 비그왜 자손이 이천오십육 명이요</div>
+        <div class="verse"><span class="verse-num">15</span> 아딘 자손이 사백오십사 명이요</div>
+        <div class="verse"><span class="verse-num">16</span> 아델 자손 곧 히스기야 자손이 구십팔 명이요</div>
+        <div class="verse"><span class="verse-num">17</span> 베새 자손이 삼백이십삼 명이요</div>
+        <div class="verse"><span class="verse-num">18</span> 요라 자손이 백십이 명이요</div>
+        <div class="verse"><span class="verse-num">19</span> 하숨 자손이 이백이십삼 명이요</div>
+        <div class="verse"><span class="verse-num">20</span> 깁발 자손이 구십오 명이요</div>
+        <div class="verse"><span class="verse-num">21</span> 베들레헴 사람이 백이십삼 명이요</div>
+        <div class="verse"><span class="verse-num">22</span> 느도바 사람이 오십육 명이요</div>
+        <div class="verse"><span class="verse-num">23</span> 아나돗 사람이 백이십팔 명이요</div>
+        <div class="verse"><span class="verse-num">24</span> 아스마웻 자손이 사십이 명이요</div>
+        <div class="verse"><span class="verse-num">25</span> 기랴다림과 그비라와 브에롯 자손이 칠백사십삼 명이요</div>
+        <div class="verse"><span class="verse-num">26</span> 라마와 게바 자손이 육백이십일 명이요</div>
+        <div class="verse"><span class="verse-num">27</span> 믹마스 사람이 백이십이 명이요</div>
+        <div class="verse"><span class="verse-num">28</span> 벧엘과 아이 사람이 이백이십삼 명이요</div>
+        <div class="verse"><span class="verse-num">29</span> 느보 자손이 오십이 명이요</div>
+        <div class="verse"><span class="verse-num">30</span> 막비스 자손이 백오십육 명이요</div>
+        <div class="verse"><span class="verse-num">31</span> 다른 엘람 자손이 천이백오십사 명이요</div>
+        <div class="verse"><span class="verse-num">32</span> 하림 자손이 삼백이십 명이요</div>
+        <div class="verse"><span class="verse-num">33</span> 로드와 하딧과 오노 자손이 칠백이십오 명이요</div>
+        <div class="verse"><span class="verse-num">34</span> 여리고 자손이 삼백사십오 명이요</div>
+        <div class="verse"><span class="verse-num">35</span> 스나아 자손이 삼천육백삼십 명이었더라</div>
+        <div class="verse"><span class="verse-num">36</span> 제사장들은 예수아의 집 여다야 자손이 구백칠십삼 명이요</div>
+        <div class="verse"><span class="verse-num">37</span> 임멜 자손이 천오십이 명이요</div>
+        <div class="verse"><span class="verse-num">38</span> 바스훌 자손이 천이백사십칠 명이요</div>
+        <div class="verse"><span class="verse-num">39</span> 하림 자손이 천십칠 명이었더라</div>
+        <div class="verse"><span class="verse-num">40</span> 레위 사람은 호다위야 자손 곧 예수아와 갓미엘 자손이 칠십사 명이요</div>
+        <div class="verse"><span class="verse-num">41</span> 노래하는 자들은 아삽 자손이 백이십팔 명이요</div>
+        <div class="verse"><span class="verse-num">42</span> 문지기의 자손들은 살룸과 아델과 달문과 악굽과 하디다와 소배 자손이 모두 백삼십구 명이었더라</div>
+        <div class="verse"><span class="verse-num">43</span> 느디님 사람들은 시하 자손과 하수바 자손과 답바옷 자손과</div>
+        <div class="verse"><span class="verse-num">44</span> 게로스 자손과 시아하 자손과 바돈 자손과</div>
+        <div class="verse"><span class="verse-num">45</span> 르바나 자손과 하가바 자손과 악굽 자손과</div>
+        <div class="verse"><span class="verse-num">46</span> 하갑 자손과 사믈래 자손과 하난 자손과</div>
+        <div class="verse"><span class="verse-num">47</span> 깃델 자손과 가할 자손과 르아야 자손과</div>
+        <div class="verse"><span class="verse-num">48</span> 르신 자손과 느고다 자손과 갓삼 자손과</div>
+        <div class="verse"><span class="verse-num">49</span> 웃사 자손과 바세아 자손과 베새 자손과</div>
+        <div class="verse"><span class="verse-num">50</span> 아스나 자손과 므우님 자손과 느부심 자손과</div>
+        <div class="verse"><span class="verse-num">51</span> 박북 자손과 하그바 자손과 할훌 자손과</div>
+        <div class="verse"><span class="verse-num">52</span> 바슬룻 자손과 므히다 자손과 하르사 자손과</div>
+        <div class="verse"><span class="verse-num">53</span> 바르고스 자손과 시스라 자손과 데마 자손과</div>
+        <div class="verse"><span class="verse-num">54</span> 느시야 자손과 하디바 자손이었더라</div>
+        <div class="verse"><span class="verse-num">55</span> 솔로몬의 신하의 자손은 소대 자손과 하소베렛 자손과 브루다 자손과</div>
+        <div class="verse"><span class="verse-num">56</span> 야알라 자손과 다르곤 자손과 깃델 자손과</div>
+        <div class="verse"><span class="verse-num">57</span> 스바댜 자손과 하딜 자손과 보게렛하스바임 자손과 아미 자손이니</div>
+        <div class="verse"><span class="verse-num">58</span> 모든 느디님 사람과 솔로몬의 신하의 자손이 삼백구십이 명이었더라</div>
+        <div class="verse"><span class="verse-num">59</span> 델멜라와 델하르사와 그룹과 앗단과 임멜에서 올라온 자가 있으나 그들의 조상의 가문과 선조가 이스라엘에 속하였는지 밝힐 수 없었더라</div>
+        <div class="verse"><span class="verse-num">60</span> 그들은 들라야 자손과 도비야 자손과 느고다 자손이라 모두 육백오십이 명이요</div>
+        <div class="verse"><span class="verse-num">61</span> 제사장 중에는 하바야 자손과 학고스 자손과 바르실래 자손이니 바르실래는 길르앗 사람 바르실래의 딸 중의 한 사람을 아내로 삼고 바르실래의 이름을 따른 자라</div>
+        <div class="verse"><span class="verse-num">62</span> 이 사람들은 계보 중에서 자기 이름을 찾아도 얻지 못하므로 그들을 부정하게 여겨 제사장의 직분을 행하지 못하게 하고</div>
+        <div class="verse"><span class="verse-num">63</span> 방백이 그들에게 명령하여 우림과 둠밈을 가진 제사장이 일어나기 전에는 지성물을 먹지 말라 하였느니라</div>
+        <div class="verse"><span class="verse-num">64</span> 온 회중의 합계가 사만 이천삼백육십 명이요</div>
+        <div class="verse"><span class="verse-num">65</span> 그 외에 남종과 여종이 칠천삼백삼십칠 명이요 노래하는 남녀가 이백 명이요</div>
+        <div class="verse"><span class="verse-num">66</span> 말이 칠백삼십육이요 노새가 이백사십오요</div>
+        <div class="verse"><span class="verse-num">67</span> 낙타가 사백삼십오요 나귀가 육천칠백이십이었더라</div>
+        <div class="verse"><span class="verse-num">68</span> 어떤 족장들이 예루살렘에 있는 여호와의 성전 터에 이르러 하나님의 전을 그 곳에 다시 건축하려고 예물을 기쁘게 드리되</div>
+        <div class="verse"><span class="verse-num">69</span> 힘 자라는 대로 공사하는 금고에 들이니 금이 육만 천 다릭이요 은이 오천 마네요 제사장의 옷이 백 벌이었더라</div>
+        <div class="verse"><span class="verse-num">70</span> 이에 제사장들과 레위 사람들과 백성 몇과 노래하는 자들과 문지기들과 느디님 사람들이 각자의 성읍에 살았고 이스라엘 무리도 각자의 성읍에 살았더라</div>
+        </div>
+        <div class="chapter-title">에스라 3장 (1~13절)<button class="listen-btn" onclick="listen(this,'ch3')">🔊 듣기</button></div>
+        <div id="ch3">
+        <div class="verse"><span class="verse-num">1</span> 이스라엘 자손이 각자의 성읍에 살았더니 일곱째 달에 이르러 일제히 예루살렘에 모인지라</div>
+        <div class="verse"><span class="verse-num">2</span> 요사닥의 아들 예수아와 그의 형제 제사장들과 스알디엘의 아들 스룹바벨과 그의 형제들이 다 일어나 이스라엘 하나님의 제단을 만들고 하나님의 사람 모세의 율법에 기록한 대로 번제를 그 위에서 드리려 할새</div>
+        <div class="verse"><span class="verse-num">3</span> 무리가 모든 나라 백성을 두려워하여 제단을 그 터에 세우고 그 위에서 아침 저녁으로 여호와께 번제를 드리며</div>
+        <div class="verse"><span class="verse-num">4</span> 기록된 규례대로 초막절을 지켜 번제를 매일 정수대로 날마다 드리고</div>
+        <div class="verse"><span class="verse-num">5</span> 그 후에는 항상 드리는 번제와 초하루와 여호와의 모든 거룩한 절기의 번제와 사람이 여호와께 기쁘게 드리는 예물을 드리되</div>
+        <div class="verse"><span class="verse-num">6</span> 일곱째 달 초하루부터 비로소 여호와께 번제를 드렸으나 그 때에 여호와의 성전 지대는 미처 놓지 못한지라</div>
+        <div class="verse"><span class="verse-num">7</span> 이에 석수와 목수에게 돈을 주고 또 시돈 사람과 두로 사람에게 먹을 것과 마실 것과 기름을 주고 바사 왕 고레스의 명령대로 백향목을 레바논에서 욥바 해변까지 운송하게 하였더라</div>
+        <div class="verse"><span class="verse-num">8</span> 예루살렘에 있는 하나님의 성전에 이른 지 이 년 둘째 달에 스알디엘의 아들 스룹바벨과 요사닥의 아들 예수아와 다른 형제 제사장들과 레위 사람들과 무릇 사로잡혔다가 예루살렘에 돌아온 자들이 공사를 시작하고 이십 세 이상의 레위 사람들을 세워 여호와의 성전 공사를 감독하게 하매</div>
+        <div class="verse"><span class="verse-num">9</span> 이에 예수아와 그의 아들들과 그의 형제들과 갓미엘과 그의 아들들과 유다 자손과 헤나닷 자손과 그의 형제 레위 사람들이 일제히 일어나 하나님의 성전 일꾼들을 감독하니라</div>
+        <div class="verse"><span class="verse-num">10</span> 건축자가 여호와의 성전의 기초를 놓을 때에 제사장들은 예복을 입고 나팔을 들고 아삽 자손 레위 사람들은 제금을 들고 서서 이스라엘 왕 다윗의 규례대로 여호와를 찬송하되</div>
+        <div class="verse"><span class="verse-num">11</span> 찬양으로 화답하며 여호와께 감사하여 이르되 주는 지극히 선하시므로 그의 인자하심이 이스라엘에게 영원하시도다 하니 모든 백성이 여호와의 성전 기초가 놓임을 보고 여호와를 찬송하며 큰 소리로 즐거이 부르며</div>
+        <div class="verse"><span class="verse-num">12</span> 제사장들과 레위 사람들과 나이 많은 족장들은 첫 성전을 보았으므로 이제 이 성전의 기초가 놓임을 보고 대성통곡하였으나 여러 사람은 기쁨으로 크게 함성을 지르니</div>
+        <div class="verse"><span class="verse-num">13</span> 백성이 크게 외치는 소리가 멀리 들리므로 즐거이 부르는 소리와 통곡하는 소리를 백성들이 분간하지 못하였더라</div>
+        </div>
+        <div class="chapter-title">에스라 4장 (1~24절)<button class="listen-btn" onclick="listen(this,'ch4')">🔊 듣기</button></div>
+        <div id="ch4">
+        <div class="verse"><span class="verse-num">1</span> 사로잡혔던 자들의 자손이 이스라엘의 하나님 여호와의 성전을 건축한다 함을 유다와 베냐민의 대적이 듣고</div>
+        <div class="verse"><span class="verse-num">2</span> 스룹바벨과 족장들에게 나아와 이르되 우리도 너희와 함께 건축하게 하라 우리도 너희 같이 너희 하나님을 찾노라 앗수르 왕 에살핫돈이 우리를 이리로 오게 한 날부터 우리가 하나님께 제사를 드리노라 하니</div>
+        <div class="verse"><span class="verse-num">3</span> 스룹바벨과 예수아와 기타 이스라엘 족장들이 이르되 우리 하나님의 성전을 건축하는 데 너희는 우리와 상관이 없느니라 바사 왕 고레스가 우리에게 명령하신 대로 우리가 이스라엘의 하나님 여호와를 위하여 홀로 건축하리라 하였더니</div>
+        <div class="verse"><span class="verse-num">4</span> 이로부터 그 땅 백성이 유다 백성의 손을 약하게 하여 그 건축을 방해하되</div>
+        <div class="verse"><span class="verse-num">5</span> 바사 왕 고레스의 시대부터 바사 왕 다리오가 즉위할 때까지 관리들에게 뇌물을 주어 그 계획을 막았으며</div>
+        <div class="verse"><span class="verse-num">6</span> 또 아하수에로가 즉위할 때에 그들이 글을 올려 유다와 예루살렘 주민을 고발하니라</div>
+        <div class="verse"><span class="verse-num">7</span> 아닥사스다 때에 비슬람과 미드르닷과 다브엘과 그의 동료들이 바사 왕 아닥사스다에게 글을 올렸으니 그 글은 아람 문자와 아람 방언으로 써서 진술하였더라</div>
+        <div class="verse"><span class="verse-num">8</span> 방백 르훔과 서기관 심새가 아닥사스다 왕에게 올려 예루살렘 백성을 고발한 그 글에</div>
+        <div class="verse"><span class="verse-num">9</span> 방백 르훔과 서기관 심새와 그의 동료 디나 사람과 아바삿 사람과 다블래 사람과 아바새 사람과 아렉 사람과 바벨론 사람과 수산 사람과 데해 사람과 엘람 사람과</div>
+        <div class="verse"><span class="verse-num">10</span> 그 밖에 백성 곧 존귀한 오스납발이 사마리아 성과 유브라데 강 건너편 다른 땅에 옮겨 둔 자들과 함께 고발한다 하였더라</div>
+        <div class="verse"><span class="verse-num">11</span> 아닥사스다 왕에게 올린 그 글의 초본은 이러하니 강 건너편에 있는 신하들은</div>
+        <div class="verse"><span class="verse-num">12</span> 왕에게 아뢰나이다 당신에게서 우리에게로 올라온 유다 사람들이 예루살렘에 이르러 이 패역하고 악한 성읍을 건축하는데 이미 그 기초를 수축하고 성곽을 건축하오니</div>
+        <div class="verse"><span class="verse-num">13</span> 이제 왕은 아시옵소서 만일 이 성읍을 건축하고 그 성곽을 완공하면 저 무리가 다시는 조공과 관세와 통행세를 바치지 아니하리니 결국 왕들에게 손해가 되리이다</div>
+        <div class="verse"><span class="verse-num">14</span> 우리가 이제 왕궁의 소금을 먹으므로 왕이 수치 당함을 차마 보지 못하여 사람을 보내어 왕에게 아뢰오니</div>
+        <div class="verse"><span class="verse-num">15</span> 왕은 조상들의 사기를 살펴보시면 그 사기에서 이 성읍은 패역한 성읍이라 예로부터 그 중에서 항상 반역하는 일을 행하여 왕들과 각 도에 손해가 된 것을 보시고 아실지라 이 성읍이 무너짐도 이 때문이니이다</div>
+        <div class="verse"><span class="verse-num">16</span> 이제 감히 왕에게 아뢰오니 이 성읍이 중건되어 성곽이 준공되면 이로 말미암아 왕의 강 건너편 영지가 없어지리이다 하였더라</div>
+        <div class="verse"><span class="verse-num">17</span> 왕이 방백 르훔과 서기관 심새와 사마리아에 거주하는 그들 동관들과 강 건너편 다른 땅 백성에게 조서를 내리니 일렀으되 너희는 평안할지어다</div>
+        <div class="verse"><span class="verse-num">18</span> 너희가 올린 글을 내 앞에서 낭독시키고</div>
+        <div class="verse"><span class="verse-num">19</span> 명령하여 살펴보니 과연 이 성읍이 예로부터 왕들을 거역하며 그 중에서 항상 패역하고 반역하는 일을 행하였으며</div>
+        <div class="verse"><span class="verse-num">20</span> 옛적에는 예루살렘을 다스리는 큰 군왕들이 있어서 강 건너편 모든 땅이 그들에게 조공과 관세와 통행세를 다 바쳤도다</div>
+        <div class="verse"><span class="verse-num">21</span> 이제 너희는 명령을 전하여 그 사람들에게 공사를 그치게 하여 그 성을 건축하지 못하게 하고 내가 다시 조서 내리기를 기다리라</div>
+        <div class="verse"><span class="verse-num">22</span> 너희는 삼가서 이 일에 게으르지 말라 어찌하여 화를 더하여 왕들에게 손해가 되게 하랴 하였더라</div>
+        <div class="verse"><span class="verse-num">23</span> 아닥사스다 왕의 조서 초본이 르훔과 서기관 심새와 그의 동료 앞에서 낭독되매 그들이 예루살렘으로 급히 가서 유다 사람들을 보고 권력으로 억제하여 그 공사를 그치게 하니</div>
+        <div class="verse"><span class="verse-num">24</span> 이에 예루살렘에서 하나님의 성전 공사가 바사 왕 다리오 제이년까지 중단되니라</div>
+        </div>
+        <div class="chapter-title">에스라 5장 (1~17절)<button class="listen-btn" onclick="listen(this,'ch5')">🔊 듣기</button></div>
+        <div id="ch5">
+        <div class="verse"><span class="verse-num">1</span> 선지자들 곧 선지자 학개와 잇도의 손자 스가랴가 이스라엘의 하나님의 이름으로 유다와 예루살렘에 거주하는 유다 사람들에게 예언하였더니</div>
+        <div class="verse"><span class="verse-num">2</span> 이에 스알디엘의 아들 스룹바벨과 요사닥의 아들 예수아가 일어나 예루살렘에 있던 하나님의 성전을 다시 건축하기 시작하매 하나님의 선지자들이 함께 있어 그들을 돕더니</div>
+        <div class="verse"><span class="verse-num">3</span> 그 때에 유브라데 강 건너편 총독 닷드내와 스달보스내와 그들의 동관들이 다 나아와 그들에게 이르되 누가 너희에게 명령하여 이 성전을 건축하고 이 성곽을 마치게 하였느냐 하기로</div>
+        <div class="verse"><span class="verse-num">4</span> 우리가 이 건축하는 자의 이름을 아뢰었으나</div>
+        <div class="verse"><span class="verse-num">5</span> 하나님이 유다 장로들을 돌보셨으므로 그들이 능히 공사를 막지 못하고 이 일을 다리오에게 아뢰고 그 답장이 오기를 기다렸더라</div>
+        <div class="verse"><span class="verse-num">6</span> 유브라데 강 건너편 총독 닷드내와 스달보스내와 그들의 동관인 유브라데 강 건너편 아바삭 사람이 다리오 왕에게 올린 글의 초본은 이러하니라</div>
+        <div class="verse"><span class="verse-num">7</span> 그 글에 일렀으되 다리오 왕은 평안하옵소서</div>
+        <div class="verse"><span class="verse-num">8</span> 왕께 아뢰옵나이다 우리가 유다 도에 가서 지극히 크신 하나님의 성전에 나아가 본즉 성전을 큰 돌로 세우며 벽에 나무를 얹고 부지런히 일하므로 공사가 그 손에서 형통하옵기에</div>
+        <div class="verse"><span class="verse-num">9</span> 우리가 그 장로들에게 물어보기를 누가 너희에게 명령하여 이 성전을 건축하고 이 성곽을 마치라고 하였느냐 하고</div>
+        <div class="verse"><span class="verse-num">10</span> 우리가 또 그 우두머리들의 이름을 적어 왕에게 아뢰고자 하여 그들의 이름을 물은즉</div>
+        <div class="verse"><span class="verse-num">11</span> 그들이 우리에게 대답하여 이르기를 우리는 천지의 하나님의 종이라 예전에 건축되었던 성전을 우리가 다시 건축하노라 이는 본래 이스라엘의 큰 왕이 건축하여 완공한 것이었으나</div>
+        <div class="verse"><span class="verse-num">12</span> 우리 조상들이 하늘에 계신 하나님을 노엽게 하였으므로 하나님이 그들을 갈대아 사람 바벨론 왕 느부갓네살의 손에 넘기시매 그가 이 성전을 헐며 이 백성을 사로잡아 바벨론으로 옮겼더니</div>
+        <div class="verse"><span class="verse-num">13</span> 바벨론 왕 고레스 원년에 고레스 왕이 조서를 내려 하나님의 이 성전을 다시 건축하게 하고</div>
+        <div class="verse"><span class="verse-num">14</span> 또 느부갓네살이 예루살렘 하나님의 성전 안에서 금, 은 그릇을 옮겨다가 바벨론 신당에 두었던 것을 고레스 왕이 그 신당에서 꺼내어 그가 세운 총독 세스바살이라고 부르는 자에게 내주고</div>
+        <div class="verse"><span class="verse-num">15</span> 일러 말하되 너는 이 그릇들을 가지고 가서 예루살렘 성전에 두고 하나님의 전을 제자리에 건축하라 하매</div>
+        <div class="verse"><span class="verse-num">16</span> 이에 이 세스바살이 이르러 예루살렘 하나님의 성전 지대를 놓았고 그 때로부터 지금까지 건축하여 오나 아직도 마치지 못하였다 하였사오니</div>
+        <div class="verse"><span class="verse-num">17</span> 이제 왕께서 좋게 여기시거든 바벨론에서 왕의 보물전각에서 조사하사 과연 고레스 왕이 조서를 내려 하나님의 이 성전을 예루살렘에 다시 건축하라 하셨는지 보시고 왕은 이 일에 대하여 왕의 기쁘신 뜻을 우리에게 보이소서 하였더라</div>
+        </div>
+        <p class="amen-text">
+            이 말씀은 살아계신 하나님의 말씀입니다. 아멘
+        </p>
+    </div>
+
+    <div class="confession-box lords-prayer-box">
+        <div class="confession-title">주기도문</div>
+        하늘에 계신 우리 아버지,<br>
+        아버지의 이름을 거룩하게 하시며 아버지의 나라가 오게 하시며,<br>
+        아버지의 뜻이 하늘에서와 같이 땅에서도 이루어지게 하소서.<br>
+        오늘 우리에게 일용할 양식을 주시고,<br>
+        우리가 우리에게 잘못한 사람을 용서하여 준 것같이 우리 죄를 용서하여 주시고,<br>
+        우리를 시험에 빠지지 않게 하시고 악에서 구하소서.<br>
+        나라와 권능과 영광이 영원히 아버지의 것입니다. 아멘.
+    </div>
+
+    <div class="closing-words">
+        모든 성경은 유익합니다.<br>
+        모든 성경을 모든 가정에서<br>
+        성경 말씀을 읽고 듣게 되면 성경말씀은 마음판에 새겨져 삶이 말씀을 증거할 것입니다.<br>
+        <span class="closing-highlight">성경 한 권이면 충분합니다.</span>
+    </div>
+
+    <div class="footer">
+        &copy; 예수님을 읽다, 예수님을 살다 · 정재학 목사
+    </div>
+
+</div>
+
+    <div class="nav-row"><a href="G084C3136.html">◀ 이전</a><a href="G086E0610.html">다음 ▶</a></div>
+
+
+</div>
+<a class="home-btn" href="index.html">☰ 목록</a>
+<div class="font-ctrl" aria-label="글자 크기">
+    <button type="button" onclick="fontStep(-1)" aria-label="글자 작게">가<small>−</small></button>
+    <span id="fontLv">100%</span>
+    <button type="button" onclick="fontStep(1)" aria-label="글자 크게">가<small>+</small></button>
+</div>
+<script>
+// 글자 크기: 이 기기에 저장되어 다음에 열어도 유지됩니다
+(function(){
+  var LV=[0.85,1,1.15,1.3,1.5], KEY='rj-font', c=document.querySelector('.container');
+  var i=parseInt(localStorage.getItem(KEY)||'1',10); if(!(i>=0&&i<LV.length)) i=1;
+  function apply(){ c.style.zoom=LV[i]; document.getElementById('fontLv').textContent=Math.round(LV[i]*100)+'%'; }
+  window.fontStep=function(d){ i=Math.max(0,Math.min(LV.length-1,i+d)); localStorage.setItem(KEY,i); apply(); };
+  apply();
+})();
+</script>
+
+<script>
+// 성경 듣기: 임시로 기기의 음성 읽기 기능을 사용합니다 (추후 리딩지저스 앱 음성으로 교체 예정)
+function listen(btn, id){
+  const s = window.speechSynthesis;
+  if(!s){ alert('이 기기에서는 음성 읽기를 지원하지 않습니다.'); return; }
+  const wasOn = btn.classList.contains('on');
+  s.cancel(); document.querySelectorAll('.listen-btn.on').forEach(b=>{b.classList.remove('on'); b.textContent='🔊 듣기';});
+  if(wasOn) return;
+  const el = document.getElementById(id);
+  const text = [...el.querySelectorAll('.verse')].map(v=>v.textContent.replace(/^\s*[\d\-]+\s*/,'')).join(' ');
+  const u = new SpeechSynthesisUtterance(text); u.lang='ko-KR'; u.rate=0.95;
+  u.onend = ()=>{btn.classList.remove('on'); btn.textContent='🔊 듣기';};
+  btn.classList.add('on'); btn.textContent='⏹ 멈춤'; s.speak(u);
+}
+</script>
+</body>
+</html>

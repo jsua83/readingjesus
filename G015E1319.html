@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>예수님을 읽다, 예수님을 살다 · Reading Jesus 015 · 출애굽기 13~19장</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+            font-size: 20px; 
+            line-height: 1.9;
+            color: #222222;
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* --- 1. 상단 타이틀 섹션 --- */
+        .header-section {
+            text-align: center;
+            background-color: #1a365d;
+            color: #ffffff;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(26, 54, 93, 0.2);
+        }
+        .header-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 15px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 15px;
+        }
+        .header-section .sub-title {
+            font-size: 22px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin: 8px 0;
+        }
+
+        /* --- 공통 박스 디자인 --- */
+        .confession-box {
+            background-color: #fef8ec;
+            border: 2px solid #f6e0b5;
+            border-left: 8px solid #d69e2e;
+            padding: 20px 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .confession-title {
+            font-weight: 800;
+            color: #975a16;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-decoration: underline;
+            text-underline-position: under;
+        }
+        
+        .lords-prayer-box {
+            background-color: #ebf8ff;
+            border: 2px solid #bee3f8;
+            border-left: 8px solid #3182ce;
+        }
+        .lords-prayer-box .confession-title {
+            color: #2b6cb0;
+        }
+
+        /* --- 2. 찬송가 섹션 --- */
+        .hymn-section {
+            text-align: center;
+            margin: 50px 0;
+            background-color: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .hymn-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .hymn-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 3. 5가지 포인트 섹션 --- */
+        .points-wrapper {
+            background-color: #f0fdf4;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            border: 1px solid #bbf7d0;
+        }
+        .points-main-title {
+            color: #166534;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #86efac;
+            padding-bottom: 15px;
+        }
+        
+        .point-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 6px solid #22c55e;
+            font-size: 20px;
+        }
+        .point-title {
+            display: block;
+            font-weight: 800;
+            color: #15803d;
+            font-size: 22px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0fdf4;
+        }
+        .quote {
+            background-color: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 10px 15px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* --- 도입 문구 --- */
+        .intro-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #2b6cb0;
+            margin: 50px 0;
+            background-color: #ebf8ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* --- 4. 성경 본문 섹션 --- */
+        .bible-section {
+            margin-top: 60px;
+        }
+        .bible-main-title {
+            color: #2c5282;
+            font-size: 28px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chapter-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #c53030;
+            margin: 50px 0 20px 0;
+            background-color: #fff5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 6px solid #c53030;
+        }
+        .verse {
+            margin-bottom: 12px;
+            font-size: 22px; 
+            text-align: justify;
+        }
+        .verse-num {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-weight: bold;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .amen-text {
+            text-align: right;
+            font-weight: 800;
+            font-size: 24px;
+            color: #e53e3e;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #e2e8f0;
+        }
+
+        /* --- 5. 마무리 및 푸터 --- */
+        .closing-words {
+            text-align: center;
+            margin: 60px 0 40px 0;
+            padding: 40px 30px;
+            background-color: #2d3748;
+            color: #f7fafc;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .closing-highlight {
+            color: #ecc94b;
+            font-size: 26px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #718096;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; }
+            .header-section h1 { font-size: 24px; }
+            .header-section .sub-title { font-size: 18px; }
+            .points-main-title { font-size: 22px; }
+            .point-title { font-size: 20px; }
+            .verse { font-size: 20px; }
+        }
+    
+        .header-section .series { font-size: 18px; color: #fbd38d; letter-spacing: 2px; font-weight: 700; margin: 0 0 6px 0; }
+        .hymn-pick { text-align:left; background:#fff; border:1px dashed #a0aec0; border-radius:10px; padding:15px 20px; margin:15px auto 0; max-width:560px; font-size:18px; }
+        .hymn-pick b { color:#2b6cb0; }
+        .hymn-placeholder { margin:15px auto 0; max-width:560px; height:180px; border:2px dashed #cbd5e0; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#a0aec0; font-size:18px; background:#fff; }
+        .help-box { background:#fffaf0; border:2px solid #fbd38d; border-left:8px solid #dd6b20; border-radius:12px; padding:25px 25px; margin:40px 0; }
+        .help-title { font-size:24px; font-weight:800; color:#c05621; margin-bottom:15px; }
+        .help-box p { margin:0 0 16px 0; font-size:21px; text-align:justify; }
+        .help-box p { line-height:1.9; text-align:left; word-break:keep-all; }
+        .help-box .hl { font-weight:800; color:#1a202c; background:linear-gradient(transparent 58%, #fde68a 58%); padding:0 2px; }
+        .help-box .hl-key { font-weight:800; color:#c53030; background:linear-gradient(transparent 58%, #fed7d7 58%); padding:0 2px; }
+        .read-tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+        .rt { font-size:17px; padding:5px 12px; border-radius:20px; background:#fff; border:1px solid #fbd38d; color:#4a5568; }
+        .rt b { margin-right:4px; }
+        .rt.basic b { color:#2b6cb0; }
+        .rt.core { background:#fff5f5; border-color:#feb2b2; }
+        .rt.core b { color:#c53030; }
+        .help-theme { font-size:23px; font-weight:800; color:#1a202c; margin:4px 0 14px; padding-left:12px; border-left:5px solid #dd6b20; line-height:1.5; }
+        .src-note { font-size:15px; color:#718096; text-align:right; margin-top:5px; }
+        .listen-btn { display:inline-block; margin-left:10px; padding:2px 14px; font-size:16px; border-radius:20px; border:1px solid #3182ce; background:#ebf8ff; color:#2b6cb0; cursor:pointer; vertical-align:middle; }
+        .listen-btn.on { background:#3182ce; color:#fff; }
+        .nav-row { display:flex; justify-content:space-between; gap:10px; margin:30px 0 10px; flex-wrap:wrap; }
+        .nav-row a { flex:1; text-align:center; padding:12px; border-radius:10px; background:#edf2f7; color:#1a365d; text-decoration:none; font-weight:700; font-size:18px; }
+        .home-btn { position:fixed; right:16px; bottom:18px; z-index:50; background:#1a365d; color:#fff; text-decoration:none; font-weight:800; font-size:18px; padding:12px 20px; border-radius:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+        .font-ctrl { position:fixed; left:16px; bottom:18px; z-index:50; display:flex; align-items:center; gap:4px; background:#fff; border:1px solid #cbd5e0; border-radius:30px; padding:4px; box-shadow:0 4px 12px rgba(0,0,0,0.18); font-family:inherit; }
+        .font-ctrl button { border:none; background:#edf2f7; color:#1a365d; font-weight:800; font-size:18px; width:48px; height:40px; border-radius:22px; cursor:pointer; font-family:inherit; }
+        .font-ctrl button small { font-size:14px; margin-left:1px; }
+        .font-ctrl span { font-size:13px; color:#4a5568; min-width:40px; text-align:center; }
+        .home-btn:hover { background:#2b6cb0; }
+        body { padding-bottom:70px; }
+        .slides { display:grid; grid-template-columns:1fr; gap:18px; }
+        .slide { border-radius:10px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.12); background:#fff; position:relative; cursor:zoom-in; }
+        .slide img { width:100%; display:block; }
+        .slide .no { position:absolute; top:8px; right:10px; background:rgba(26,54,93,0.85); color:#fff; font-size:14px; padding:2px 10px; border-radius:12px; }
+        .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:99; align-items:center; justify-content:center; flex-direction:column; }
+        .lightbox.show { display:flex; }
+        .lightbox img { max-width:100vw; max-height:85vh; }
+        .lightbox .bar { color:#fff; margin-top:12px; font-size:18px; display:flex; gap:20px; align-items:center; }
+        .lightbox button { font-size:20px; padding:8px 18px; border-radius:8px; border:none; background:#e2e8f0; cursor:pointer; }
+        .sheet-head { background:#ea580c; color:#fff; font-weight:800; font-size:22px; padding:8px 15px; border-radius:6px; margin:35px 0 15px; }
+        .sheet-item { font-size:21px; margin:0 0 18px 0; line-height:2.1; }
+        .blank { display:inline-block; min-width:90px; border-bottom:2px solid #1a365d; text-align:center; color:transparent; cursor:pointer; padding:0 6px; border-radius:4px; background:#f7fafc; }
+        .blank.open { color:#c53030; font-weight:800; background:#fff5f5; }
+        .think { background:#ebf8ff; border-left:8px solid #2b6cb0; border-radius:10px; padding:18px 20px; color:#1e40af; font-weight:700; font-size:21px; margin:25px 0; }
+        .think .t { color:#c53030; font-size:22px; margin-bottom:8px; }
+        .memo { width:100%; box-sizing:border-box; min-height:90px; font-size:18px; padding:10px; border:1px solid #cbd5e0; border-radius:8px; font-family:inherit; margin:6px 0 4px; }
+        .memo-note { font-size:14px; color:#a0aec0; }
+        .week-card { border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin:20px 0; }
+        .week-card h3 { margin:0 0 12px; color:#1a365d; font-size:22px; }
+        .week-card a { display:block; padding:10px 14px; margin:6px 0; border-radius:8px; background:#f7fafc; color:#2d3748; text-decoration:none; font-size:19px; }
+        .week-card a.rj { background:#ebf8ff; font-weight:700; }
+        .week-card a.lj { background:#fff7ed; font-weight:700; }
+        .intro-card { background:#f7fafc; }
+        .intro-head { font-size:20px; font-weight:800; color:#1a365d; margin-bottom:10px; word-break:keep-all; line-height:1.5; }
+        .week-card summary { font-size:21px; font-weight:800; color:#1a365d; cursor:pointer; padding:4px 0; }
+        .week-card[open] summary { margin-bottom:10px; }
+        .week-card a.off { color:#a0aec0; font-weight:400; }
+        .week-card a.off small { font-size:14px; }
+        .week-card a.vid { background:#fff5f5; color:#9b2c2c; font-weight:700; border:1px solid #fed7d7; }
+        .vid-ic { display:inline-block; background:#e53e3e; color:#fff; border-radius:6px; font-size:13px; padding:1px 7px; margin-right:4px; vertical-align:middle; }
+
+        /* ===== 화면 크기 자동 맞춤 (휴대폰 · 태블릿 · PC) ===== */
+        html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+        img { max-width:100%; height:auto; }
+        .verse, .help-box p, .sheet-item, .closing-words, .intro-text, .help-title, .help-theme, .hymn-pick, .think { word-break:keep-all; overflow-wrap:break-word; }
+        .verse { text-align:left; padding-left:44px; text-indent:-44px; }
+        .verse-num { text-indent:0; }
+        /* 휴대폰 (세로) */
+        @media (max-width: 600px) {
+            body { padding:0; font-size:18px; }
+            .container { border-radius:0; box-shadow:none; padding:18px 14px 30px; }
+            .header-section { padding:26px 14px; border-radius:12px; }
+            .header-section h1 { font-size:23px; }
+            .chapter-title { font-size:22px; }
+            .verse { font-size:19px; line-height:1.85; }
+            .help-box { padding:18px 16px; margin:28px 0; border-left-width:6px; }
+            .help-title { font-size:21px; }
+            .help-box p { font-size:19px; }
+            .sheet-item, .think { font-size:19px; }
+            .sheet-head { font-size:20px; }
+            .home-btn { font-size:16px; padding:10px 16px; right:12px; bottom:14px; }
+        }
+        /* 작은 휴대폰 */
+        @media (max-width: 360px) {
+            .verse, .help-box p, .sheet-item { font-size:18px; }
+            .header-section h1 { font-size:21px; }
+        }
+        /* 태블릿 (갤럭시탭 · 아이패드) */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body { padding:20px 16px; }
+            .container { max-width:none; padding:36px 40px; }
+            .verse { font-size:23px; line-height:1.95; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+        /* PC · 태블릿 가로 */
+        @media (min-width: 1025px) {
+            .container { max-width:960px; padding:44px 56px; }
+            .verse { font-size:23px; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <p class="series">READING JESUS 015</p>
+        <h1>예수님을 읽다, 예수님을 살다</h1>
+        <p class="sub-title">찬송가 413장 내 평생에 가는 길</p>
+        <p class="sub-title">출애굽기 13~19장</p>
+    </div>
+
+    <div class="confession-box">
+        <div class="confession-title">사도신경</div>
+        나는 전능하신 아버지 하나님, 천지의 창조주를 믿습니다.<br>
+        나는 그의 유일하신 아들, 우리 주 예수 그리스도를 믿습니다.<br>
+        그는 성령으로 잉태되어 동정녀 마리아에게서 나시고,<br>
+        본디오 빌라도에게 고난을 받아 십자가에 못 박혀 죽으시고,<br>
+        장사된 지 사흘만에 죽은 자 가운데서 다시 살아나셨으며,<br>
+        하늘에 오르시어 전능하신 아버지 하나님 우편에 앉아 계시다가,<br>
+        거기로 부터 살아있는 자와 죽은 자를 심판하러 오십니다.<br>
+        나는 성령을 믿으며, 거룩한 공교회와 성도의 교제와<br>
+        죄를 용서 받는 것과 몸의 부활과 영생을 믿습니다. 아멘.
+    </div>
+
+    <div class="hymn-section">
+        <div class="hymn-title">찬송가 413장 내 평생에 가는 길</div>
+        <img class="hymn-image" src="img/hymn/413.jpg" alt="찬송가 413장 악보" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.outerHTML='<div class=&quot;hymn-placeholder&quot;>🎼 악보 이미지 자리</div>'}">
+        <img class="hymn-image" src="img/hymn/413-2.jpg" alt="찬송가 413장 악보 2" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+        <img class="hymn-image" src="img/hymn/413-3.jpg" alt="찬송가 413장 악보 3" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+    </div>
+
+    <div class="help-box">
+        <div class="help-title">오늘의 말씀, 출애굽기 13~19장을 읽기에 도움을 주는 말씀</div>
+        <div class="read-tags"><span class="rt basic"><b>기본읽기</b> 출애굽기 13~19장</span><span class="rt core"><b>핵심읽기</b> 출애굽기 14장</span></div>
+        <div class="help-theme">홍해를 가르시고 광야에서 먹이시는 하나님</div>
+
+        <p>애굽을 떠난 이스라엘을 하나님은 <strong class="hl">낮에는 구름 기둥, 밤에는 불 기둥</strong>으로 인도하십니다. 그러나 마음이 바뀐 바로는 <strong class="hl">군대를 몰고 뒤쫓아 옵니다.</strong></p>
+        <p>바다와 군대 사이에 갇혀 두려워하는 백성에게 모세는 <strong class="hl-key">너희는 두려워하지 말고 가만히 서서 여호와께서 오늘 너희를 위하여 행하시는 구원을 보라</strong> 외칩니다. 하나님은 <strong class="hl">홍해를 가르시고</strong> 이스라엘을 마른 땅으로 건너게 하시며, 뒤쫓던 애굽 군대는 <strong class="hl">바다에 잠깁니다.</strong> 백성은 <strong class="hl">모세와 미리암의 노래</strong>로 하나님을 찬양합니다.</p>
+        <p>그러나 며칠이 지나지 않아 백성은 먹을 것과 마실 것이 없다며 <strong class="hl">모세와 아론을 원망</strong>합니다. 오래 참으시는 하나님은 쓴 물을 달게 하시고, <strong class="hl">만나와 메추라기</strong>, <strong class="hl">반석에서 나온 물</strong>로 먹이시며, <strong class="hl">아말렉과의 싸움</strong>에서도 이기게 하십니다.</p>
+        <p>애굽을 떠난 지 <strong class="hl">세 달 만에</strong> 이스라엘은 하나님이 처음 모세를 부르셨던 <strong class="hl">시내 산</strong>에 이릅니다. 하나님은 <strong class="hl-key">너희는 모든 민족 중에서 내 소유가 되겠고</strong> 말씀하시며, 이스라엘을 <strong class="hl">제사장 나라, 거룩한 백성</strong>으로 부르십니다.</p>
+    </div>
+
+    <div class="bible-section">
+        <h2 class="bible-main-title">📖 성경 본문 읽기</h2>
+        <div class="chapter-title">출애굽기 13장 (1~22절)<button class="listen-btn" onclick="listen(this,'ch13')">🔊 듣기</button></div>
+        <div id="ch13">
+        <div class="verse"><span class="verse-num">1</span> 여호와께서 모세에게 일러 이르시되</div>
+        <div class="verse"><span class="verse-num">2</span> 이스라엘 자손 중에서 사람이나 짐승을 막론하고 태에서 처음 난 모든 것은 다 거룩히 구별하여 내게 돌리라 이는 내 것이니라 하시니라</div>
+        <div class="verse"><span class="verse-num">3</span> 모세가 백성에게 이르되 너희는 애굽 곧 종 되었던 집에서 나온 그 날을 기념하여 유교병을 먹지 말라 여호와께서 그 손의 권능으로 너희를 그 곳에서 인도해 내셨음이니라</div>
+        <div class="verse"><span class="verse-num">4</span> 아빕월 이 날에 너희가 나왔으니</div>
+        <div class="verse"><span class="verse-num">5</span> 여호와께서 너를 인도하여 가나안 사람과 헷 사람과 아모리 사람과 히위 사람과 여부스 사람의 땅 곧 네게 주시려고 네 조상들에게 맹세하신 바 젖과 꿀이 흐르는 땅에 이르게 하시거든 너는 이 달에 이 예식을 지켜</div>
+        <div class="verse"><span class="verse-num">6</span> 이레 동안 무교병을 먹고 일곱째 날에는 여호와께 절기를 지키라</div>
+        <div class="verse"><span class="verse-num">7</span> 이레 동안에는 무교병을 먹고 유교병을 네게 보이지 아니하게 하며 네 땅에서 누룩을 네게 보이지 아니하게 하라</div>
+        <div class="verse"><span class="verse-num">8</span> 너는 그 날에 네 아들에게 보여 이르기를 이 예식은 내가 애굽에서 나올 때에 여호와께서 나를 위하여 행하신 일로 말미암음이라 하고</div>
+        <div class="verse"><span class="verse-num">9</span> 이것으로 네 손의 기호와 네 미간의 표를 삼고 여호와의 율법이 네 입에 있게 하라 이는 여호와께서 강하신 손으로 너를 애굽에서 인도하여 내셨음이니</div>
+        <div class="verse"><span class="verse-num">10</span> 해마다 절기가 되면 이 규례를 지킬지니라</div>
+        <div class="verse"><span class="verse-num">11</span> 여호와께서 너와 네 조상에게 맹세하신 대로 너를 가나안 사람의 땅에 인도하시고 그 땅을 네게 주시거든</div>
+        <div class="verse"><span class="verse-num">12</span> 너는 태에서 처음 난 모든 것과 네게 있는 가축의 태에서 처음 난 것을 다 구별하여 여호와께 돌리라 수컷은 여호와의 것이니라</div>
+        <div class="verse"><span class="verse-num">13</span> 나귀의 첫 새끼는 다 어린 양으로 대속할 것이요 그렇게 하지 아니하려면 그 목을 꺾을 것이며 네 아들 중 처음 난 모든 자는 대속할지니라</div>
+        <div class="verse"><span class="verse-num">14</span> 후일에 네 아들이 네게 묻기를 이것이 어찌 됨이냐 하거든 너는 그에게 이르기를 여호와께서 그 손의 권능으로 우리를 애굽에서 곧 종이 되었던 집에서 인도하여 내실새</div>
+        <div class="verse"><span class="verse-num">15</span> 그 때에 바로가 완악하여 우리를 보내지 아니하매 여호와께서 애굽 나라 가운데 처음 난 모든 것은 사람의 장자로부터 가축의 처음 난 것까지 다 죽이셨으므로 태에서 처음 난 모든 수컷들은 내가 여호와께 제사를 드려서 내 아들 중에 모든 처음 난 자를 다 대속하리니</div>
+        <div class="verse"><span class="verse-num">16</span> 이것이 네 손의 기호와 네 미간의 표가 되리라 이는 여호와께서 그 손의 권능으로 우리를 애굽에서 인도하여 내셨음이니라 할지니라</div>
+        <div class="verse"><span class="verse-num">17</span> 바로가 백성을 보낸 후에 블레셋 사람의 땅의 길은 가까울지라도 하나님이 그들을 그 길로 인도하지 아니하셨으니 이는 하나님이 말씀하시기를 이 백성이 전쟁을 하게 되면 마음을 돌이켜 애굽으로 돌아갈까 하셨음이라</div>
+        <div class="verse"><span class="verse-num">18</span> 그러므로 하나님이 홍해의 광야 길로 돌려 백성을 인도하시매 이스라엘 자손이 애굽 땅에서 대열을 지어 나올 때에</div>
+        <div class="verse"><span class="verse-num">19</span> 모세가 요셉의 유골을 가졌으니 이는 요셉이 이스라엘 자손으로 단단히 맹세하게 하여 이르기를 하나님이 반드시 너희를 찾아오시리니 너희는 내 유골을 여기서 가지고 나가라 하였음이더라</div>
+        <div class="verse"><span class="verse-num">20</span> 그들이 숙곳을 떠나서 광야 끝 에담에 장막을 치니</div>
+        <div class="verse"><span class="verse-num">21</span> 여호와께서 그들 앞에서 가시며 낮에는 구름 기둥으로 그들의 길을 인도하시고 밤에는 불 기둥을 그들에게 비추사 낮이나 밤이나 진행하게 하시니</div>
+        <div class="verse"><span class="verse-num">22</span> 낮에는 구름 기둥, 밤에는 불 기둥이 백성 앞에서 떠나지 아니하니라</div>
+        </div>
+        <div class="chapter-title">출애굽기 14장 (1~31절)<button class="listen-btn" onclick="listen(this,'ch14')">🔊 듣기</button></div>
+        <div id="ch14">
+        <div class="verse"><span class="verse-num">1</span> 여호와께서 모세에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">2</span> 이스라엘 자손에게 명령하여 돌이켜 바다와 믹돌 사이의 비하히롯 앞 곧 바알스본 맞은편 바닷가에 장막을 치게 하라</div>
+        <div class="verse"><span class="verse-num">3</span> 바로가 이스라엘 자손에 대하여 말하기를 그들이 그 땅에서 멀리 떠나 광야에 갇힌 바 되었다 하리라</div>
+        <div class="verse"><span class="verse-num">4</span> 내가 바로의 마음을 완악하게 한즉 바로가 그들의 뒤를 따르리니 내가 그와 그의 온 군대로 말미암아 영광을 얻어 애굽 사람들이 나를 여호와인 줄 알게 하리라 하시매 무리가 그대로 행하니라</div>
+        <div class="verse"><span class="verse-num">5</span> 그 백성이 도망한 사실이 애굽 왕에게 알려지매 바로와 그의 신하들이 그 백성에 대하여 마음이 변하여 이르되 우리가 어찌 이같이 하여 이스라엘을 우리를 섬김에서 놓아 보내었는가 하고</div>
+        <div class="verse"><span class="verse-num">6</span> 바로가 곧 그의 병거를 갖추고 그의 백성을 데리고 갈새</div>
+        <div class="verse"><span class="verse-num">7</span> 선발된 병거 육백 대와 애굽의 모든 병거를 동원하니 지휘관들이 다 거느렸더라</div>
+        <div class="verse"><span class="verse-num">8</span> 여호와께서 애굽 왕 바로의 마음을 완악하게 하셨으므로 그가 이스라엘 자손의 뒤를 따르니 이스라엘 자손이 담대히 나갔음이라</div>
+        <div class="verse"><span class="verse-num">9</span> 애굽 사람들과 바로의 말들, 병거들과 그 마병과 그 군대가 그들의 뒤를 따라 바알스본 맞은편 비하히롯 곁 해변 그들이 장막 친 데에 미치니라</div>
+        <div class="verse"><span class="verse-num">10</span> 바로가 가까이 올 때에 이스라엘 자손이 눈을 들어 본즉 애굽 사람들이 자기들 뒤에 이른지라 이스라엘 자손이 심히 두려워하여 여호와께 부르짖고</div>
+        <div class="verse"><span class="verse-num">11</span> 그들이 또 모세에게 이르되 애굽에 매장지가 없어서 당신이 우리를 이끌어 내어 이 광야에서 죽게 하느냐 어찌하여 당신이 우리를 애굽에서 이끌어 내어 우리에게 이같이 하느냐</div>
+        <div class="verse"><span class="verse-num">12</span> 우리가 애굽에서 당신에게 이른 말이 이것이 아니냐 이르기를 우리를 내버려 두라 우리가 애굽 사람을 섬길 것이라 하지 아니하더냐 애굽 사람을 섬기는 것이 광야에서 죽는 것보다 낫겠노라</div>
+        <div class="verse"><span class="verse-num">13</span> 모세가 백성에게 이르되 너희는 두려워하지 말고 가만히 서서 여호와께서 오늘 너희를 위하여 행하시는 구원을 보라 너희가 오늘 본 애굽 사람을 영원히 다시 보지 아니하리라</div>
+        <div class="verse"><span class="verse-num">14</span> 여호와께서 너희를 위하여 싸우시리니 너희는 가만히 있을지니라</div>
+        <div class="verse"><span class="verse-num">15</span> 여호와께서 모세에게 이르시되 너는 어찌하여 내게 부르짖느냐 이스라엘 자손에게 명령하여 앞으로 나아가게 하고</div>
+        <div class="verse"><span class="verse-num">16</span> 지팡이를 들고 손을 바다 위로 내밀어 그것이 갈라지게 하라 이스라엘 자손이 바다 가운데서 마른 땅으로 행하리라</div>
+        <div class="verse"><span class="verse-num">17</span> 내가 애굽 사람들의 마음을 완악하게 할 것인즉 그들이 그 뒤를 따라 들어갈 것이라 내가 바로와 그의 모든 군대와 그의 병거와 마병으로 말미암아 영광을 얻으리니</div>
+        <div class="verse"><span class="verse-num">18</span> 내가 바로와 그의 병거와 마병으로 말미암아 영광을 얻을 때에야 애굽 사람들이 나를 여호와인 줄 알리라 하시더니</div>
+        <div class="verse"><span class="verse-num">19</span> 이스라엘 진 앞에 가던 하나님의 사자가 그들의 뒤로 옮겨 가매 구름 기둥도 앞에서 그 뒤로 옮겨</div>
+        <div class="verse"><span class="verse-num">20</span> 애굽 진과 이스라엘 진 사이에 이르러 서니 저쪽에는 구름과 흑암이 있고 이쪽에는 밤이 밝으므로 밤새도록 저쪽이 이쪽에 가까이 못하였더라</div>
+        <div class="verse"><span class="verse-num">21</span> 모세가 바다 위로 손을 내밀매 여호와께서 큰 동풍이 밤새도록 바닷물을 물러가게 하시니 물이 갈라져 바다가 마른 땅이 된지라</div>
+        <div class="verse"><span class="verse-num">22</span> 이스라엘 자손이 바다 가운데를 육지로 걸어가고 물은 그들의 좌우에 벽이 되니</div>
+        <div class="verse"><span class="verse-num">23</span> 애굽 사람들과 바로의 말들, 병거들과 그 마병들이 다 그들의 뒤를 추격하여 바다 가운데로 들어오는지라</div>
+        <div class="verse"><span class="verse-num">24</span> 새벽에 여호와께서 불과 구름 기둥 가운데서 애굽 군대를 보시고 애굽 군대를 어지럽게 하시며</div>
+        <div class="verse"><span class="verse-num">25</span> 그들의 병거 바퀴를 벗겨서 달리기가 어렵게 하시니 애굽 사람들이 이르되 이스라엘 앞에서 우리가 도망하자 여호와가 그들을 위하여 싸워 애굽 사람들을 치는도다</div>
+        <div class="verse"><span class="verse-num">26</span> 여호와께서 모세에게 이르시되 네 손을 바다 위로 내밀어 물이 애굽 사람들과 그들의 병거들과 마병들 위에 다시 흐르게 하라 하시니</div>
+        <div class="verse"><span class="verse-num">27</span> 모세가 곧 손을 바다 위로 내밀매 새벽이 되어 바다의 힘이 회복된지라 애굽 사람들이 물을 거슬러 도망하나 여호와께서 애굽 사람들을 바다 가운데 엎으시니</div>
+        <div class="verse"><span class="verse-num">28</span> 물이 다시 흘러 병거들과 기병들을 덮되 그들의 뒤를 따라 바다에 들어간 바로의 군대를 다 덮으니 하나도 남지 아니하였더라</div>
+        <div class="verse"><span class="verse-num">29</span> 그러나 이스라엘 자손은 바다 가운데를 육지로 행하였고 물이 좌우에 벽이 되었더라</div>
+        <div class="verse"><span class="verse-num">30</span> 그 날에 여호와께서 이같이 이스라엘을 애굽 사람의 손에서 구원하시매 이스라엘이 바닷가에서 애굽 사람들이 죽어 있는 것을 보았더라</div>
+        <div class="verse"><span class="verse-num">31</span> 이스라엘이 여호와께서 애굽 사람들에게 행하신 그 큰 능력을 보았으므로 백성이 여호와를 경외하며 여호와와 그의 종 모세를 믿었더라</div>
+        </div>
+        <div class="chapter-title">출애굽기 15장 (1~27절)<button class="listen-btn" onclick="listen(this,'ch15')">🔊 듣기</button></div>
+        <div id="ch15">
+        <div class="verse"><span class="verse-num">1</span> 이 때에 모세와 이스라엘 자손이 이 노래로 여호와께 노래하니 일렀으되 내가 여호와를 찬송하리니 그는 높고 영화로우심이요 말과 그 탄 자를 바다에 던지셨음이로다</div>
+        <div class="verse"><span class="verse-num">2</span> 여호와는 나의 힘이요 노래시며 나의 구원이시로다 그는 나의 하나님이시니 내가 그를 찬송할 것이요 내 아버지의 하나님이시니 내가 그를 높이리로다</div>
+        <div class="verse"><span class="verse-num">3</span> 여호와는 용사시니 여호와는 그의 이름이시로다</div>
+        <div class="verse"><span class="verse-num">4</span> 그가 바로의 병거와 그의 군대를 바다에 던지시니 최고의 지휘관들이 홍해에 잠겼고</div>
+        <div class="verse"><span class="verse-num">5</span> 깊은 물이 그들을 덮으니 그들이 돌처럼 깊음 속에 가라앉았도다</div>
+        <div class="verse"><span class="verse-num">6</span> 여호와여 주의 오른손이 권능으로 영광을 나타내시니이다 여호와여 주의 오른손이 원수를 부수시니이다</div>
+        <div class="verse"><span class="verse-num">7</span> 주께서 주의 큰 위엄으로 주를 거스르는 자를 엎으시니이다 주께서 진노를 발하시니 그 진노가 그들을 지푸라기 같이 사르니이다</div>
+        <div class="verse"><span class="verse-num">8</span> 주의 콧김에 물이 쌓이되 파도가 언덕 같이 일어서고 큰 물이 바다 가운데 엉기니이다</div>
+        <div class="verse"><span class="verse-num">9</span> 원수가 말하기를 내가 뒤쫓아 따라잡아 탈취물을 나누리라, 내가 그들로 말미암아 내 욕망을 채우리라, 내가 내 칼을 빼리니 내 손이 그들을 멸하리라 하였으나</div>
+        <div class="verse"><span class="verse-num">10</span> 주께서 바람을 일으키시매 바다가 그들을 덮으니 그들이 거센 물에 납 같이 잠겼나이다</div>
+        <div class="verse"><span class="verse-num">11</span> 여호와여 신 중에 주와 같은 자가 누구니이까 주와 같이 거룩함으로 영광스러우며 찬송할 만한 위엄이 있으며 기이한 일을 행하는 자가 누구니이까</div>
+        <div class="verse"><span class="verse-num">12</span> 주께서 오른손을 드신즉 땅이 그들을 삼켰나이다</div>
+        <div class="verse"><span class="verse-num">13</span> 주의 인자하심으로 주께서 구속하신 백성을 인도하시되 주의 힘으로 그들을 주의 거룩한 처소에 들어가게 하시나이다</div>
+        <div class="verse"><span class="verse-num">14</span> 여러 나라가 듣고 떨며 블레셋 주민이 두려움에 잡히며</div>
+        <div class="verse"><span class="verse-num">15</span> 에돔 두령들이 놀라고 모압 영웅이 떨림에 잡히며 가나안 주민이 다 낙담하나이다</div>
+        <div class="verse"><span class="verse-num">16</span> 놀람과 두려움이 그들에게 임하매 주의 팔이 크므로 그들이 돌 같이 침묵하였사오니 여호와여 주의 백성이 통과하기까지 곧 주께서 사신 백성이 통과하기까지였나이다</div>
+        <div class="verse"><span class="verse-num">17</span> 주께서 백성을 인도하사 그들을 주의 기업의 산에 심으시리이다 여호와여 이는 주의 처소를 삼으시려고 예비하신 것이라 주여 이것이 주의 손으로 세우신 성소로소이다</div>
+        <div class="verse"><span class="verse-num">18</span> 여호와께서 영원무궁 하도록 다스리시도다 하였더라</div>
+        <div class="verse"><span class="verse-num">19</span> 바로의 말과 병거와 마병이 함께 바다에 들어가매 여호와께서 바닷물을 그들 위에 되돌려 흐르게 하셨으나 이스라엘 자손은 바다 가운데서 마른 땅으로 지나간지라</div>
+        <div class="verse"><span class="verse-num">20</span> 아론의 누이 선지자 미리암이 손에 소고를 잡으매 모든 여인도 그를 따라 나오며 소고를 잡고 춤추니</div>
+        <div class="verse"><span class="verse-num">21</span> 미리암이 그들에게 화답하여 이르되 너희는 여호와를 찬송하라 그는 높고 영화로우심이요 말과 그 탄 자를 바다에 던지셨음이로다 하였더라</div>
+        <div class="verse"><span class="verse-num">22</span> 모세가 홍해에서 이스라엘을 인도하매 그들이 나와서 수르 광야로 들어가서 거기서 사흘길을 걸었으나 물을 얻지 못하고</div>
+        <div class="verse"><span class="verse-num">23</span> 마라에 이르렀더니 그 곳 물이 써서 마시지 못하겠으므로 그 이름을 마라라 하였더라</div>
+        <div class="verse"><span class="verse-num">24</span> 백성이 모세에게 원망하여 이르되 우리가 무엇을 마실까 하매</div>
+        <div class="verse"><span class="verse-num">25</span> 모세가 여호와께 부르짖었더니 여호와께서 그에게 한 나무를 가리키시니 그가 물에 던지니 물이 달게 되었더라 거기서 여호와께서 그들을 위하여 법도와 율례를 정하시고 그들을 시험하실새</div>
+        <div class="verse"><span class="verse-num">26</span> 이르시되 너희가 너희 하나님 나 여호와의 말을 들어 순종하고 내가 보기에 의를 행하며 내 계명에 귀를 기울이며 내 모든 규례를 지키면 내가 애굽 사람에게 내린 모든 질병 중 하나도 너희에게 내리지 아니하리니 나는 너희를 치료하는 여호와임이라</div>
+        <div class="verse"><span class="verse-num">27</span> 그들이 엘림에 이르니 거기에 물 샘 열둘과 종려나무 일흔 그루가 있는지라 거기서 그들이 그 물 곁에 장막을 치니라</div>
+        </div>
+        <div class="chapter-title">출애굽기 16장 (1~36절)<button class="listen-btn" onclick="listen(this,'ch16')">🔊 듣기</button></div>
+        <div id="ch16">
+        <div class="verse"><span class="verse-num">1</span> 이스라엘 자손의 온 회중이 엘림에서 떠나 엘림과 시내 산 사이에 있는 신 광야에 이르니 애굽에서 나온 후 둘째 달 십오일이라</div>
+        <div class="verse"><span class="verse-num">2</span> 이스라엘 자손 온 회중이 그 광야에서 모세와 아론을 원망하여</div>
+        <div class="verse"><span class="verse-num">3</span> 이스라엘 자손이 그들에게 이르되 우리가 애굽 땅에서 고기 가마 곁에 앉아 있던 때와 떡을 배불리 먹던 때에 여호와의 손에 죽었더라면 좋았을 것을 너희가 이 광야로 우리를 인도해 내어 이 온 회중이 주려 죽게 하는도다</div>
+        <div class="verse"><span class="verse-num">4</span> 그 때에 여호와께서 모세에게 이르시되 보라 내가 너희를 위하여 하늘에서 양식을 비 같이 내리리니 백성이 나가서 일용할 것을 날마다 거둘 것이라 이같이 하여 그들이 내 율법을 준행하나 아니하나 내가 시험하리라</div>
+        <div class="verse"><span class="verse-num">5</span> 여섯째 날에는 그들이 그 거둔 것을 준비할지니 날마다 거두던 것의 갑절이 되리라</div>
+        <div class="verse"><span class="verse-num">6</span> 모세와 아론이 온 이스라엘 자손에게 이르되 저녁이 되면 너희가 여호와께서 너희를 애굽 땅에서 인도하여 내셨음을 알 것이요</div>
+        <div class="verse"><span class="verse-num">7</span> 아침에는 너희가 여호와의 영광을 보리니 이는 여호와께서 너희가 자기를 향하여 원망함을 들으셨음이라 우리가 누구이기에 너희가 우리에게 대하여 원망하느냐</div>
+        <div class="verse"><span class="verse-num">8</span> 모세가 또 이르되 여호와께서 저녁에는 너희에게 고기를 주어 먹이시고 아침에는 떡으로 배불리시리니 이는 여호와께서 자기를 향하여 너희가 원망하는 그 말을 들으셨음이라 우리가 누구냐 너희의 원망은 우리를 향하여 함이 아니요 여호와를 향하여 함이로다</div>
+        <div class="verse"><span class="verse-num">9</span> 모세가 또 아론에게 이르되 이스라엘 자손의 온 회중에게 말하기를 여호와께 가까이 나아오라 여호와께서 너희의 원망함을 들으셨느니라 하라</div>
+        <div class="verse"><span class="verse-num">10</span> 아론이 이스라엘 자손의 온 회중에게 말하매 그들이 광야를 바라보니 여호와의 영광이 구름 속에 나타나더라</div>
+        <div class="verse"><span class="verse-num">11</span> 여호와께서 모세에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">12</span> 내가 이스라엘 자손의 원망함을 들었노라 그들에게 말하여 이르기를 너희가 해 질 때에는 고기를 먹고 아침에는 떡으로 배부르리니 내가 여호와 너희의 하나님인 줄 알리라 하라 하시니라</div>
+        <div class="verse"><span class="verse-num">13</span> 저녁에는 메추라기가 와서 진에 덮이고 아침에는 이슬이 진 주위에 있더니</div>
+        <div class="verse"><span class="verse-num">14</span> 그 이슬이 마른 후에 광야 지면에 작고 둥글며 서리 같이 가는 것이 있는지라</div>
+        <div class="verse"><span class="verse-num">15</span> 이스라엘 자손이 보고 그것이 무엇인지 알지 못하여 서로 이르되 이것이 무엇이냐 하니 모세가 그들에게 이르되 이는 여호와께서 너희에게 주어 먹게 하신 양식이라</div>
+        <div class="verse"><span class="verse-num">16</span> 여호와께서 이같이 명령하시기를 너희 각 사람은 먹을 만큼만 이것을 거둘지니 곧 너희 사람 수효대로 한 사람에 한 오멜씩 거두되 각 사람이 그의 장막에 있는 자들을 위하여 거둘지니라 하셨느니라</div>
+        <div class="verse"><span class="verse-num">17</span> 이스라엘 자손이 그같이 하였더니 그 거둔 것이 많기도 하고 적기도 하나</div>
+        <div class="verse"><span class="verse-num">18</span> 오멜로 되어 본즉 많이 거둔 자도 남음이 없고 적게 거둔 자도 부족함이 없이 각 사람은 먹을 만큼만 거두었더라</div>
+        <div class="verse"><span class="verse-num">19</span> 모세가 그들에게 이르기를 아무든지 아침까지 그것을 남겨두지 말라 하였으나</div>
+        <div class="verse"><span class="verse-num">20</span> 그들이 모세에게 순종하지 아니하고 더러는 아침까지 두었더니 벌레가 생기고 냄새가 난지라 모세가 그들에게 노하니라</div>
+        <div class="verse"><span class="verse-num">21</span> 무리가 아침마다 각 사람은 먹을 만큼만 거두었고 햇볕이 뜨겁게 쬐면 그것이 스러졌더라</div>
+        <div class="verse"><span class="verse-num">22</span> 여섯째 날에는 각 사람이 갑절의 식물 곧 하나에 두 오멜씩 거둔지라 회중의 모든 지도자가 와서 모세에게 알리매</div>
+        <div class="verse"><span class="verse-num">23</span> 모세가 그들에게 이르되 여호와께서 이같이 말씀하셨느니라 내일은 휴일이니 여호와께 거룩한 안식일이라 너희가 구울 것은 굽고 삶을 것은 삶고 그 나머지는 다 너희를 위하여 아침까지 간수하라</div>
+        <div class="verse"><span class="verse-num">24</span> 그들이 모세의 명령대로 아침까지 간수하였으나 냄새도 나지 아니하고 벌레도 생기지 아니한지라</div>
+        <div class="verse"><span class="verse-num">25</span> 모세가 이르되 오늘은 그것을 먹으라 오늘은 여호와의 안식일인즉 오늘은 너희가 들에서 그것을 얻지 못하리라</div>
+        <div class="verse"><span class="verse-num">26</span> 엿새 동안은 너희가 그것을 거두되 일곱째 날은 안식일인즉 그 날에는 없으리라 하였으나</div>
+        <div class="verse"><span class="verse-num">27</span> 일곱째 날에 백성 중 어떤 사람들이 거두러 나갔다가 얻지 못하니라</div>
+        <div class="verse"><span class="verse-num">28</span> 여호와께서 모세에게 이르시되 어느 때까지 너희가 내 계명과 내 율법을 지키지 아니하려느냐</div>
+        <div class="verse"><span class="verse-num">29</span> 볼지어다 여호와가 너희에게 안식일을 줌으로 여섯째 날에는 이틀 양식을 너희에게 주는 것이니 너희는 각기 처소에 있고 일곱째 날에는 아무도 그의 처소에서 나오지 말지니라</div>
+        <div class="verse"><span class="verse-num">30</span> 그러므로 백성이 일곱째 날에 안식하니라</div>
+        <div class="verse"><span class="verse-num">31</span> 이스라엘 족속이 그 이름을 만나라 하였으며 깟씨 같이 희고 맛은 꿀 섞은 과자 같았더라</div>
+        <div class="verse"><span class="verse-num">32</span> 모세가 이르되 여호와께서 이같이 명령하시기를 이것을 오멜에 채워서 너희의 대대 후손을 위하여 간수하라 이는 내가 너희를 애굽 땅에서 인도하여 낼 때에 광야에서 너희에게 먹인 양식을 그들에게 보이기 위함이니라 하셨다 하고</div>
+        <div class="verse"><span class="verse-num">33</span> 또 모세가 아론에게 이르되 항아리를 가져다가 그 속에 만나 한 오멜을 담아 여호와 앞에 두어 너희 대대로 간수하라</div>
+        <div class="verse"><span class="verse-num">34</span> 아론이 여호와께서 모세에게 명령하신 대로 그것을 증거판 앞에 두어 간수하게 하였고</div>
+        <div class="verse"><span class="verse-num">35</span> 사람이 사는 땅에 이르기까지 이스라엘 자손이 사십 년 동안 만나를 먹었으니 곧 가나안 땅 접경에 이르기까지 그들이 만나를 먹었더라</div>
+        <div class="verse"><span class="verse-num">36</span> 오멜은 십분의 일 에바이더라</div>
+        </div>
+        <div class="chapter-title">출애굽기 17장 (1~16절)<button class="listen-btn" onclick="listen(this,'ch17')">🔊 듣기</button></div>
+        <div id="ch17">
+        <div class="verse"><span class="verse-num">1</span> 이스라엘 자손의 온 회중이 여호와의 명령대로 신 광야에서 떠나 그 노정대로 행하여 르비딤에 장막을 쳤으나 백성이 마실 물이 없는지라</div>
+        <div class="verse"><span class="verse-num">2</span> 백성이 모세와 다투어 이르되 우리에게 물을 주어 마시게 하라 모세가 그들에게 이르되 너희가 어찌하여 나와 다투느냐 너희가 어찌하여 여호와를 시험하느냐</div>
+        <div class="verse"><span class="verse-num">3</span> 거기서 백성이 목이 말라 물을 찾으매 그들이 모세에게 대하여 원망하여 이르되 당신이 어찌하여 우리를 애굽에서 인도해 내어서 우리와 우리 자녀와 우리 가축이 목말라 죽게 하느냐</div>
+        <div class="verse"><span class="verse-num">4</span> 모세가 여호와께 부르짖어 이르되 내가 이 백성에게 어떻게 하리이까 그들이 조금 있으면 내게 돌을 던지겠나이다</div>
+        <div class="verse"><span class="verse-num">5</span> 여호와께서 모세에게 이르시되 백성 앞을 지나서 이스라엘 장로들을 데리고 나일 강을 치던 네 지팡이를 손에 잡고 가라</div>
+        <div class="verse"><span class="verse-num">6</span> 내가 호렙 산에 있는 그 반석 위 거기서 네 앞에 서리니 너는 그 반석을 치라 그것에서 물이 나오리니 백성이 마시리라 모세가 이스라엘 장로들의 목전에서 그대로 행하니라</div>
+        <div class="verse"><span class="verse-num">7</span> 그가 그 곳 이름을 맛사 또는 므리바라 불렀으니 이는 이스라엘 자손이 다투었음이요 또는 그들이 여호와를 시험하여 이르기를 여호와께서 우리 중에 계신가 안 계신가 하였음이더라</div>
+        <div class="verse"><span class="verse-num">8</span> 그 때에 아말렉이 와서 이스라엘과 르비딤에서 싸우니라</div>
+        <div class="verse"><span class="verse-num">9</span> 모세가 여호수아에게 이르되 우리를 위하여 사람들을 택하여 나가서 아말렉과 싸우라 내일 내가 하나님의 지팡이를 손에 잡고 산 꼭대기에 서리라</div>
+        <div class="verse"><span class="verse-num">10</span> 여호수아가 모세의 말대로 행하여 아말렉과 싸우고 모세와 아론과 훌은 산 꼭대기에 올라가서</div>
+        <div class="verse"><span class="verse-num">11</span> 모세가 손을 들면 이스라엘이 이기고 손을 내리면 아말렉이 이기더니</div>
+        <div class="verse"><span class="verse-num">12</span> 모세의 팔이 피곤하매 그들이 돌을 가져다가 모세의 아래에 놓아 그가 그 위에 앉게 하고 아론과 훌이 한 사람은 이쪽에서, 한 사람은 저쪽에서 모세의 손을 붙들어 올렸더니 그 손이 해가 지도록 내려오지 아니한지라</div>
+        <div class="verse"><span class="verse-num">13</span> 여호수아가 칼날로 아말렉과 그 백성을 쳐서 무찌르니라</div>
+        <div class="verse"><span class="verse-num">14</span> 여호와께서 모세에게 이르시되 이것을 책에 기록하여 기념하게 하고 여호수아의 귀에 외워 들리라 내가 아말렉을 없이하여 천하에서 기억도 못 하게 하리라</div>
+        <div class="verse"><span class="verse-num">15</span> 모세가 제단을 쌓고 그 이름을 여호와 닛시라 하고</div>
+        <div class="verse"><span class="verse-num">16</span> 이르되 여호와께서 맹세하시기를 여호와가 아말렉과 더불어 대대로 싸우리라 하셨다 하였더라</div>
+        </div>
+        <div class="chapter-title">출애굽기 18장 (1~27절)<button class="listen-btn" onclick="listen(this,'ch18')">🔊 듣기</button></div>
+        <div id="ch18">
+        <div class="verse"><span class="verse-num">1</span> 모세의 장인이며 미디안 제사장인 이드로가 하나님이 모세에게와 자기 백성 이스라엘에게 하신 일 곧 여호와께서 이스라엘을 애굽에서 인도하여 내신 모든 일을 들으니라</div>
+        <div class="verse"><span class="verse-num">2</span> 모세의 장인 이드로가 모세가 돌려 보냈던 그의 아내 십보라와</div>
+        <div class="verse"><span class="verse-num">3</span> 그의 두 아들을 데리고 왔으니 그 하나의 이름은 게르솜이라 이는 모세가 이르기를 내가 이방에서 나그네가 되었다 함이요</div>
+        <div class="verse"><span class="verse-num">4</span> 하나의 이름은 엘리에셀이라 이는 내 아버지의 하나님이 나를 도우사 바로의 칼에서 구원하셨다 함이더라</div>
+        <div class="verse"><span class="verse-num">5</span> 모세의 장인 이드로가 모세의 아들들과 그의 아내와 더불어 광야에 들어와 모세에게 이르니 곧 모세가 하나님의 산에 진 친 곳이라</div>
+        <div class="verse"><span class="verse-num">6</span> 그가 모세에게 말을 전하되 네 장인 나 이드로가 네 아내와 그와 함께 한 그의 두 아들과 더불어 네게 왔노라</div>
+        <div class="verse"><span class="verse-num">7</span> 모세가 나가서 그의 장인을 맞아 절하고 그에게 입 맞추고 그들이 서로 문안하고 함께 장막에 들어가서</div>
+        <div class="verse"><span class="verse-num">8</span> 모세가 여호와께서 이스라엘을 위하여 바로와 애굽 사람에게 행하신 모든 일과 길에서 그들이 당한 모든 고난과 여호와께서 그들을 구원하신 일을 다 그 장인에게 말하매</div>
+        <div class="verse"><span class="verse-num">9</span> 이드로가 여호와께서 이스라엘에게 큰 은혜를 베푸사 애굽 사람의 손에서 구원하심을 기뻐하여</div>
+        <div class="verse"><span class="verse-num">10</span> 이드로가 이르되 여호와를 찬송하리로다 너희를 애굽 사람의 손에서와 바로의 손에서 건져내시고 백성을 애굽 사람의 손 아래에서 건지셨도다</div>
+        <div class="verse"><span class="verse-num">11</span> 이제 내가 알았도다 여호와는 모든 신보다 크시므로 이스라엘에게 교만하게 행하는 그들을 이기셨도다 하고</div>
+        <div class="verse"><span class="verse-num">12</span> 모세의 장인 이드로가 번제물과 희생제물들을 하나님께 가져오매 아론과 이스라엘 모든 장로가 와서 모세의 장인과 함께 하나님 앞에서 떡을 먹으니라</div>
+        <div class="verse"><span class="verse-num">13</span> 이튿날 모세가 백성을 재판하느라고 앉아 있고 백성은 아침부터 저녁까지 모세 곁에 서 있는지라</div>
+        <div class="verse"><span class="verse-num">14</span> 모세의 장인이 모세가 백성에게 행하는 모든 일을 보고 이르되 네가 이 백성에게 행하는 이 일이 어찌 됨이냐 어찌하여 네가 홀로 앉아 있고 백성은 아침부터 저녁까지 네 곁에 서 있느냐</div>
+        <div class="verse"><span class="verse-num">15</span> 모세가 그의 장인에게 대답하되 백성이 하나님께 물으려고 내게로 옴이라</div>
+        <div class="verse"><span class="verse-num">16</span> 그들이 일이 있으면 내게로 오나니 내가 그 양쪽을 재판하여 하나님의 율례와 법도를 알게 하나이다</div>
+        <div class="verse"><span class="verse-num">17</span> 모세의 장인이 그에게 이르되 네가 하는 것이 옳지 못하도다</div>
+        <div class="verse"><span class="verse-num">18</span> 너와 또 너와 함께 한 이 백성이 필경 기력이 쇠하리니 이 일이 네게 너무 중함이라 네가 혼자 할 수 없으리라</div>
+        <div class="verse"><span class="verse-num">19</span> 이제 내 말을 들으라 내가 네게 방침을 가르치리니 하나님이 너와 함께 계실지로다 너는 하나님 앞에서 그 백성을 위하여 그 사건들을 하나님께 가져오며</div>
+        <div class="verse"><span class="verse-num">20</span> 그들에게 율례와 법도를 가르쳐서 마땅히 갈 길과 할 일을 그들에게 보이고</div>
+        <div class="verse"><span class="verse-num">21</span> 너는 또 온 백성 가운데서 능력 있는 사람들 곧 하나님을 두려워하며 진실하며 불의한 이익을 미워하는 자를 살펴서 백성 위에 세워 천부장과 백부장과 오십부장과 십부장을 삼아</div>
+        <div class="verse"><span class="verse-num">22</span> 그들이 때를 따라 백성을 재판하게 하라 큰 일은 모두 네게 가져갈 것이요 작은 일은 모두 그들이 스스로 재판할 것이니 그리하면 그들이 너와 함께 담당할 것인즉 일이 네게 쉬우리라</div>
+        <div class="verse"><span class="verse-num">23</span> 네가 만일 이 일을 하고 하나님께서도 네게 허락하시면 네가 이 일을 감당하고 이 모든 백성도 자기 곳으로 평안히 가리라</div>
+        <div class="verse"><span class="verse-num">24</span> 이에 모세가 자기 장인의 말을 듣고 그 모든 말대로 하여</div>
+        <div class="verse"><span class="verse-num">25</span> 모세가 이스라엘 무리 중에서 능력 있는 사람들을 택하여 그들을 백성의 우두머리 곧 천부장과 백부장과 오십부장과 십부장을 삼으매</div>
+        <div class="verse"><span class="verse-num">26</span> 그들이 때를 따라 백성을 재판하되 어려운 일은 모세에게 가져오고 모든 작은 일은 스스로 재판하더라</div>
+        <div class="verse"><span class="verse-num">27</span> 모세가 그의 장인을 보내니 그가 자기 땅으로 가니라</div>
+        </div>
+        <div class="chapter-title">출애굽기 19장 (1~25절)<button class="listen-btn" onclick="listen(this,'ch19')">🔊 듣기</button></div>
+        <div id="ch19">
+        <div class="verse"><span class="verse-num">1</span> 이스라엘 자손이 애굽 땅을 떠난 지 삼 개월이 되던 날 그들이 시내 광야에 이르니라</div>
+        <div class="verse"><span class="verse-num">2</span> 그들이 르비딤을 떠나 시내 광야에 이르러 그 광야에 장막을 치되 이스라엘이 거기 산 앞에 장막을 치니라</div>
+        <div class="verse"><span class="verse-num">3</span> 모세가 하나님 앞에 올라가니 여호와께서 산에서 그를 불러 말씀하시되 너는 이같이 야곱의 집에 말하고 이스라엘 자손들에게 말하라</div>
+        <div class="verse"><span class="verse-num">4</span> 내가 애굽 사람에게 어떻게 행하였음과 내가 어떻게 독수리 날개로 너희를 업어 내게로 인도하였음을 너희가 보았느니라</div>
+        <div class="verse"><span class="verse-num">5</span> 세계가 다 내게 속하였나니 너희가 내 말을 잘 듣고 내 언약을 지키면 너희는 모든 민족 중에서 내 소유가 되겠고</div>
+        <div class="verse"><span class="verse-num">6</span> 너희가 내게 대하여 제사장 나라가 되며 거룩한 백성이 되리라 너는 이 말을 이스라엘 자손에게 전할지니라</div>
+        <div class="verse"><span class="verse-num">7</span> 모세가 내려와서 백성의 장로들을 불러 여호와께서 자기에게 명령하신 그 모든 말씀을 그들 앞에 진술하니</div>
+        <div class="verse"><span class="verse-num">8</span> 백성이 일제히 응답하여 이르되 여호와께서 명령하신 대로 우리가 다 행하리이다 모세가 백성의 말을 여호와께 전하매</div>
+        <div class="verse"><span class="verse-num">9</span> 여호와께서 모세에게 이르시되 내가 빽빽한 구름 가운데서 네게 임함은 내가 너와 말하는 것을 백성들이 듣게 하며 또한 너를 영영히 믿게 하려 함이니라 모세가 백성의 말을 여호와께 아뢰었으므로</div>
+        <div class="verse"><span class="verse-num">10</span> 여호와께서 모세에게 이르시되 너는 백성에게로 가서 오늘과 내일 그들을 성결하게 하며 그들에게 옷을 빨게 하고</div>
+        <div class="verse"><span class="verse-num">11</span> 준비하게 하여 셋째 날을 기다리게 하라 이는 셋째 날에 나 여호와가 온 백성의 목전에서 시내 산에 강림할 것임이니</div>
+        <div class="verse"><span class="verse-num">12</span> 너는 백성을 위하여 주위에 경계를 정하고 이르기를 너희는 삼가 산에 오르거나 그 경계를 침범하지 말지니 산을 침범하는 자는 반드시 죽임을 당할 것이라</div>
+        <div class="verse"><span class="verse-num">13</span> 그런 자에게는 손을 대지 말고 돌로 쳐죽이거나 화살로 쏘아 죽여야 하리니 짐승이나 사람을 막론하고 살아남지 못하리라 하고 나팔을 길게 불거든 산 앞에 이를 것이니라 하라</div>
+        <div class="verse"><span class="verse-num">14</span> 모세가 산에서 내려와 백성에게 이르러 백성을 성결하게 하니 그들이 자기 옷을 빨더라</div>
+        <div class="verse"><span class="verse-num">15</span> 모세가 백성에게 이르되 준비하여 셋째 날을 기다리고 여인을 가까이 하지 말라 하니라</div>
+        <div class="verse"><span class="verse-num">16</span> 셋째 날 아침에 우레와 번개와 빽빽한 구름이 산 위에 있고 나팔 소리가 매우 크게 들리니 진중에 있는 모든 백성이 다 떨더라</div>
+        <div class="verse"><span class="verse-num">17</span> 모세가 하나님을 맞으려고 백성을 거느리고 진에서 나오매 그들이 산 기슭에 서 있는데</div>
+        <div class="verse"><span class="verse-num">18</span> 시내 산에 연기가 자욱하니 여호와께서 불 가운데서 거기 강림하심이라 그 연기가 옹기 가마 연기 같이 떠오르고 온 산이 크게 진동하며</div>
+        <div class="verse"><span class="verse-num">19</span> 나팔 소리가 점점 커질 때에 모세가 말한즉 하나님이 음성으로 대답하시더라</div>
+        <div class="verse"><span class="verse-num">20</span> 여호와께서 시내 산 곧 그 산 꼭대기에 강림하시고 모세를 그리로 부르시니 모세가 올라가매</div>
+        <div class="verse"><span class="verse-num">21</span> 여호와께서 모세에게 이르시되 내려가서 백성을 경고하라 백성이 밀고 들어와 나 여호와에게로 와서 보려고 하다가 많이 죽을까 하노라</div>
+        <div class="verse"><span class="verse-num">22</span> 또 여호와에게 가까이 하는 제사장들에게 그 몸을 성결히 하게 하라 나 여호와가 그들을 칠까 하노라</div>
+        <div class="verse"><span class="verse-num">23</span> 모세가 여호와께 아뢰되 주께서 우리에게 명령하여 이르시기를 산 주위에 경계를 세워 산을 거룩하게 하라 하셨사온즉 백성이 시내 산에 오르지 못하리이다</div>
+        <div class="verse"><span class="verse-num">24</span> 여호와께서 그에게 이르시되 가라 너는 내려가서 아론과 함께 올라오고 제사장들과 백성에게는 경계를 넘어 나 여호와에게로 올라오지 못하게 하라 내가 그들을 칠까 하노라</div>
+        <div class="verse"><span class="verse-num">25</span> 모세가 백성에게 내려가서 그들에게 알리니라</div>
+        </div>
+        <p class="amen-text">
+            이 말씀은 살아계신 하나님의 말씀입니다. 아멘
+        </p>
+    </div>
+
+    <div class="confession-box lords-prayer-box">
+        <div class="confession-title">주기도문</div>
+        하늘에 계신 우리 아버지,<br>
+        아버지의 이름을 거룩하게 하시며 아버지의 나라가 오게 하시며,<br>
+        아버지의 뜻이 하늘에서와 같이 땅에서도 이루어지게 하소서.<br>
+        오늘 우리에게 일용할 양식을 주시고,<br>
+        우리가 우리에게 잘못한 사람을 용서하여 준 것같이 우리 죄를 용서하여 주시고,<br>
+        우리를 시험에 빠지지 않게 하시고 악에서 구하소서.<br>
+        나라와 권능과 영광이 영원히 아버지의 것입니다. 아멘.
+    </div>
+
+    <div class="closing-words">
+        모든 성경은 유익합니다.<br>
+        모든 성경을 모든 가정에서<br>
+        성경 말씀을 읽고 듣게 되면 성경말씀은 마음판에 새겨져 삶이 말씀을 증거할 것입니다.<br>
+        <span class="closing-highlight">성경 한 권이면 충분합니다.</span>
+    </div>
+
+    <div class="footer">
+        &copy; 예수님을 읽다, 예수님을 살다 · 정재학 목사
+    </div>
+
+</div>
+
+    <div class="nav-row"><a href="G014E0712.html">◀ 이전</a><a href="G016E2026.html">다음 ▶</a></div>
+
+
+</div>
+<a class="home-btn" href="index.html">☰ 목록</a>
+<div class="font-ctrl" aria-label="글자 크기">
+    <button type="button" onclick="fontStep(-1)" aria-label="글자 작게">가<small>−</small></button>
+    <span id="fontLv">100%</span>
+    <button type="button" onclick="fontStep(1)" aria-label="글자 크게">가<small>+</small></button>
+</div>
+<script>
+// 글자 크기: 이 기기에 저장되어 다음에 열어도 유지됩니다
+(function(){
+  var LV=[0.85,1,1.15,1.3,1.5], KEY='rj-font', c=document.querySelector('.container');
+  var i=parseInt(localStorage.getItem(KEY)||'1',10); if(!(i>=0&&i<LV.length)) i=1;
+  function apply(){ c.style.zoom=LV[i]; document.getElementById('fontLv').textContent=Math.round(LV[i]*100)+'%'; }
+  window.fontStep=function(d){ i=Math.max(0,Math.min(LV.length-1,i+d)); localStorage.setItem(KEY,i); apply(); };
+  apply();
+})();
+</script>
+
+<script>
+// 성경 듣기: 임시로 기기의 음성 읽기 기능을 사용합니다 (추후 리딩지저스 앱 음성으로 교체 예정)
+function listen(btn, id){
+  const s = window.speechSynthesis;
+  if(!s){ alert('이 기기에서는 음성 읽기를 지원하지 않습니다.'); return; }
+  const wasOn = btn.classList.contains('on');
+  s.cancel(); document.querySelectorAll('.listen-btn.on').forEach(b=>{b.classList.remove('on'); b.textContent='🔊 듣기';});
+  if(wasOn) return;
+  const el = document.getElementById(id);
+  const text = [...el.querySelectorAll('.verse')].map(v=>v.textContent.replace(/^\s*[\d\-]+\s*/,'')).join(' ');
+  const u = new SpeechSynthesisUtterance(text); u.lang='ko-KR'; u.rate=0.95;
+  u.onend = ()=>{btn.classList.remove('on'); btn.textContent='🔊 듣기';};
+  btn.classList.add('on'); btn.textContent='⏹ 멈춤'; s.speak(u);
+}
+</script>
+</body>
+</html>

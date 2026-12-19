@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>예수님을 읽다, 예수님을 살다 · Reading Jesus 021 · 레위기 11~15장</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+            font-size: 20px; 
+            line-height: 1.9;
+            color: #222222;
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* --- 1. 상단 타이틀 섹션 --- */
+        .header-section {
+            text-align: center;
+            background-color: #1a365d;
+            color: #ffffff;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(26, 54, 93, 0.2);
+        }
+        .header-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 15px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 15px;
+        }
+        .header-section .sub-title {
+            font-size: 22px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin: 8px 0;
+        }
+
+        /* --- 공통 박스 디자인 --- */
+        .confession-box {
+            background-color: #fef8ec;
+            border: 2px solid #f6e0b5;
+            border-left: 8px solid #d69e2e;
+            padding: 20px 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .confession-title {
+            font-weight: 800;
+            color: #975a16;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-decoration: underline;
+            text-underline-position: under;
+        }
+        
+        .lords-prayer-box {
+            background-color: #ebf8ff;
+            border: 2px solid #bee3f8;
+            border-left: 8px solid #3182ce;
+        }
+        .lords-prayer-box .confession-title {
+            color: #2b6cb0;
+        }
+
+        /* --- 2. 찬송가 섹션 --- */
+        .hymn-section {
+            text-align: center;
+            margin: 50px 0;
+            background-color: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .hymn-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .hymn-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 3. 5가지 포인트 섹션 --- */
+        .points-wrapper {
+            background-color: #f0fdf4;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            border: 1px solid #bbf7d0;
+        }
+        .points-main-title {
+            color: #166534;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #86efac;
+            padding-bottom: 15px;
+        }
+        
+        .point-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 6px solid #22c55e;
+            font-size: 20px;
+        }
+        .point-title {
+            display: block;
+            font-weight: 800;
+            color: #15803d;
+            font-size: 22px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0fdf4;
+        }
+        .quote {
+            background-color: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 10px 15px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* --- 도입 문구 --- */
+        .intro-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #2b6cb0;
+            margin: 50px 0;
+            background-color: #ebf8ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* --- 4. 성경 본문 섹션 --- */
+        .bible-section {
+            margin-top: 60px;
+        }
+        .bible-main-title {
+            color: #2c5282;
+            font-size: 28px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chapter-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #c53030;
+            margin: 50px 0 20px 0;
+            background-color: #fff5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 6px solid #c53030;
+        }
+        .verse {
+            margin-bottom: 12px;
+            font-size: 22px; 
+            text-align: justify;
+        }
+        .verse-num {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-weight: bold;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .amen-text {
+            text-align: right;
+            font-weight: 800;
+            font-size: 24px;
+            color: #e53e3e;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #e2e8f0;
+        }
+
+        /* --- 5. 마무리 및 푸터 --- */
+        .closing-words {
+            text-align: center;
+            margin: 60px 0 40px 0;
+            padding: 40px 30px;
+            background-color: #2d3748;
+            color: #f7fafc;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .closing-highlight {
+            color: #ecc94b;
+            font-size: 26px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #718096;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; }
+            .header-section h1 { font-size: 24px; }
+            .header-section .sub-title { font-size: 18px; }
+            .points-main-title { font-size: 22px; }
+            .point-title { font-size: 20px; }
+            .verse { font-size: 20px; }
+        }
+    
+        .header-section .series { font-size: 18px; color: #fbd38d; letter-spacing: 2px; font-weight: 700; margin: 0 0 6px 0; }
+        .hymn-pick { text-align:left; background:#fff; border:1px dashed #a0aec0; border-radius:10px; padding:15px 20px; margin:15px auto 0; max-width:560px; font-size:18px; }
+        .hymn-pick b { color:#2b6cb0; }
+        .hymn-placeholder { margin:15px auto 0; max-width:560px; height:180px; border:2px dashed #cbd5e0; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#a0aec0; font-size:18px; background:#fff; }
+        .help-box { background:#fffaf0; border:2px solid #fbd38d; border-left:8px solid #dd6b20; border-radius:12px; padding:25px 25px; margin:40px 0; }
+        .help-title { font-size:24px; font-weight:800; color:#c05621; margin-bottom:15px; }
+        .help-box p { margin:0 0 16px 0; font-size:21px; text-align:justify; }
+        .help-box p { line-height:1.9; text-align:left; word-break:keep-all; }
+        .help-box .hl { font-weight:800; color:#1a202c; background:linear-gradient(transparent 58%, #fde68a 58%); padding:0 2px; }
+        .help-box .hl-key { font-weight:800; color:#c53030; background:linear-gradient(transparent 58%, #fed7d7 58%); padding:0 2px; }
+        .read-tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+        .rt { font-size:17px; padding:5px 12px; border-radius:20px; background:#fff; border:1px solid #fbd38d; color:#4a5568; }
+        .rt b { margin-right:4px; }
+        .rt.basic b { color:#2b6cb0; }
+        .rt.core { background:#fff5f5; border-color:#feb2b2; }
+        .rt.core b { color:#c53030; }
+        .help-theme { font-size:23px; font-weight:800; color:#1a202c; margin:4px 0 14px; padding-left:12px; border-left:5px solid #dd6b20; line-height:1.5; }
+        .src-note { font-size:15px; color:#718096; text-align:right; margin-top:5px; }
+        .listen-btn { display:inline-block; margin-left:10px; padding:2px 14px; font-size:16px; border-radius:20px; border:1px solid #3182ce; background:#ebf8ff; color:#2b6cb0; cursor:pointer; vertical-align:middle; }
+        .listen-btn.on { background:#3182ce; color:#fff; }
+        .nav-row { display:flex; justify-content:space-between; gap:10px; margin:30px 0 10px; flex-wrap:wrap; }
+        .nav-row a { flex:1; text-align:center; padding:12px; border-radius:10px; background:#edf2f7; color:#1a365d; text-decoration:none; font-weight:700; font-size:18px; }
+        .home-btn { position:fixed; right:16px; bottom:18px; z-index:50; background:#1a365d; color:#fff; text-decoration:none; font-weight:800; font-size:18px; padding:12px 20px; border-radius:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+        .font-ctrl { position:fixed; left:16px; bottom:18px; z-index:50; display:flex; align-items:center; gap:4px; background:#fff; border:1px solid #cbd5e0; border-radius:30px; padding:4px; box-shadow:0 4px 12px rgba(0,0,0,0.18); font-family:inherit; }
+        .font-ctrl button { border:none; background:#edf2f7; color:#1a365d; font-weight:800; font-size:18px; width:48px; height:40px; border-radius:22px; cursor:pointer; font-family:inherit; }
+        .font-ctrl button small { font-size:14px; margin-left:1px; }
+        .font-ctrl span { font-size:13px; color:#4a5568; min-width:40px; text-align:center; }
+        .home-btn:hover { background:#2b6cb0; }
+        body { padding-bottom:70px; }
+        .slides { display:grid; grid-template-columns:1fr; gap:18px; }
+        .slide { border-radius:10px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.12); background:#fff; position:relative; cursor:zoom-in; }
+        .slide img { width:100%; display:block; }
+        .slide .no { position:absolute; top:8px; right:10px; background:rgba(26,54,93,0.85); color:#fff; font-size:14px; padding:2px 10px; border-radius:12px; }
+        .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:99; align-items:center; justify-content:center; flex-direction:column; }
+        .lightbox.show { display:flex; }
+        .lightbox img { max-width:100vw; max-height:85vh; }
+        .lightbox .bar { color:#fff; margin-top:12px; font-size:18px; display:flex; gap:20px; align-items:center; }
+        .lightbox button { font-size:20px; padding:8px 18px; border-radius:8px; border:none; background:#e2e8f0; cursor:pointer; }
+        .sheet-head { background:#ea580c; color:#fff; font-weight:800; font-size:22px; padding:8px 15px; border-radius:6px; margin:35px 0 15px; }
+        .sheet-item { font-size:21px; margin:0 0 18px 0; line-height:2.1; }
+        .blank { display:inline-block; min-width:90px; border-bottom:2px solid #1a365d; text-align:center; color:transparent; cursor:pointer; padding:0 6px; border-radius:4px; background:#f7fafc; }
+        .blank.open { color:#c53030; font-weight:800; background:#fff5f5; }
+        .think { background:#ebf8ff; border-left:8px solid #2b6cb0; border-radius:10px; padding:18px 20px; color:#1e40af; font-weight:700; font-size:21px; margin:25px 0; }
+        .think .t { color:#c53030; font-size:22px; margin-bottom:8px; }
+        .memo { width:100%; box-sizing:border-box; min-height:90px; font-size:18px; padding:10px; border:1px solid #cbd5e0; border-radius:8px; font-family:inherit; margin:6px 0 4px; }
+        .memo-note { font-size:14px; color:#a0aec0; }
+        .week-card { border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin:20px 0; }
+        .week-card h3 { margin:0 0 12px; color:#1a365d; font-size:22px; }
+        .week-card a { display:block; padding:10px 14px; margin:6px 0; border-radius:8px; background:#f7fafc; color:#2d3748; text-decoration:none; font-size:19px; }
+        .week-card a.rj { background:#ebf8ff; font-weight:700; }
+        .week-card a.lj { background:#fff7ed; font-weight:700; }
+        .intro-card { background:#f7fafc; }
+        .intro-head { font-size:20px; font-weight:800; color:#1a365d; margin-bottom:10px; word-break:keep-all; line-height:1.5; }
+        .week-card summary { font-size:21px; font-weight:800; color:#1a365d; cursor:pointer; padding:4px 0; }
+        .week-card[open] summary { margin-bottom:10px; }
+        .week-card a.off { color:#a0aec0; font-weight:400; }
+        .week-card a.off small { font-size:14px; }
+        .week-card a.vid { background:#fff5f5; color:#9b2c2c; font-weight:700; border:1px solid #fed7d7; }
+        .vid-ic { display:inline-block; background:#e53e3e; color:#fff; border-radius:6px; font-size:13px; padding:1px 7px; margin-right:4px; vertical-align:middle; }
+
+        /* ===== 화면 크기 자동 맞춤 (휴대폰 · 태블릿 · PC) ===== */
+        html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+        img { max-width:100%; height:auto; }
+        .verse, .help-box p, .sheet-item, .closing-words, .intro-text, .help-title, .help-theme, .hymn-pick, .think { word-break:keep-all; overflow-wrap:break-word; }
+        .verse { text-align:left; padding-left:44px; text-indent:-44px; }
+        .verse-num { text-indent:0; }
+        /* 휴대폰 (세로) */
+        @media (max-width: 600px) {
+            body { padding:0; font-size:18px; }
+            .container { border-radius:0; box-shadow:none; padding:18px 14px 30px; }
+            .header-section { padding:26px 14px; border-radius:12px; }
+            .header-section h1 { font-size:23px; }
+            .chapter-title { font-size:22px; }
+            .verse { font-size:19px; line-height:1.85; }
+            .help-box { padding:18px 16px; margin:28px 0; border-left-width:6px; }
+            .help-title { font-size:21px; }
+            .help-box p { font-size:19px; }
+            .sheet-item, .think { font-size:19px; }
+            .sheet-head { font-size:20px; }
+            .home-btn { font-size:16px; padding:10px 16px; right:12px; bottom:14px; }
+        }
+        /* 작은 휴대폰 */
+        @media (max-width: 360px) {
+            .verse, .help-box p, .sheet-item { font-size:18px; }
+            .header-section h1 { font-size:21px; }
+        }
+        /* 태블릿 (갤럭시탭 · 아이패드) */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body { padding:20px 16px; }
+            .container { max-width:none; padding:36px 40px; }
+            .verse { font-size:23px; line-height:1.95; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+        /* PC · 태블릿 가로 */
+        @media (min-width: 1025px) {
+            .container { max-width:960px; padding:44px 56px; }
+            .verse { font-size:23px; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <p class="series">READING JESUS 021</p>
+        <h1>예수님을 읽다, 예수님을 살다</h1>
+        <p class="sub-title">찬송가 268장 죄에서 자유를 얻게 함은</p>
+        <p class="sub-title">레위기 11~15장</p>
+    </div>
+
+    <div class="confession-box">
+        <div class="confession-title">사도신경</div>
+        나는 전능하신 아버지 하나님, 천지의 창조주를 믿습니다.<br>
+        나는 그의 유일하신 아들, 우리 주 예수 그리스도를 믿습니다.<br>
+        그는 성령으로 잉태되어 동정녀 마리아에게서 나시고,<br>
+        본디오 빌라도에게 고난을 받아 십자가에 못 박혀 죽으시고,<br>
+        장사된 지 사흘만에 죽은 자 가운데서 다시 살아나셨으며,<br>
+        하늘에 오르시어 전능하신 아버지 하나님 우편에 앉아 계시다가,<br>
+        거기로 부터 살아있는 자와 죽은 자를 심판하러 오십니다.<br>
+        나는 성령을 믿으며, 거룩한 공교회와 성도의 교제와<br>
+        죄를 용서 받는 것과 몸의 부활과 영생을 믿습니다. 아멘.
+    </div>
+
+    <div class="hymn-section">
+        <div class="hymn-title">찬송가 268장 죄에서 자유를 얻게 함은</div>
+        <img class="hymn-image" src="img/hymn/268.jpg" alt="찬송가 268장 악보" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.outerHTML='<div class=&quot;hymn-placeholder&quot;>🎼 악보 이미지 자리</div>'}">
+        <img class="hymn-image" src="img/hymn/268-2.jpg" alt="찬송가 268장 악보 2" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+        <img class="hymn-image" src="img/hymn/268-3.jpg" alt="찬송가 268장 악보 3" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+    </div>
+
+    <div class="help-box">
+        <div class="help-title">오늘의 말씀, 레위기 11~15장을 읽기에 도움을 주는 말씀</div>
+        <div class="read-tags"><span class="rt basic"><b>기본읽기</b> 레위기 11~15장</span><span class="rt core"><b>핵심읽기</b> 레위기 11장</span></div>
+        <div class="help-theme">정결과 부정, 거룩하라 부르시는 하나님</div>
+
+        <p>하나님은 <strong class="hl">먹을 수 있는 것과 먹지 못할 것</strong>을 구별해 주십니다. 이 규례는 위생을 넘어, 이스라엘이 이방 민족과 <strong class="hl">구별된 백성</strong>으로 살게 하시려는 것입니다. <strong class="hl-key">나는 너희의 하나님이 되려고 너희를 애굽 땅에서 인도하여 낸 여호와라 내가 거룩하니 너희도 거룩할지어다</strong></p>
+        <p><strong class="hl">출산 후의 정결</strong>, 그리고 피부병(나병)과 옷과 집에 생긴 곰팡이에 대한 규례가 이어집니다. 부정하다고 판정된 사람은 <strong class="hl">진영 밖에서 홀로</strong> 지내야 했습니다.</p>
+        <p>그러나 이 법의 목적은 <strong class="hl">정죄가 아니라 회복</strong>입니다. 병이 나으면 제사장이 진영 밖으로 나가 살피고, 제사를 드려 <strong class="hl-key">그를 위하여 속죄할 것이라 그리하면 그가 정결하리라</strong> 하시며 다시 공동체로 돌아오게 하십니다.</p>
+        <p>예수님은 진영 밖으로 밀려난 <strong class="hl">나병환자에게 손을 대시고</strong> 깨끗하게 하셨습니다. 부정한 사람을 만지면 부정해지던 율법을 넘어, <strong class="hl-key">예수님의 거룩함이 부정한 자를 정결하게</strong> 하십니다.</p>
+    </div>
+
+    <div class="bible-section">
+        <h2 class="bible-main-title">📖 성경 본문 읽기</h2>
+        <div class="chapter-title">레위기 11장 (1~47절)<button class="listen-btn" onclick="listen(this,'ch11')">🔊 듣기</button></div>
+        <div id="ch11">
+        <div class="verse"><span class="verse-num">1</span> 여호와께서 모세와 아론에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">2</span> 이스라엘 자손에게 말하여 이르라 육지의 모든 짐승 중 너희가 먹을 만한 생물은 이러하니</div>
+        <div class="verse"><span class="verse-num">3</span> 모든 짐승 중 굽이 갈라져 쪽발이 되고 새김질하는 것은 너희가 먹되</div>
+        <div class="verse"><span class="verse-num">4</span> 새김질하는 것이나 굽이 갈라진 짐승 중에도 너희가 먹지 못할 것은 이러하니 낙타는 새김질은 하되 굽이 갈라지지 아니하였으므로 너희에게 부정하고</div>
+        <div class="verse"><span class="verse-num">5</span> 사반도 새김질은 하되 굽이 갈라지지 아니하였으므로 너희에게 부정하고</div>
+        <div class="verse"><span class="verse-num">6</span> 토끼도 새김질은 하되 굽이 갈라지지 아니하였으므로 너희에게 부정하고</div>
+        <div class="verse"><span class="verse-num">7</span> 돼지는 굽이 갈라져 쪽발이로되 새김질을 못하므로 너희에게 부정하니</div>
+        <div class="verse"><span class="verse-num">8</span> 너희는 이러한 고기를 먹지 말고 그 주검도 만지지 말라 이것들은 너희에게 부정하니라</div>
+        <div class="verse"><span class="verse-num">9</span> 물에 있는 모든 것 중에서 너희가 먹을 만한 것은 이것이니 강과 바다와 다른 물에 있는 모든 것 중에서 지느러미와 비늘 있는 것은 너희가 먹되</div>
+        <div class="verse"><span class="verse-num">10</span> 물에서 움직이는 모든 것과 물에서 사는 모든 것 곧 강과 바다에 있는 것으로서 지느러미와 비늘 없는 모든 것은 너희에게 가증한 것이라</div>
+        <div class="verse"><span class="verse-num">11</span> 이들은 너희에게 가증한 것이니 너희는 그 고기를 먹지 말고 그 주검을 가증히 여기라</div>
+        <div class="verse"><span class="verse-num">12</span> 수중 생물에 지느러미와 비늘 없는 것은 너희가 혐오할 것이니라</div>
+        <div class="verse"><span class="verse-num">13</span> 새 중에 너희가 가증히 여길 것은 이것이라 이것들이 가증한즉 먹지 말지니 곧 독수리와 솔개와 물수리와</div>
+        <div class="verse"><span class="verse-num">14</span> 말똥가리와 말똥가리 종류와</div>
+        <div class="verse"><span class="verse-num">15</span> 까마귀 종류와</div>
+        <div class="verse"><span class="verse-num">16</span> 타조와 타흐마스와 갈매기와 새매 종류와</div>
+        <div class="verse"><span class="verse-num">17</span> 올빼미와 가마우지와 부엉이와</div>
+        <div class="verse"><span class="verse-num">18</span> 흰 올빼미와 사다새와 너새와</div>
+        <div class="verse"><span class="verse-num">19</span> 황새와 백로 종류와 오디새와 박쥐니라</div>
+        <div class="verse"><span class="verse-num">20</span> 날개가 있고 네 발로 기어 다니는 곤충은 너희가 혐오할 것이로되</div>
+        <div class="verse"><span class="verse-num">21</span> 다만 날개가 있고 네 발로 기어다니는 모든 곤충 중에 그 발에 뛰는 다리가 있어서 땅에서 뛰는 것은 너희가 먹을지니</div>
+        <div class="verse"><span class="verse-num">22</span> 곧 그 중에 메뚜기 종류와 베짱이 종류와 귀뚜라미 종류와 팥중이 종류는 너희가 먹으려니와</div>
+        <div class="verse"><span class="verse-num">23</span> 오직 날개가 있고 기어다니는 곤충은 다 너희가 혐오할 것이니라</div>
+        <div class="verse"><span class="verse-num">24</span> 이런 것은 너희를 부정하게 하나니 누구든지 이것들의 주검을 만지면 저녁까지 부정할 것이며</div>
+        <div class="verse"><span class="verse-num">25</span> 그 주검을 옮기는 모든 자는 그 옷을 빨지니 저녁까지 부정하리라</div>
+        <div class="verse"><span class="verse-num">26</span> 굽이 갈라진 모든 짐승 중에 쪽발이 아닌 것이나 새김질 아니하는 것의 주검은 다 네게 부정하니 만지는 자는 부정할 것이요</div>
+        <div class="verse"><span class="verse-num">27</span> 네 발로 다니는 모든 짐승 중 발바닥으로 다니는 것은 다 네게 부정하니 그 주검을 만지는 자는 저녁까지 부정할 것이며</div>
+        <div class="verse"><span class="verse-num">28</span> 그 주검을 옮기는 자는 그 옷을 빨지니 저녁까지 부정하리라 그것들이 네게 부정하니라</div>
+        <div class="verse"><span class="verse-num">29</span> 땅에 기는 길짐승 중에 네게 부정한 것은 이러하니 곧 두더지와 쥐와 큰 도마뱀 종류와</div>
+        <div class="verse"><span class="verse-num">30</span> 도마뱀붙이와 육지 악어와 도마뱀과 사막 도마뱀과 카멜레온이라</div>
+        <div class="verse"><span class="verse-num">31</span> 모든 기는 것 중 이것들은 네게 부정하니 그 주검을 만지는 모든 자는 저녁까지 부정할 것이며</div>
+        <div class="verse"><span class="verse-num">32</span> 이런 것 중 어떤 것의 주검이 나무 그릇에든지 의복에든지 가죽에든지 자루에든지 무엇에 쓰는 그릇에든지 떨어지면 부정하여지리니 물에 담그라 저녁까지 부정하다가 정할 것이며</div>
+        <div class="verse"><span class="verse-num">33</span> 그것 중 어떤 것이 어느 질그릇에 떨어지면 그 속에 있는 것이 다 부정하여지나니 너는 그 그릇을 깨뜨리라</div>
+        <div class="verse"><span class="verse-num">34</span> 먹을 만한 축축한 식물이 거기 담겼으면 부정하여질 것이요 그같은 그릇에 담긴 마실 것도 부정할 것이며</div>
+        <div class="verse"><span class="verse-num">35</span> 이런 것의 주검이 물건 위에 떨어지면 그것이 모두 부정하여지리니 화덕이든지 화로이든지 깨뜨려버리라 이것이 부정하여져서 너희에게 부정한 것이 되리라</div>
+        <div class="verse"><span class="verse-num">36</span> 샘물이나 물이 고인 웅덩이는 부정하여지지 아니하되 그 주검에 닿는 것은 모두 부정하여질 것이요</div>
+        <div class="verse"><span class="verse-num">37</span> 이것들의 주검이 심을 종자에 떨어지면 그것이 정하거니와</div>
+        <div class="verse"><span class="verse-num">38</span> 만일 종자에 물이 묻었을 때에 그것이 그 위에 떨어지면 너희에게 부정하리라</div>
+        <div class="verse"><span class="verse-num">39</span> 너희가 먹을 만한 짐승이 죽은 때에 그 주검을 만지는 자는 저녁까지 부정할 것이며</div>
+        <div class="verse"><span class="verse-num">40</span> 그것을 먹는 자는 그 옷을 빨 것이요 저녁까지 부정할 것이며 그 주검을 옮기는 자도 그의 옷을 빨 것이요 저녁까지 부정하리라</div>
+        <div class="verse"><span class="verse-num">41</span> 땅에 기어 다니는 모든 길짐승은 가증한즉 먹지 못할지니</div>
+        <div class="verse"><span class="verse-num">42</span> 곧 땅에 기어다니는 모든 기는 것 중에 배로 밀어 다니는 것이나 네 발로 걷는 것이나 여러 발을 가진 것이라 너희가 먹지 말지니 이것들은 가증함이니라</div>
+        <div class="verse"><span class="verse-num">43</span> 너희는 기는 바 기어다니는 것 때문에 자기를 가증하게 되게 하지 말며 또한 그것 때문에 스스로 더럽혀 부정하게 되게 하지 말라</div>
+        <div class="verse"><span class="verse-num">44</span> 나는 여호와 너희의 하나님이라 내가 거룩하니 너희도 몸을 구별하여 거룩하게 하고 땅에 기는 길짐승으로 말미암아 스스로 더럽히지 말라</div>
+        <div class="verse"><span class="verse-num">45</span> 나는 너희의 하나님이 되려고 너희를 애굽 땅에서 인도하여 낸 여호와라 내가 거룩하니 너희도 거룩할지어다</div>
+        <div class="verse"><span class="verse-num">46</span> 이는 짐승과 새와 물에서 움직이는 모든 생물과 땅에 기는 모든 길짐승에 대한 규례니</div>
+        <div class="verse"><span class="verse-num">47</span> 부정하고 정한 것과 먹을 생물과 먹지 못할 생물을 분별한 것이니라</div>
+        </div>
+        <div class="chapter-title">레위기 12장 (1~8절)<button class="listen-btn" onclick="listen(this,'ch12')">🔊 듣기</button></div>
+        <div id="ch12">
+        <div class="verse"><span class="verse-num">1</span> 여호와께서 모세에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">2</span> 이스라엘 자손에게 말하여 이르라 여인이 임신하여 남자를 낳으면 그는 이레 동안 부정하리니 곧 월경할 때와 같이 부정할 것이며</div>
+        <div class="verse"><span class="verse-num">3</span> 여덟째 날에는 그 아이의 포피를 벨 것이요</div>
+        <div class="verse"><span class="verse-num">4</span> 그 여인은 아직도 삼십삼 일을 지내야 산혈이 깨끗하리니 정결하게 되는 기한이 차기 전에는 성물을 만지지도 말며 성소에 들어가지도 말 것이며</div>
+        <div class="verse"><span class="verse-num">5</span> 여자를 낳으면 그는 두 이레 동안 부정하리니 월경할 때와 같을 것이며 산혈이 깨끗하게 됨은 육십육 일을 지내야 하리라</div>
+        <div class="verse"><span class="verse-num">6</span> 아들이나 딸이나 정결하게 되는 기한이 차면 그 여인은 번제를 위하여 일 년 된 어린 양을 가져가고 속죄제를 위하여 집비둘기 새끼나 산비둘기를 회막 문 제사장에게로 가져갈 것이요</div>
+        <div class="verse"><span class="verse-num">7</span> 제사장은 그것을 여호와 앞에 드려서 그 여인을 위하여 속죄할지니 그리하면 산혈이 깨끗하리라 이는 아들이나 딸을 생산한 여인에게 대한 규례니라</div>
+        <div class="verse"><span class="verse-num">8</span> 그 여인이 어린 양을 바치기에 힘이 미치지 못하면 산비둘기 두 마리나 집비둘기 새끼 두 마리를 가져다가 하나는 번제물로, 하나는 속죄제물로 삼을 것이요 제사장은 그를 위하여 속죄할지니 그가 정결하리라</div>
+        </div>
+        <div class="chapter-title">레위기 13장 (1~59절)<button class="listen-btn" onclick="listen(this,'ch13')">🔊 듣기</button></div>
+        <div id="ch13">
+        <div class="verse"><span class="verse-num">1</span> 여호와께서 모세와 아론에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">2</span> 만일 사람이 그의 피부에 무엇이 돋거나 뾰루지가 나거나 색점이 생겨서 그의 피부에 나병 같은 것이 생기거든 그를 곧 제사장 아론에게나 그의 아들 중 한 제사장에게로 데리고 갈 것이요</div>
+        <div class="verse"><span class="verse-num">3</span> 제사장은 그 피부의 병을 진찰할지니 환부의 털이 희어졌고 환부가 피부보다 우묵하여졌으면 이는 나병의 환부라 제사장이 그를 진찰하여 그를 부정하다 할 것이요</div>
+        <div class="verse"><span class="verse-num">4</span> 피부에 색점이 희나 우묵하지 아니하고 그 털이 희지 아니하면 제사장은 그 환자를 이레 동안 가두어둘 것이며</div>
+        <div class="verse"><span class="verse-num">5</span> 이레 만에 제사장이 그를 진찰할지니 그가 보기에 그 환부가 변하지 아니하고 병색이 피부에 퍼지지 아니하였으면 제사장이 그를 또 이레 동안을 가두어둘 것이며</div>
+        <div class="verse"><span class="verse-num">6</span> 이레 만에 제사장이 또 진찰할지니 그 환부가 엷어졌고 병색이 피부에 퍼지지 아니하였으면 피부병이라 제사장이 그를 정하다 할 것이요 그의 옷을 빨 것이라 그리하면 정하리라</div>
+        <div class="verse"><span class="verse-num">7</span> 그러나 그가 정결한지를 제사장에게 보인 후에 병이 피부에 퍼지면 제사장에게 다시 보일 것이요</div>
+        <div class="verse"><span class="verse-num">8</span> 제사장은 진찰할지니 그 병이 피부에 퍼졌으면 그를 부정하다 할지니라 이는 나병임이니라</div>
+        <div class="verse"><span class="verse-num">9</span> 사람에게 나병이 들었거든 그를 제사장에게로 데려갈 것이요</div>
+        <div class="verse"><span class="verse-num">10</span> 제사장은 진찰할지니 피부에 흰 점이 돋고 털이 희어지고 거기 생살이 생겼으면</div>
+        <div class="verse"><span class="verse-num">11</span> 이는 그의 피부의 오랜 나병이라 제사장이 부정하다 할 것이요 그가 이미 부정하였은즉 가두어두지는 않을 것이며</div>
+        <div class="verse"><span class="verse-num">12</span> 제사장이 보기에 나병이 그 피부에 크게 발생하였으되 그 환자의 머리부터 발끝까지 퍼졌으면</div>
+        <div class="verse"><span class="verse-num">13</span> 그가 진찰할 것이요 나병이 과연 그의 전신에 퍼졌으면 그 환자를 정하다 할지니 다 희어진 자인즉 정하거니와</div>
+        <div class="verse"><span class="verse-num">14</span> 아무 때든지 그에게 생살이 보이면 그는 부정한즉</div>
+        <div class="verse"><span class="verse-num">15</span> 제사장이 생살을 진찰하고 그를 부정하다 할지니 그 생살은 부정한 것인즉 이는 나병이며</div>
+        <div class="verse"><span class="verse-num">16</span> 그 생살이 변하여 다시 희어지면 제사장에게로 갈 것이요</div>
+        <div class="verse"><span class="verse-num">17</span> 제사장은 그를 진찰하여서 그 환부가 희어졌으면 환자를 정하다 할지니 그는 정하니라</div>
+        <div class="verse"><span class="verse-num">18</span> 피부에 종기가 생겼다가 나았고</div>
+        <div class="verse"><span class="verse-num">19</span> 그 종처에 흰 점이 돋거나 희고 불그스름한 색점이 생겼으면 제사장에게 보일 것이요</div>
+        <div class="verse"><span class="verse-num">20</span> 그는 진찰하여 피부보다 얕고 그 털이 희면 그를 부정하다 할지니 이는 종기로 된 나병의 환부임이니라</div>
+        <div class="verse"><span class="verse-num">21</span> 그러나 제사장이 진찰하여 거기 흰 털이 없고 피부보다 얕지 아니하고 빛이 엷으면 제사장은 그를 이레 동안 가두어둘 것이며</div>
+        <div class="verse"><span class="verse-num">22</span> 그 병이 크게 피부에 퍼졌으면 제사장은 그를 부정하다 할지니 이는 환부임이니라</div>
+        <div class="verse"><span class="verse-num">23</span> 그러나 그 색점이 여전하고 퍼지지 아니하였으면 이는 종기 흔적이니 제사장은 그를 정하다 할지니라</div>
+        <div class="verse"><span class="verse-num">24</span> 피부가 불에 데었는데 그 덴 곳에 불그스름하고 희거나 순전히 흰 색점이 생기면</div>
+        <div class="verse"><span class="verse-num">25</span> 제사장은 진찰할지니 그 색점의 털이 희고 그 자리가 피부보다 우묵하면 이는 화상에서 생긴 나병인즉 제사장이 그를 부정하다 할 것은 나병의 환부가 됨이니라</div>
+        <div class="verse"><span class="verse-num">26</span> 그러나 제사장이 보기에 그 색점에 흰 털이 없으며 그 자리가 피부보다 얕지 아니하고 빛이 엷으면 그는 그를 이레 동안 가두어둘 것이며</div>
+        <div class="verse"><span class="verse-num">27</span> 이레 만에 제사장이 그를 진찰할지니 만일 병이 크게 피부에 퍼졌으면 그가 그를 부정하다 할 것은 나병의 환부임이니라</div>
+        <div class="verse"><span class="verse-num">28</span> 만일 색점이 여전하여 피부에 퍼지지 아니하고 빛이 엷으면 화상으로 부은 것이니 제사장이 그를 정하다 할 것은 이는 화상의 흔적임이니라</div>
+        <div class="verse"><span class="verse-num">29</span> 남자나 여자의 머리에나 수염에 환부가 있으면</div>
+        <div class="verse"><span class="verse-num">30</span> 제사장은 진찰할지니 환부가 피부보다 우묵하고 그 자리에 누르스름하고 가는 털이 있으면 그가 그를 부정하다 할 것은 이는 옴이니라 머리에나 수염에 발생한 나병임이니라</div>
+        <div class="verse"><span class="verse-num">31</span> 만일 제사장이 보기에 그 옴의 환부가 피부보다 우묵하지 아니하고 그 자리에 검은 털이 없으면 제사장은 그 옴 환자를 이레 동안 가두어둘 것이며</div>
+        <div class="verse"><span class="verse-num">32</span> 이레 만에 제사장은 그 환부를 진찰할지니 그 옴이 퍼지지 아니하고 그 자리에 누르스름한 털이 없고 피부보다 우묵하지 아니하면</div>
+        <div class="verse"><span class="verse-num">33</span> 그는 모발을 밀되 환부는 밀지 말 것이요 제사장은 옴 환자를 또 이레 동안 가두어둘 것이며</div>
+        <div class="verse"><span class="verse-num">34</span> 이레 만에 제사장은 그 옴을 또 진찰할지니 그 옴이 피부에 퍼지지 아니하고 피부보다 우묵하지 아니하면 그는 그를 정하다 할 것이요 그는 자기의 옷을 빨아서 정하게 되려니와</div>
+        <div class="verse"><span class="verse-num">35</span> 깨끗한 후에라도 옴이 크게 피부에 퍼지면</div>
+        <div class="verse"><span class="verse-num">36</span> 제사장은 그를 진찰할지니 과연 옴이 피부에 퍼졌으면 누른 털을 찾을 것 없이 그는 부정하니라</div>
+        <div class="verse"><span class="verse-num">37</span> 그러나 제사장이 보기에 옴이 여전하고 그 자리에 검은 털이 났으면 그 옴은 나았고 그 사람은 정하니 제사장은 그를 정하다 할지니라</div>
+        <div class="verse"><span class="verse-num">38</span> 남자나 여자의 피부에 색점 곧 흰 색점이 있으면</div>
+        <div class="verse"><span class="verse-num">39</span> 제사장은 진찰할지니 그 피부의 색점이 부유스름하면 이는 피부에 발생한 어루러기라 그는 정하니라</div>
+        <div class="verse"><span class="verse-num">40</span> 누구든지 그 머리털이 빠지면 그는 대머리니 정하고</div>
+        <div class="verse"><span class="verse-num">41</span> 앞머리가 빠져도 그는 이마 대머리니 정하니라</div>
+        <div class="verse"><span class="verse-num">42</span> 그러나 대머리나 이마 대머리에 희고 불그스름한 색점이 있으면 이는 나병이 대머리에나 이마 대머리에 발생함이라</div>
+        <div class="verse"><span class="verse-num">43</span> 제사장은 그를 진찰할지니 그 대머리에나 이마 대머리에 돋은 색점이 희고 불그스름하여 피부에 발생한 나병과 같으면</div>
+        <div class="verse"><span class="verse-num">44</span> 이는 나병 환자라 부정하니 제사장이 그를 확실히 부정하다고 할 것은 그 환부가 그 머리에 있음이니라</div>
+        <div class="verse"><span class="verse-num">45</span> 나병 환자는 옷을 찢고 머리를 풀며 윗입술을 가리고 외치기를 부정하다 부정하다 할 것이요</div>
+        <div class="verse"><span class="verse-num">46</span> 병 있는 날 동안은 늘 부정할 것이라 그가 부정한즉 혼자 살되 진영 밖에서 살지니라</div>
+        <div class="verse"><span class="verse-num">47</span> 만일 의복에 나병 색점이 발생하여 털옷에나 베옷에나</div>
+        <div class="verse"><span class="verse-num">48</span> 베나 털의 날에나 씨에나 혹 가죽에나 가죽으로 만든 모든 것에 있으되</div>
+        <div class="verse"><span class="verse-num">49</span> 그 의복에나 가죽에나 그 날에나 씨에나 가죽으로 만든 모든 것에 병색이 푸르거나 붉으면 이는 나병의 색점이라 제사장에게 보일 것이요</div>
+        <div class="verse"><span class="verse-num">50</span> 제사장은 그 색점을 진찰하고 그것을 이레 동안 간직하였다가</div>
+        <div class="verse"><span class="verse-num">51</span> 이레 만에 그 색점을 살필지니 그 색점이 그 의복의 날에나 씨에나 가죽에나 가죽으로 만든 것에 퍼졌으면 이는 악성 나병이라 그것이 부정하므로</div>
+        <div class="verse"><span class="verse-num">52</span> 그는 그 색점 있는 의복이나 털이나 베의 날이나 씨나 모든 가죽으로 만든 것을 불사를지니 이는 악성 나병인즉 그것을 불사를지니라</div>
+        <div class="verse"><span class="verse-num">53</span> 그러나 제사장이 보기에 그 색점이 그 의복의 날에나 씨에나 모든 가죽으로 만든 것에 퍼지지 아니하였으면</div>
+        <div class="verse"><span class="verse-num">54</span> 제사장은 명령하여 그 색점 있는 것을 빨게 하고 또 이레 동안 간직하였다가</div>
+        <div class="verse"><span class="verse-num">55</span> 그 빤 곳을 볼지니 그 색점의 빛이 변하지 아니하고 그 색점이 퍼지지 아니하였으면 부정하니 너는 그것을 불사르라 이는 거죽에 있든지 속에 있든지 악성 나병이니라</div>
+        <div class="verse"><span class="verse-num">56</span> 빤 후에 제사장이 보기에 그 색점이 엷으면 그 의복에서나 가죽에서나 그 날에서나 씨에서나 그 색점을 찢어 버릴 것이요</div>
+        <div class="verse"><span class="verse-num">57</span> 그 의복의 날에나 씨에나 가죽으로 만든 모든 것에 색점이 여전히 보이면 재발하는 것이니 너는 그 색점 있는 것을 불사를지니라</div>
+        <div class="verse"><span class="verse-num">58</span> 네가 빤 의복의 날에나 씨에나 가죽으로 만든 모든 것에 그 색점이 벗겨졌으면 그것을 다시 빨아야 정하리라</div>
+        <div class="verse"><span class="verse-num">59</span> 이는 털옷에나 베옷에나 그 날에나 씨에나 가죽으로 만든 모든 것에 발생한 나병 색점의 정하고 부정한 것을 진단하는 규례니라</div>
+        </div>
+        <div class="chapter-title">레위기 14장 (1~57절)<button class="listen-btn" onclick="listen(this,'ch14')">🔊 듣기</button></div>
+        <div id="ch14">
+        <div class="verse"><span class="verse-num">1</span> 여호와께서 모세에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">2</span> 나병 환자가 정결하게 되는 날의 규례는 이러하니 곧 그 사람을 제사장에게로 데려갈 것이요</div>
+        <div class="verse"><span class="verse-num">3</span> 제사장은 진영에서 나가 진찰할지니 그 환자에게 있던 나병 환부가 나았으면</div>
+        <div class="verse"><span class="verse-num">4</span> 제사장은 그 정결함을 받을 자를 위하여 명령하여 살아 있는 정결한 새 두 마리와 백향목과 홍색 실과 우슬초를 가져오게 하고</div>
+        <div class="verse"><span class="verse-num">5</span> 제사장은 또 명령하여 그 새 하나는 흐르는 물 위 질그릇 안에서 잡게 하고</div>
+        <div class="verse"><span class="verse-num">6</span> 다른 새는 산 채로 가져다가 백향목과 홍색 실과 우슬초와 함께 가져다가 흐르는 물 위에서 잡은 새의 피를 찍어</div>
+        <div class="verse"><span class="verse-num">7</span> 나병에서 정결함을 받을 자에게 일곱 번 뿌려 정하다 하고 그 살아 있는 새는 들에 놓을지며</div>
+        <div class="verse"><span class="verse-num">8</span> 정결함을 받는 자는 그의 옷을 빨고 모든 털을 밀고 물로 몸을 씻을 것이라 그리하면 정하리니 그 후에 진영에 들어올 것이나 자기 장막 밖에 이레를 머물 것이요</div>
+        <div class="verse"><span class="verse-num">9</span> 일곱째 날에 그는 모든 털을 밀되 머리털과 수염과 눈썹을 다 밀고 그의 옷을 빨고 몸을 물에 씻을 것이라 그리하면 정하리라</div>
+        <div class="verse"><span class="verse-num">10</span> 여덟째 날에 그는 흠 없는 어린 숫양 두 마리와 일 년 된 흠 없는 어린 암양 한 마리와 또 고운 가루 십분의 삼 에바에 기름 섞은 소제물과 기름 한 록을 취할 것이요</div>
+        <div class="verse"><span class="verse-num">11</span> 정결하게 하는 제사장은 정결함을 받을 자와 그 물건들을 회막 문 여호와 앞에 두고</div>
+        <div class="verse"><span class="verse-num">12</span> 어린 숫양 한 마리를 가져다가 기름 한 록과 아울러 속건제로 드리되 여호와 앞에 흔들어 요제를 삼고</div>
+        <div class="verse"><span class="verse-num">13</span> 그 어린 숫양은 거룩한 장소 곧 속죄제와 번제물 잡는 곳에서 잡을 것이며 속건제물은 속죄제물과 마찬가지로 제사장에게 돌릴지니 이는 지극히 거룩한 것이니라</div>
+        <div class="verse"><span class="verse-num">14</span> 제사장은 그 속건제물의 피를 취하여 정결함을 받을 자의 오른쪽 귓부리와 오른쪽 엄지 손가락과 오른쪽 엄지 발가락에 바를 것이요</div>
+        <div class="verse"><span class="verse-num">15</span> 제사장은 또 그 한 록의 기름을 취하여 자기 왼쪽 손바닥에 따르고</div>
+        <div class="verse"><span class="verse-num">16</span> 오른쪽 손가락으로 왼쪽 손의 기름을 찍어 그 손가락으로 그것을 여호와 앞에 일곱 번 뿌릴 것이요</div>
+        <div class="verse"><span class="verse-num">17</span> 손에 남은 기름은 제사장이 정결함을 받을 자의 오른쪽 귓부리와 오른쪽 엄지 손가락과 오른쪽 엄지 발가락 곧 속건제물의 피 위에 바를 것이며</div>
+        <div class="verse"><span class="verse-num">18</span> 아직도 그 손에 남은 기름은 제사장이 그 정결함을 받는 자의 머리에 바르고 제사장은 여호와 앞에서 그를 위하여 속죄하고</div>
+        <div class="verse"><span class="verse-num">19</span> 또 제사장은 속죄제를 드려 그 부정함으로 말미암아 정결함을 받을 자를 위하여 속죄하고 그 후에 번제물을 잡을 것이요</div>
+        <div class="verse"><span class="verse-num">20</span> 제사장은 그 번제와 소제를 제단에 드려 그를 위하여 속죄할 것이라 그리하면 그가 정결하리라</div>
+        <div class="verse"><span class="verse-num">21</span> 만일 그가 가난하여 그의 힘이 미치지 못하면 그는 흔들어 자기를 속죄할 속건제를 위하여 어린 숫양 한 마리와 소제를 위하여 고운 가루 십분의 일 에바에 기름 섞은 것과 기름 한 록을 취하고</div>
+        <div class="verse"><span class="verse-num">22</span> 그의 힘이 미치는 대로 산비둘기 둘이나 집비둘기 새끼 둘을 가져다가 하나는 속죄제물로, 하나는 번제물로 삼아</div>
+        <div class="verse"><span class="verse-num">23</span> 여덟째 날에 그 결례를 위하여 그것들을 회막 문 여호와 앞 제사장에게로 가져갈 것이요</div>
+        <div class="verse"><span class="verse-num">24</span> 제사장은 속건제의 어린 양과 기름 한 록을 가져다가 여호와 앞에 흔들어 요제를 삼고</div>
+        <div class="verse"><span class="verse-num">25</span> 속건제의 어린 양을 잡아서 제사장은 그 속건제물의 피를 가져다가 정결함을 받을 자의 오른쪽 귓부리와 오른쪽 엄지 손가락과 오른쪽 엄지 발가락에 바를 것이요</div>
+        <div class="verse"><span class="verse-num">26</span> 제사장은 그 기름을 자기 왼쪽 손바닥에 따르고</div>
+        <div class="verse"><span class="verse-num">27</span> 오른쪽 손가락으로 왼쪽 손의 기름을 조금 찍어 여호와 앞에 일곱 번 뿌릴 것이요</div>
+        <div class="verse"><span class="verse-num">28</span> 그 손의 기름은 제사장이 정결함을 받을 자의 오른쪽 귓부리와 오른쪽 엄지 손가락과 오른쪽 엄지 발가락 곧 속건제물의 피를 바른 곳에 바를 것이며</div>
+        <div class="verse"><span class="verse-num">29</span> 또 그 손에 남은 기름은 제사장이 그 정결함을 받는 자의 머리에 발라 여호와 앞에서 그를 위하여 속죄할 것이며</div>
+        <div class="verse"><span class="verse-num">30</span> 그는 힘이 미치는 대로 산비둘기 한 마리나 집비둘기 새끼 한 마리를 드리되</div>
+        <div class="verse"><span class="verse-num">31</span> 곧 그의 힘이 미치는 대로 한 마리는 속죄제로, 한 마리는 소제와 함께 번제로 드릴 것이요 제사장은 정결함을 받을 자를 위하여 여호와 앞에 속죄할지니</div>
+        <div class="verse"><span class="verse-num">32</span> 나병 환자로서 그 정결예식에 그의 힘이 미치지 못한 자의 규례가 그러하니라</div>
+        <div class="verse"><span class="verse-num">33</span> 여호와께서 모세와 아론에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">34</span> 내가 네게 기업으로 주는 가나안 땅에 너희가 이를 때에 너희 기업의 땅에서 어떤 집에 나병 색점을 발생하게 하거든</div>
+        <div class="verse"><span class="verse-num">35</span> 그 집 주인은 제사장에게 가서 말하여 알리기를 무슨 색점이 집에 생겼다 할 것이요</div>
+        <div class="verse"><span class="verse-num">36</span> 제사장은 그 색점을 살펴보러 가기 전에 그 집안에 있는 모든 것이 부정을 면하게 하기 위하여 그 집을 비우도록 명령한 후에 들어가서 그 집을 볼지니</div>
+        <div class="verse"><span class="verse-num">37</span> 그 색점을 볼 때에 그 집 벽에 푸르거나 붉은 무늬의 색점이 있어 벽보다 우묵하면</div>
+        <div class="verse"><span class="verse-num">38</span> 제사장은 그 집 문으로 나와 그 집을 이레 동안 폐쇄하였다가</div>
+        <div class="verse"><span class="verse-num">39</span> 이레 만에 또 가서 살펴볼 것이요 그 색점이 벽에 퍼졌으면</div>
+        <div class="verse"><span class="verse-num">40</span> 그는 명령하여 색점 있는 돌을 빼내어 성 밖 부정한 곳에 버리게 하고</div>
+        <div class="verse"><span class="verse-num">41</span> 또 집 안 사방을 긁게 하고 그 긁은 흙을 성 밖 부정한 곳에 쏟아버리게 할 것이요</div>
+        <div class="verse"><span class="verse-num">42</span> 그들은 다른 돌로 그 돌을 대신하며 다른 흙으로 집에 바를지니라</div>
+        <div class="verse"><span class="verse-num">43</span> 돌을 빼내며 집을 긁고 고쳐 바른 후에 색점이 집에 재발하면</div>
+        <div class="verse"><span class="verse-num">44</span> 제사장은 또 가서 살펴볼 것이요 그 색점이 만일 집에 퍼졌으면 악성 나병인즉 이는 부정하니</div>
+        <div class="verse"><span class="verse-num">45</span> 그는 그 집을 헐고 돌과 그 재목과 그 집의 모든 흙을 성 밖 부정한 곳으로 내어 갈 것이며</div>
+        <div class="verse"><span class="verse-num">46</span> 그 집을 폐쇄한 날 동안에 들어가는 자는 저녁까지 부정할 것이요</div>
+        <div class="verse"><span class="verse-num">47</span> 그 집에서 자는 자는 그의 옷을 빨 것이요 그 집에서 먹는 자도 그의 옷을 빨 것이니라</div>
+        <div class="verse"><span class="verse-num">48</span> 그 집을 고쳐 바른 후에 제사장이 들어가 살펴보아서 색점이 집에 퍼지지 아니하였으면 이는 색점이 나은 것이니 제사장은 그 집을 정하다 하고</div>
+        <div class="verse"><span class="verse-num">49</span> 그는 그 집을 정결하게 하기 위하여 새 두 마리와 백향목과 홍색 실과 우슬초를 가져다가</div>
+        <div class="verse"><span class="verse-num">50</span> 그 새 하나를 흐르는 물 위 질그릇 안에서 잡고</div>
+        <div class="verse"><span class="verse-num">51</span> 백향목과 우슬초와 홍색 실과 살아 있는 새를 가져다가 잡은 새의 피와 흐르는 물을 찍어 그 집에 일곱 번 뿌릴 것이요</div>
+        <div class="verse"><span class="verse-num">52</span> 그는 새의 피와 흐르는 물과 살아 있는 새와 백향목과 우슬초와 홍색 실로 집을 정결하게 하고</div>
+        <div class="verse"><span class="verse-num">53</span> 그 살아 있는 새는 성 밖 들에 놓아 주고 그 집을 위하여 속죄할 것이라 그러면 정결하리라</div>
+        <div class="verse"><span class="verse-num">54</span> 이는 각종 나병 환부에 대한 규례니 곧 옴과</div>
+        <div class="verse"><span class="verse-num">55</span> 의복과 가옥의 나병과</div>
+        <div class="verse"><span class="verse-num">56</span> 돋는 것과 뾰루지와 색점이</div>
+        <div class="verse"><span class="verse-num">57</span> 어느 때는 부정하고 어느 때는 정함을 가르치는 것이니 나병의 규례가 이러하니라</div>
+        </div>
+        <div class="chapter-title">레위기 15장 (1~33절)<button class="listen-btn" onclick="listen(this,'ch15')">🔊 듣기</button></div>
+        <div id="ch15">
+        <div class="verse"><span class="verse-num">1</span> 여호와께서 모세와 아론에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">2</span> 이스라엘 자손에게 말하여 이르라 누구든지 그의 몸에 유출병이 있으면 그 유출병으로 말미암아 부정한 자라</div>
+        <div class="verse"><span class="verse-num">3</span> 그의 유출병으로 말미암아 부정함이 이러하니 곧 그의 몸에서 흘러 나오든지 그의 몸에서 흘러 나오는 것이 막혔든지 부정한즉</div>
+        <div class="verse"><span class="verse-num">4</span> 유출병 있는 자가 눕는 침상은 다 부정하고 그가 앉았던 자리도 다 부정하니</div>
+        <div class="verse"><span class="verse-num">5</span> 그의 침상에 접촉하는 자는 그의 옷을 빨고 물로 몸을 씻을 것이며 저녁까지 부정하리라</div>
+        <div class="verse"><span class="verse-num">6</span> 유출병이 있는 자가 앉았던 자리에 앉는 자는 그의 옷을 빨고 물로 씻을 것이요 저녁까지 부정하리라</div>
+        <div class="verse"><span class="verse-num">7</span> 유출병이 있는 자의 몸에 접촉하는 자는 그의 옷을 빨고 물로 몸을 씻을 것이며 저녁까지 부정하리라</div>
+        <div class="verse"><span class="verse-num">8</span> 유출병이 있는 자가 정한 자에게 침을 뱉으면 정한 자는 그의 옷을 빨고 물로 몸을 씻을 것이며 저녁까지 부정하리라</div>
+        <div class="verse"><span class="verse-num">9</span> 유출병이 있는 자가 탔던 안장은 다 부정하며</div>
+        <div class="verse"><span class="verse-num">10</span> 그의 몸 아래에 닿았던 것에 접촉한 자는 다 저녁까지 부정하며 그런 것을 옮기는 자는 그의 옷을 빨고 물로 몸을 씻을 것이며 저녁까지 부정하리라</div>
+        <div class="verse"><span class="verse-num">11</span> 유출병이 있는 자가 물로 그의 손을 씻지 아니하고 아무든지 만지면 그 자는 그의 옷을 빨고 물로 몸을 씻을 것이며 저녁까지 부정하리라</div>
+        <div class="verse"><span class="verse-num">12</span> 유출병이 있는 자가 만진 질그릇은 깨뜨리고 나무 그릇은 다 물로 씻을지니라</div>
+        <div class="verse"><span class="verse-num">13</span> 유출병이 있는 자는 그의 유출이 깨끗해지거든 그가 정결하게 되기 위하여 이레를 센 후에 옷을 빨고 흐르는 물에 그의 몸을 씻을 것이라 그러면 그가 정하리니</div>
+        <div class="verse"><span class="verse-num">14</span> 여덟째 날에 산비둘기 두 마리나 집비둘기 새끼 두 마리를 자기를 위하여 가져다가 회막 문 여호와 앞으로 가서 제사장에게 줄 것이요</div>
+        <div class="verse"><span class="verse-num">15</span> 제사장은 그 한 마리는 속죄제로, 다른 한 마리는 번제로 드려 그의 유출병으로 말미암아 여호와 앞에서 속죄할지니라</div>
+        <div class="verse"><span class="verse-num">16</span> 설정한 자는 전신을 물로 씻을 것이며 저녁까지 부정하리라</div>
+        <div class="verse"><span class="verse-num">17</span> 정수가 묻은 모든 옷과 가죽은 물에 빨 것이며 저녁까지 부정하리라</div>
+        <div class="verse"><span class="verse-num">18</span> 남녀가 동침하여 설정하였거든 둘 다 물로 몸을 씻을 것이며 저녁까지 부정하리라</div>
+        <div class="verse"><span class="verse-num">19</span> 어떤 여인이 유출을 하되 그의 몸에 그의 유출이 피이면 이레 동안 불결하니 그를 만지는 자마다 저녁까지 부정할 것이요</div>
+        <div class="verse"><span class="verse-num">20</span> 그가 불결할 동안에는 그가 누웠던 자리도 다 부정하며 그가 앉았던 자리도 다 부정한즉</div>
+        <div class="verse"><span class="verse-num">21</span> 그의 침상을 만지는 자는 다 그의 옷을 빨고 물로 몸을 씻을 것이요 저녁까지 부정할 것이며</div>
+        <div class="verse"><span class="verse-num">22</span> 그가 앉은 자리를 만지는 자도 다 그들의 옷을 빨고 물로 몸을 씻을 것이요 저녁까지 부정할 것이며</div>
+        <div class="verse"><span class="verse-num">23</span> 그의 침상 위에나 그가 앉은 자리 위에 있는 것을 만지는 모든 자도 저녁까지 부정할 것이며</div>
+        <div class="verse"><span class="verse-num">24</span> 누구든지 이 여인과 동침하여 그의 불결함에 전염되면 이레 동안 부정할 것이라 그가 눕는 침상은 다 부정하니라</div>
+        <div class="verse"><span class="verse-num">25</span> 만일 여인의 피의 유출이 그의 불결기가 아닌데도 여러 날이 간다든지 그 유출이 그의 불결기를 지나도 계속되면 그 부정을 유출하는 모든 날 동안은 그 불결한 때와 같이 부정한즉</div>
+        <div class="verse"><span class="verse-num">26</span> 그의 유출이 있는 모든 날 동안에 그가 눕는 침상은 그에게 불결한 때의 침상과 같고 그가 앉는 모든 자리도 부정함이 불결한 때의 부정과 같으니</div>
+        <div class="verse"><span class="verse-num">27</span> 그것들을 만지는 자는 다 부정한즉 그의 옷을 빨고 물로 몸을 씻을 것이며 저녁까지 부정할 것이요</div>
+        <div class="verse"><span class="verse-num">28</span> 그의 유출이 그치면 이레를 센 후에야 정하리니</div>
+        <div class="verse"><span class="verse-num">29</span> 그는 여덟째 날에 산비둘기 두 마리나 집비둘기 새끼 두 마리를 자기를 위하여 가져다가 회막 문 앞 제사장에게로 가져갈 것이요</div>
+        <div class="verse"><span class="verse-num">30</span> 제사장은 그 한 마리는 속죄제로, 다른 한 마리는 번제로 드려 유출로 부정한 여인을 위하여 여호와 앞에서 속죄할지니라</div>
+        <div class="verse"><span class="verse-num">31</span> 너희는 이와 같이 이스라엘 자손이 그들의 부정에서 떠나게 하여 그들 가운데에 있는 내 성막을 그들이 더럽히고 그들이 부정한 중에서 죽지 않도록 할지니라</div>
+        <div class="verse"><span class="verse-num">32</span> 이 규례는 유출병이 있는 자와 설정함으로 부정하게 된 자와</div>
+        <div class="verse"><span class="verse-num">33</span> 불결기의 앓는 여인과 유출병이 있는 남녀와 그리고 불결한 여인과 동침한 자에 대한 것이니라</div>
+        </div>
+        <p class="amen-text">
+            이 말씀은 살아계신 하나님의 말씀입니다. 아멘
+        </p>
+    </div>
+
+    <div class="confession-box lords-prayer-box">
+        <div class="confession-title">주기도문</div>
+        하늘에 계신 우리 아버지,<br>
+        아버지의 이름을 거룩하게 하시며 아버지의 나라가 오게 하시며,<br>
+        아버지의 뜻이 하늘에서와 같이 땅에서도 이루어지게 하소서.<br>
+        오늘 우리에게 일용할 양식을 주시고,<br>
+        우리가 우리에게 잘못한 사람을 용서하여 준 것같이 우리 죄를 용서하여 주시고,<br>
+        우리를 시험에 빠지지 않게 하시고 악에서 구하소서.<br>
+        나라와 권능과 영광이 영원히 아버지의 것입니다. 아멘.
+    </div>
+
+    <div class="closing-words">
+        모든 성경은 유익합니다.<br>
+        모든 성경을 모든 가정에서<br>
+        성경 말씀을 읽고 듣게 되면 성경말씀은 마음판에 새겨져 삶이 말씀을 증거할 것입니다.<br>
+        <span class="closing-highlight">성경 한 권이면 충분합니다.</span>
+    </div>
+
+    <div class="footer">
+        &copy; 예수님을 읽다, 예수님을 살다 · 정재학 목사
+    </div>
+
+</div>
+
+    <div class="nav-row"><a href="G020R0610.html">◀ 이전</a><a href="G022R1620.html">다음 ▶</a></div>
+
+
+</div>
+<a class="home-btn" href="index.html">☰ 목록</a>
+<div class="font-ctrl" aria-label="글자 크기">
+    <button type="button" onclick="fontStep(-1)" aria-label="글자 작게">가<small>−</small></button>
+    <span id="fontLv">100%</span>
+    <button type="button" onclick="fontStep(1)" aria-label="글자 크게">가<small>+</small></button>
+</div>
+<script>
+// 글자 크기: 이 기기에 저장되어 다음에 열어도 유지됩니다
+(function(){
+  var LV=[0.85,1,1.15,1.3,1.5], KEY='rj-font', c=document.querySelector('.container');
+  var i=parseInt(localStorage.getItem(KEY)||'1',10); if(!(i>=0&&i<LV.length)) i=1;
+  function apply(){ c.style.zoom=LV[i]; document.getElementById('fontLv').textContent=Math.round(LV[i]*100)+'%'; }
+  window.fontStep=function(d){ i=Math.max(0,Math.min(LV.length-1,i+d)); localStorage.setItem(KEY,i); apply(); };
+  apply();
+})();
+</script>
+
+<script>
+// 성경 듣기: 임시로 기기의 음성 읽기 기능을 사용합니다 (추후 리딩지저스 앱 음성으로 교체 예정)
+function listen(btn, id){
+  const s = window.speechSynthesis;
+  if(!s){ alert('이 기기에서는 음성 읽기를 지원하지 않습니다.'); return; }
+  const wasOn = btn.classList.contains('on');
+  s.cancel(); document.querySelectorAll('.listen-btn.on').forEach(b=>{b.classList.remove('on'); b.textContent='🔊 듣기';});
+  if(wasOn) return;
+  const el = document.getElementById(id);
+  const text = [...el.querySelectorAll('.verse')].map(v=>v.textContent.replace(/^\s*[\d\-]+\s*/,'')).join(' ');
+  const u = new SpeechSynthesisUtterance(text); u.lang='ko-KR'; u.rate=0.95;
+  u.onend = ()=>{btn.classList.remove('on'); btn.textContent='🔊 듣기';};
+  btn.classList.add('on'); btn.textContent='⏹ 멈춤'; s.speak(u);
+}
+</script>
+</body>
+</html>

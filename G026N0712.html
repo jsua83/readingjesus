@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>예수님을 읽다, 예수님을 살다 · Reading Jesus 026 · 민수기 7~12장</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+            font-size: 20px; 
+            line-height: 1.9;
+            color: #222222;
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* --- 1. 상단 타이틀 섹션 --- */
+        .header-section {
+            text-align: center;
+            background-color: #1a365d;
+            color: #ffffff;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(26, 54, 93, 0.2);
+        }
+        .header-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 15px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 15px;
+        }
+        .header-section .sub-title {
+            font-size: 22px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin: 8px 0;
+        }
+
+        /* --- 공통 박스 디자인 --- */
+        .confession-box {
+            background-color: #fef8ec;
+            border: 2px solid #f6e0b5;
+            border-left: 8px solid #d69e2e;
+            padding: 20px 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .confession-title {
+            font-weight: 800;
+            color: #975a16;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-decoration: underline;
+            text-underline-position: under;
+        }
+        
+        .lords-prayer-box {
+            background-color: #ebf8ff;
+            border: 2px solid #bee3f8;
+            border-left: 8px solid #3182ce;
+        }
+        .lords-prayer-box .confession-title {
+            color: #2b6cb0;
+        }
+
+        /* --- 2. 찬송가 섹션 --- */
+        .hymn-section {
+            text-align: center;
+            margin: 50px 0;
+            background-color: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .hymn-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .hymn-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 3. 5가지 포인트 섹션 --- */
+        .points-wrapper {
+            background-color: #f0fdf4;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            border: 1px solid #bbf7d0;
+        }
+        .points-main-title {
+            color: #166534;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #86efac;
+            padding-bottom: 15px;
+        }
+        
+        .point-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 6px solid #22c55e;
+            font-size: 20px;
+        }
+        .point-title {
+            display: block;
+            font-weight: 800;
+            color: #15803d;
+            font-size: 22px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0fdf4;
+        }
+        .quote {
+            background-color: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 10px 15px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* --- 도입 문구 --- */
+        .intro-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #2b6cb0;
+            margin: 50px 0;
+            background-color: #ebf8ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* --- 4. 성경 본문 섹션 --- */
+        .bible-section {
+            margin-top: 60px;
+        }
+        .bible-main-title {
+            color: #2c5282;
+            font-size: 28px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chapter-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #c53030;
+            margin: 50px 0 20px 0;
+            background-color: #fff5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 6px solid #c53030;
+        }
+        .verse {
+            margin-bottom: 12px;
+            font-size: 22px; 
+            text-align: justify;
+        }
+        .verse-num {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-weight: bold;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .amen-text {
+            text-align: right;
+            font-weight: 800;
+            font-size: 24px;
+            color: #e53e3e;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #e2e8f0;
+        }
+
+        /* --- 5. 마무리 및 푸터 --- */
+        .closing-words {
+            text-align: center;
+            margin: 60px 0 40px 0;
+            padding: 40px 30px;
+            background-color: #2d3748;
+            color: #f7fafc;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .closing-highlight {
+            color: #ecc94b;
+            font-size: 26px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #718096;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; }
+            .header-section h1 { font-size: 24px; }
+            .header-section .sub-title { font-size: 18px; }
+            .points-main-title { font-size: 22px; }
+            .point-title { font-size: 20px; }
+            .verse { font-size: 20px; }
+        }
+    
+        .header-section .series { font-size: 18px; color: #fbd38d; letter-spacing: 2px; font-weight: 700; margin: 0 0 6px 0; }
+        .hymn-pick { text-align:left; background:#fff; border:1px dashed #a0aec0; border-radius:10px; padding:15px 20px; margin:15px auto 0; max-width:560px; font-size:18px; }
+        .hymn-pick b { color:#2b6cb0; }
+        .hymn-placeholder { margin:15px auto 0; max-width:560px; height:180px; border:2px dashed #cbd5e0; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#a0aec0; font-size:18px; background:#fff; }
+        .help-box { background:#fffaf0; border:2px solid #fbd38d; border-left:8px solid #dd6b20; border-radius:12px; padding:25px 25px; margin:40px 0; }
+        .help-title { font-size:24px; font-weight:800; color:#c05621; margin-bottom:15px; }
+        .help-box p { margin:0 0 16px 0; font-size:21px; text-align:justify; }
+        .help-box p { line-height:1.9; text-align:left; word-break:keep-all; }
+        .help-box .hl { font-weight:800; color:#1a202c; background:linear-gradient(transparent 58%, #fde68a 58%); padding:0 2px; }
+        .help-box .hl-key { font-weight:800; color:#c53030; background:linear-gradient(transparent 58%, #fed7d7 58%); padding:0 2px; }
+        .read-tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+        .rt { font-size:17px; padding:5px 12px; border-radius:20px; background:#fff; border:1px solid #fbd38d; color:#4a5568; }
+        .rt b { margin-right:4px; }
+        .rt.basic b { color:#2b6cb0; }
+        .rt.core { background:#fff5f5; border-color:#feb2b2; }
+        .rt.core b { color:#c53030; }
+        .help-theme { font-size:23px; font-weight:800; color:#1a202c; margin:4px 0 14px; padding-left:12px; border-left:5px solid #dd6b20; line-height:1.5; }
+        .src-note { font-size:15px; color:#718096; text-align:right; margin-top:5px; }
+        .listen-btn { display:inline-block; margin-left:10px; padding:2px 14px; font-size:16px; border-radius:20px; border:1px solid #3182ce; background:#ebf8ff; color:#2b6cb0; cursor:pointer; vertical-align:middle; }
+        .listen-btn.on { background:#3182ce; color:#fff; }
+        .nav-row { display:flex; justify-content:space-between; gap:10px; margin:30px 0 10px; flex-wrap:wrap; }
+        .nav-row a { flex:1; text-align:center; padding:12px; border-radius:10px; background:#edf2f7; color:#1a365d; text-decoration:none; font-weight:700; font-size:18px; }
+        .home-btn { position:fixed; right:16px; bottom:18px; z-index:50; background:#1a365d; color:#fff; text-decoration:none; font-weight:800; font-size:18px; padding:12px 20px; border-radius:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+        .font-ctrl { position:fixed; left:16px; bottom:18px; z-index:50; display:flex; align-items:center; gap:4px; background:#fff; border:1px solid #cbd5e0; border-radius:30px; padding:4px; box-shadow:0 4px 12px rgba(0,0,0,0.18); font-family:inherit; }
+        .font-ctrl button { border:none; background:#edf2f7; color:#1a365d; font-weight:800; font-size:18px; width:48px; height:40px; border-radius:22px; cursor:pointer; font-family:inherit; }
+        .font-ctrl button small { font-size:14px; margin-left:1px; }
+        .font-ctrl span { font-size:13px; color:#4a5568; min-width:40px; text-align:center; }
+        .home-btn:hover { background:#2b6cb0; }
+        body { padding-bottom:70px; }
+        .slides { display:grid; grid-template-columns:1fr; gap:18px; }
+        .slide { border-radius:10px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.12); background:#fff; position:relative; cursor:zoom-in; }
+        .slide img { width:100%; display:block; }
+        .slide .no { position:absolute; top:8px; right:10px; background:rgba(26,54,93,0.85); color:#fff; font-size:14px; padding:2px 10px; border-radius:12px; }
+        .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:99; align-items:center; justify-content:center; flex-direction:column; }
+        .lightbox.show { display:flex; }
+        .lightbox img { max-width:100vw; max-height:85vh; }
+        .lightbox .bar { color:#fff; margin-top:12px; font-size:18px; display:flex; gap:20px; align-items:center; }
+        .lightbox button { font-size:20px; padding:8px 18px; border-radius:8px; border:none; background:#e2e8f0; cursor:pointer; }
+        .sheet-head { background:#ea580c; color:#fff; font-weight:800; font-size:22px; padding:8px 15px; border-radius:6px; margin:35px 0 15px; }
+        .sheet-item { font-size:21px; margin:0 0 18px 0; line-height:2.1; }
+        .blank { display:inline-block; min-width:90px; border-bottom:2px solid #1a365d; text-align:center; color:transparent; cursor:pointer; padding:0 6px; border-radius:4px; background:#f7fafc; }
+        .blank.open { color:#c53030; font-weight:800; background:#fff5f5; }
+        .think { background:#ebf8ff; border-left:8px solid #2b6cb0; border-radius:10px; padding:18px 20px; color:#1e40af; font-weight:700; font-size:21px; margin:25px 0; }
+        .think .t { color:#c53030; font-size:22px; margin-bottom:8px; }
+        .memo { width:100%; box-sizing:border-box; min-height:90px; font-size:18px; padding:10px; border:1px solid #cbd5e0; border-radius:8px; font-family:inherit; margin:6px 0 4px; }
+        .memo-note { font-size:14px; color:#a0aec0; }
+        .week-card { border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin:20px 0; }
+        .week-card h3 { margin:0 0 12px; color:#1a365d; font-size:22px; }
+        .week-card a { display:block; padding:10px 14px; margin:6px 0; border-radius:8px; background:#f7fafc; color:#2d3748; text-decoration:none; font-size:19px; }
+        .week-card a.rj { background:#ebf8ff; font-weight:700; }
+        .week-card a.lj { background:#fff7ed; font-weight:700; }
+        .intro-card { background:#f7fafc; }
+        .intro-head { font-size:20px; font-weight:800; color:#1a365d; margin-bottom:10px; word-break:keep-all; line-height:1.5; }
+        .week-card summary { font-size:21px; font-weight:800; color:#1a365d; cursor:pointer; padding:4px 0; }
+        .week-card[open] summary { margin-bottom:10px; }
+        .week-card a.off { color:#a0aec0; font-weight:400; }
+        .week-card a.off small { font-size:14px; }
+        .week-card a.vid { background:#fff5f5; color:#9b2c2c; font-weight:700; border:1px solid #fed7d7; }
+        .vid-ic { display:inline-block; background:#e53e3e; color:#fff; border-radius:6px; font-size:13px; padding:1px 7px; margin-right:4px; vertical-align:middle; }
+
+        /* ===== 화면 크기 자동 맞춤 (휴대폰 · 태블릿 · PC) ===== */
+        html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+        img { max-width:100%; height:auto; }
+        .verse, .help-box p, .sheet-item, .closing-words, .intro-text, .help-title, .help-theme, .hymn-pick, .think { word-break:keep-all; overflow-wrap:break-word; }
+        .verse { text-align:left; padding-left:44px; text-indent:-44px; }
+        .verse-num { text-indent:0; }
+        /* 휴대폰 (세로) */
+        @media (max-width: 600px) {
+            body { padding:0; font-size:18px; }
+            .container { border-radius:0; box-shadow:none; padding:18px 14px 30px; }
+            .header-section { padding:26px 14px; border-radius:12px; }
+            .header-section h1 { font-size:23px; }
+            .chapter-title { font-size:22px; }
+            .verse { font-size:19px; line-height:1.85; }
+            .help-box { padding:18px 16px; margin:28px 0; border-left-width:6px; }
+            .help-title { font-size:21px; }
+            .help-box p { font-size:19px; }
+            .sheet-item, .think { font-size:19px; }
+            .sheet-head { font-size:20px; }
+            .home-btn { font-size:16px; padding:10px 16px; right:12px; bottom:14px; }
+        }
+        /* 작은 휴대폰 */
+        @media (max-width: 360px) {
+            .verse, .help-box p, .sheet-item { font-size:18px; }
+            .header-section h1 { font-size:21px; }
+        }
+        /* 태블릿 (갤럭시탭 · 아이패드) */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body { padding:20px 16px; }
+            .container { max-width:none; padding:36px 40px; }
+            .verse { font-size:23px; line-height:1.95; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+        /* PC · 태블릿 가로 */
+        @media (min-width: 1025px) {
+            .container { max-width:960px; padding:44px 56px; }
+            .verse { font-size:23px; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <p class="series">READING JESUS 026</p>
+        <h1>예수님을 읽다, 예수님을 살다</h1>
+        <p class="sub-title">찬송가 384장 나의 갈 길 다 가도록</p>
+        <p class="sub-title">민수기 7~12장</p>
+    </div>
+
+    <div class="confession-box">
+        <div class="confession-title">사도신경</div>
+        나는 전능하신 아버지 하나님, 천지의 창조주를 믿습니다.<br>
+        나는 그의 유일하신 아들, 우리 주 예수 그리스도를 믿습니다.<br>
+        그는 성령으로 잉태되어 동정녀 마리아에게서 나시고,<br>
+        본디오 빌라도에게 고난을 받아 십자가에 못 박혀 죽으시고,<br>
+        장사된 지 사흘만에 죽은 자 가운데서 다시 살아나셨으며,<br>
+        하늘에 오르시어 전능하신 아버지 하나님 우편에 앉아 계시다가,<br>
+        거기로 부터 살아있는 자와 죽은 자를 심판하러 오십니다.<br>
+        나는 성령을 믿으며, 거룩한 공교회와 성도의 교제와<br>
+        죄를 용서 받는 것과 몸의 부활과 영생을 믿습니다. 아멘.
+    </div>
+
+    <div class="hymn-section">
+        <div class="hymn-title">찬송가 384장 나의 갈 길 다 가도록</div>
+        <img class="hymn-image" src="img/hymn/384.jpg" alt="찬송가 384장 악보" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.outerHTML='<div class=&quot;hymn-placeholder&quot;>🎼 악보 이미지 자리</div>'}">
+        <img class="hymn-image" src="img/hymn/384-2.jpg" alt="찬송가 384장 악보 2" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+        <img class="hymn-image" src="img/hymn/384-3.jpg" alt="찬송가 384장 악보 3" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+    </div>
+
+    <div class="help-box">
+        <div class="help-title">오늘의 말씀, 민수기 7~12장을 읽기에 도움을 주는 말씀</div>
+        <div class="read-tags"><span class="rt basic"><b>기본읽기</b> 민수기 7~12장</span><span class="rt core"><b>핵심읽기</b> 민수기 9장</span></div>
+        <div class="help-theme">구름 기둥을 따라 걷는 길, 그리고 원망</div>
+
+        <p>성막을 봉헌한 뒤 <strong class="hl">각 지파의 지도자들이 똑같은 예물</strong>을 드리고, 레위인은 정결 예식을 거쳐 직무를 시작합니다. 이스라엘은 시내 광야에서 <strong class="hl">두 번째 유월절</strong>을 지킵니다.</p>
+        <p>하나님의 임재를 나타내는 구름이 성막을 덮습니다. <strong class="hl-key">구름이 성막에서 떠오르는 때에는 이스라엘 자손이 곧 행진하였고 구름이 머무는 곳에 이스라엘 자손이 진을 쳤으니</strong> 이스라엘은 <strong class="hl">하나님이 움직이실 때 움직이고, 멈추실 때 멈추는</strong> 백성입니다.</p>
+        <p>드디어 시내 산을 떠나지만, 곧 <strong class="hl">원망이 터져 나옵니다.</strong> <strong class="hl-key">백성이 악한 말로 원망하매</strong> 고기가 없다고 불평하고, 미리암과 아론마저 <strong class="hl">모세를 비방</strong>합니다. 지친 모세에게 하나님은 <strong class="hl">70인 장로</strong>를 세워 짐을 나누게 하십니다.</p>
+        <p>하나님은 <strong class="hl-key">여호와의 손이 짧으냐</strong> 하시며 메추라기로 먹이시지만, 불신앙은 징계하십니다. 반복되는 원망에도 하나님은 <strong class="hl">떠나지 않고 함께하시며 인도하십니다.</strong> 언약궤가 떠날 때 모세는 <strong class="hl-key">여호와여 일어나사 주의 대적들을 흩으시고</strong> 기도했습니다.</p>
+    </div>
+
+    <div class="bible-section">
+        <h2 class="bible-main-title">📖 성경 본문 읽기</h2>
+        <div class="chapter-title">민수기 7장 (1~89절)<button class="listen-btn" onclick="listen(this,'ch7')">🔊 듣기</button></div>
+        <div id="ch7">
+        <div class="verse"><span class="verse-num">1</span> 모세가 장막 세우기를 끝내고 그것에 기름을 발라 거룩히 구별하고 또 그 모든 기구와 제단과 그 모든 기물에 기름을 발라 거룩히 구별한 날에</div>
+        <div class="verse"><span class="verse-num">2</span> 이스라엘 지휘관들 곧 그들의 조상의 가문의 우두머리들이요 그 지파의 지휘관으로서 그 계수함을 받은 자의 감독된 자들이 헌물을 드렸으니</div>
+        <div class="verse"><span class="verse-num">3</span> 그들이 여호와께 드린 헌물은 덮개 있는 수레 여섯 대와 소 열두 마리이니 지휘관 두 사람에 수레가 하나씩이요 지휘관 한 사람에 소가 한 마리씩이라 그것들을 장막 앞에 드린지라</div>
+        <div class="verse"><span class="verse-num">4</span> 여호와께서 모세에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">5</span> 그것을 그들에게서 받아 레위인에게 주어 각기 직임대로 회막 봉사에 쓰게 할지니라</div>
+        <div class="verse"><span class="verse-num">6</span> 모세가 수레와 소를 받아 레위인에게 주었으니</div>
+        <div class="verse"><span class="verse-num">7</span> 곧 게르손 자손들에게는 그들의 직임대로 수레 둘과 소 네 마리를 주었고</div>
+        <div class="verse"><span class="verse-num">8</span> 므라리 자손들에게는 그들의 직임대로 수레 넷과 소 여덟 마리를 주고 제사장 아론의 아들 이다말에게 감독하게 하였으나</div>
+        <div class="verse"><span class="verse-num">9</span> 고핫 자손에게는 주지 아니하였으니 그들의 성소의 직임은 그 어깨로 메는 일을 하는 까닭이었더라</div>
+        <div class="verse"><span class="verse-num">10</span> 제단에 기름을 바르던 날에 지휘관들이 제단의 봉헌을 위하여 헌물을 가져다가 그 헌물을 제단 앞에 드리니라</div>
+        <div class="verse"><span class="verse-num">11</span> 여호와께서 모세에게 이르시기를 지휘관들은 하루 한 사람씩 제단의 봉헌물을 드릴지니라 하셨더라</div>
+        <div class="verse"><span class="verse-num">12</span> 첫째 날에 헌물을 드린 자는 유다 지파 암미나답의 아들 나손이라</div>
+        <div class="verse"><span class="verse-num">13</span> 그의 헌물은 성소의 세겔로 백삼십 세겔 무게의 은반 하나와 칠십 세겔 무게의 은 바리 하나라 이 두 그릇에는 소제물로 기름 섞은 고운 가루를 채웠고</div>
+        <div class="verse"><span class="verse-num">14</span> 또 열 세겔 무게의 금 그릇 하나라 그것에는 향을 채웠고</div>
+        <div class="verse"><span class="verse-num">15</span> 또 번제물로 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 한 마리이며</div>
+        <div class="verse"><span class="verse-num">16</span> 속죄제물로 숫염소 한 마리이며</div>
+        <div class="verse"><span class="verse-num">17</span> 화목제물로 소 두 마리와 숫양 다섯 마리와 숫염소 다섯 마리와 일 년 된 어린 숫양 다섯 마리라 이는 암미나답의 아들 나손의 헌물이었더라</div>
+        <div class="verse"><span class="verse-num">18</span> 둘째 날에는 잇사갈의 지휘관 수알의 아들 느다넬이 헌물을 드렸으니</div>
+        <div class="verse"><span class="verse-num">19</span> 그가 드린 헌물도 성소의 세겔로 백삼십 세겔 무게의 은반 하나와 칠십 세겔 무게의 은 바리 하나라 이 두 그릇에는 소제물로 기름 섞은 고운 가루를 채웠고</div>
+        <div class="verse"><span class="verse-num">20</span> 또 열 세겔 무게의 금 그릇 하나라 그것에는 향을 채웠고</div>
+        <div class="verse"><span class="verse-num">21</span> 또 번제물로 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 한 마리이며</div>
+        <div class="verse"><span class="verse-num">22</span> 속죄제물로 숫염소 한 마리이며</div>
+        <div class="verse"><span class="verse-num">23</span> 화목제물로 소 두 마리와 숫양 다섯 마리와 숫염소 다섯 마리와 일년 된 어린 숫양 다섯 마리라 이는 수알의 아들 느다넬의 헌물이었더라</div>
+        <div class="verse"><span class="verse-num">24</span> 셋째 날에는 스불론 자손의 지휘관 헬론의 아들 엘리압이 헌물을 드렸으니</div>
+        <div class="verse"><span class="verse-num">25</span> 그의 헌물도 성소의 세겔로 백삼십 세겔 무게의 은반 하나와 칠십 세겔 무게의 은 바리 하나라 이 두 그릇에는 소제물로 기름 섞은 고운 가루를 채웠고</div>
+        <div class="verse"><span class="verse-num">26</span> 또 열 세겔 무게의 금 그릇 하나라 이것에는 향을 채웠고</div>
+        <div class="verse"><span class="verse-num">27</span> 또 번제물로 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 한 마리이며</div>
+        <div class="verse"><span class="verse-num">28</span> 속죄제물로 숫염소 한 마리이며</div>
+        <div class="verse"><span class="verse-num">29</span> 화목제물로 소 두 마리와 숫양 다섯 마리와 숫염소 다섯 마리와 일 년 된 어린 숫양 다섯 마리라 이는 헬론의 아들 엘리압의 헌물이었더라</div>
+        <div class="verse"><span class="verse-num">30</span> 넷째 날에는 르우벤 자손의 지휘관 스데울의 아들 엘리술이 헌물을 드렸으니</div>
+        <div class="verse"><span class="verse-num">31</span> 그의 헌물도 성소의 세겔로 백삼십 세겔 무게의 은 쟁반 하나와 칠십 세겔 무게의 은 바리 하나라 이 두 그릇에는 소제물로 기름 섞은 고운 가루를 채웠고</div>
+        <div class="verse"><span class="verse-num">32</span> 또 열 세겔 무게의 금 그릇 하나라 이것에는 향을 채웠고</div>
+        <div class="verse"><span class="verse-num">33</span> 또 번제물로 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 한 마리이며</div>
+        <div class="verse"><span class="verse-num">34</span> 속죄제물로 숫염소 한 마리이며</div>
+        <div class="verse"><span class="verse-num">35</span> 화목제물로 소 두 마리와 숫양 다섯 마리와 숫염소 다섯 마리와 일 년 된 어린 숫양 다섯 마리라 이는 스데울의 아들 엘리술의 헌물이었더라</div>
+        <div class="verse"><span class="verse-num">36</span> 다섯째 날에는 시므온 자손의 지휘관 수리삿대의 아들 슬루미엘이 헌물을 드렸으니</div>
+        <div class="verse"><span class="verse-num">37</span> 그 헌물도 성소의 세겔로 백삼십 세겔 무게의 은 쟁반 하나와 칠십 세겔 무게의 은 바리 하나라 이 두 그릇에는 소제물로 기름 섞은 고운 가루를 채웠고</div>
+        <div class="verse"><span class="verse-num">38</span> 또 열 세겔 무게의 금 그릇 하나라 이것에는 향을 채웠고</div>
+        <div class="verse"><span class="verse-num">39</span> 또 번제물로 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 한 마리이며</div>
+        <div class="verse"><span class="verse-num">40</span> 속죄제물로 숫염소 한 마리이며</div>
+        <div class="verse"><span class="verse-num">41</span> 화목제물로 소 두 마리와 숫양 다섯 마리와 숫염소 다섯 마리와 일 년 된 어린 숫양 다섯 마리라 이는 수리삿대의 아들 슬루미엘의 헌물이었더라</div>
+        <div class="verse"><span class="verse-num">42</span> 여섯째 날에는 갓 자손의 지휘관 드우엘의 아들 엘리아삽이 헌물을 드렸으니</div>
+        <div class="verse"><span class="verse-num">43</span> 그의 헌물도 성소의 세겔로 백삼십 세겔 무게의 은 쟁반 하나와 칠십 세겔 무게의 은 바리 하나라 이 두 그릇에는 소제물로 기름 섞은 고운 가루를 채웠고</div>
+        <div class="verse"><span class="verse-num">44</span> 또 열 세겔 무게의 금 그릇 하나라 이것에는 향을 채웠고</div>
+        <div class="verse"><span class="verse-num">45</span> 또 번제물로 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 한 마리이며</div>
+        <div class="verse"><span class="verse-num">46</span> 속죄제물로 숫염소 한 마리이며</div>
+        <div class="verse"><span class="verse-num">47</span> 화목제물로 소 두 마리와 숫양 다섯 마리와 숫염소 다섯 마리와 일 년 된 어린 숫양 다섯 마리라 이는 드우엘의 아들 엘리아삽의 헌물이었더라</div>
+        <div class="verse"><span class="verse-num">48</span> 일곱째 날에는 에브라임 자손의 지휘관 암미훗의 아들 엘리사마가 헌물을 드렸으니</div>
+        <div class="verse"><span class="verse-num">49</span> 그의 헌물도 성소의 세겔로 백삼십 세겔 무게의 은 쟁반 하나와 칠십 세겔 무게의 은 바리 하나라 이 두 그릇에는 소제물로 기름 섞은 고운 가루를 채웠고</div>
+        <div class="verse"><span class="verse-num">50</span> 또 열 세겔 무게의 금 그릇 하나라 이것에는 향을 채웠고</div>
+        <div class="verse"><span class="verse-num">51</span> 또 번제물로 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 한 마리이며</div>
+        <div class="verse"><span class="verse-num">52</span> 속죄제물로 숫염소 한 마리이며</div>
+        <div class="verse"><span class="verse-num">53</span> 화목제물로 소 두 마리와 숫양 다섯 마리와 숫염소 다섯 마리와 일 년 된 어린 숫양 다섯 마리라 이는 암미훗의 아들 엘리사마의 헌물이었더라</div>
+        <div class="verse"><span class="verse-num">54</span> 여덟째 날에는 므낫세 자손의 지휘관 브다술의 아들 가말리엘이 헌물을 드렸으니</div>
+        <div class="verse"><span class="verse-num">55</span> 그 헌물도 성소의 세겔로 백삼십 세겔 무게의 은 쟁반 하나와 칠십 세겔 무게의 은 바리 하나라 이 두 그릇에는 소제물로 기름 섞은 고운 가루를 채웠고</div>
+        <div class="verse"><span class="verse-num">56</span> 또 열 세겔 무게의 금 그릇 하나라 이것에는 향을 채웠고</div>
+        <div class="verse"><span class="verse-num">57</span> 또 번제물로 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 한 마리이며</div>
+        <div class="verse"><span class="verse-num">58</span> 속죄제물로 숫염소 한 마리이며</div>
+        <div class="verse"><span class="verse-num">59</span> 화목제물로 소 두 마리와 숫양 다섯 마리와 숫염소 다섯 마리와 일 년 된 어린 숫양 다섯 마리라 이는 브다술의 아들 가말리엘의 헌물이었더라</div>
+        <div class="verse"><span class="verse-num">60</span> 아홉째 날에는 베냐민 자손의 지휘관 기드오니의 아들 아비단이 헌물을 드렸으니</div>
+        <div class="verse"><span class="verse-num">61</span> 그의 헌물도 성소의 세겔로 백삼십 세겔 무게의 은 쟁반 하나와 칠십 세겔 무게의 은 바리 하나라 이 두 그릇에는 소제물로 기름 섞은 고운 가루를 채웠고</div>
+        <div class="verse"><span class="verse-num">62</span> 또 열 세겔 무게의 금 그릇 하나라 이것에는 향을 채웠고</div>
+        <div class="verse"><span class="verse-num">63</span> 또 번제물로 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 한 마리이며</div>
+        <div class="verse"><span class="verse-num">64</span> 속죄제물로 숫염소 한 마리이며</div>
+        <div class="verse"><span class="verse-num">65</span> 화목제물로 소 두 마리와 숫양 다섯 마리와 숫염소 다섯 마리와 일 년 된 어린 숫양 다섯 마리라 이는 기드오니의 아들 아비단의 헌물이었더라</div>
+        <div class="verse"><span class="verse-num">66</span> 열째 날에는 단 자손의 지휘관 암미삿대의 아들 아히에셀이 헌물을 드렸으니</div>
+        <div class="verse"><span class="verse-num">67</span> 그의 헌물도 성소의 세겔로 백삼십 세겔 무게의 은 쟁반 하나와 칠십 세겔 무게의 은 바리 하나라 이 두 그릇에는 소제물로 기름 섞은 고운 가루를 채웠고</div>
+        <div class="verse"><span class="verse-num">68</span> 또 열 세겔 무게의 금 그릇 하나라 이것에는 향을 채웠고</div>
+        <div class="verse"><span class="verse-num">69</span> 또 번제물로 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 한 마리이며</div>
+        <div class="verse"><span class="verse-num">70</span> 속죄제물로 숫염소 한 마리이며</div>
+        <div class="verse"><span class="verse-num">71</span> 화목제물로 소 두 마리와 숫양 다섯 마리와 숫염소 다섯 마리와 일 년 된 어린 숫양 다섯 마리라 이는 암미삿대의 아들 아히에셀의 헌물이었더라</div>
+        <div class="verse"><span class="verse-num">72</span> 열한째 날에는 아셀 자손의 지휘관 오그란의 아들 바기엘이 헌물을 드렸으니</div>
+        <div class="verse"><span class="verse-num">73</span> 그의 헌물도 성소의 세겔로 백삼십 세겔 무게의 은 쟁반 하나와 칠십 세겔 무게의 은 바리 하나라 이 두 그릇에는 소제물로 기름 섞은 고운 가루를 채웠고</div>
+        <div class="verse"><span class="verse-num">74</span> 또 열 세겔 무게의 금 그릇 하나라 이것에는 향을 채웠고</div>
+        <div class="verse"><span class="verse-num">75</span> 또 번제물로 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 한 마리이며</div>
+        <div class="verse"><span class="verse-num">76</span> 속죄제물로 숫염소 한 마리이며</div>
+        <div class="verse"><span class="verse-num">77</span> 화목제물로 소 두 마리와 숫양 다섯 마리와 숫염소 다섯 마리와 일 년 된 어린 숫양 다섯 마리라 이는 오그란의 아들 바기엘의 헌물이었더라</div>
+        <div class="verse"><span class="verse-num">78</span> 열두째 날에는 납달리 자손의 지휘관 에난의 아들 아히라가 헌물을 드렸으니</div>
+        <div class="verse"><span class="verse-num">79</span> 그의 헌물도 성소의 세겔로 백삼십 세겔 무게의 은 쟁반 하나와 칠십 세겔 무게의 은 바리 하나라 이 두 그릇에는 소제물로 기름 섞은 고운 가루를 채웠고</div>
+        <div class="verse"><span class="verse-num">80</span> 또 열 세겔 무게의 금 그릇 하나라 이것에는 향을 채웠고</div>
+        <div class="verse"><span class="verse-num">81</span> 또 번제물로 수송아지 한 마리와 숫양 한 마리와 일 년 된 어린 숫양 한 마리이며</div>
+        <div class="verse"><span class="verse-num">82</span> 속죄제물로 숫염소 한 마리이며</div>
+        <div class="verse"><span class="verse-num">83</span> 화목제물로 소 두 마리와 숫양 다섯 마리와 숫염소 다섯 마리와 일 년 된 어린 숫양 다섯 마리라 이는 에난의 아들 아히라의 헌물이었더라</div>
+        <div class="verse"><span class="verse-num">84</span> 이는 곧 제단에 기름 바르던 날에 이스라엘 지휘관들이 드린 바 제단의 봉헌물이라 은 쟁반이 열둘이요 은 바리가 열둘이요 금 그릇이 열둘이니</div>
+        <div class="verse"><span class="verse-num">85</span> 은 쟁반은 각각 백삼십 세겔 무게요 은 바리는 각각 칠십 세겔 무게라 성소의 세겔로 모든 기구의 은이 모두 이천사백 세겔이요</div>
+        <div class="verse"><span class="verse-num">86</span> 또 향을 채운 금 그릇이 열둘이니 성소의 세겔로 각각 열 세겔 무게라 그 그릇의 금이 모두 백이십 세겔이요</div>
+        <div class="verse"><span class="verse-num">87</span> 또 번제물로 수송아지가 열두 마리요 숫양이 열두 마리요 일 년 된 어린 숫양이 열두 마리요 그 소제물이며 속죄제물로 숫염소가 열두 마리이며</div>
+        <div class="verse"><span class="verse-num">88</span> 화목제물로 수소가 스물네 마리요 숫양이 육십 마리요 숫염소가 육십 마리요 일 년 된 어린 숫양이 육십 마리라 이는 제단에 기름 바른 후에 드린 바 제단의 봉헌물이었더라</div>
+        <div class="verse"><span class="verse-num">89</span> 모세가 회막에 들어가서 여호와께 말하려 할 때에 증거궤 위 속죄소 위의 두 그룹 사이에서 자기에게 말씀하시는 목소리를 들었으니 여호와께서 그에게 말씀하심이었더라</div>
+        </div>
+        <div class="chapter-title">민수기 8장 (1~26절)<button class="listen-btn" onclick="listen(this,'ch8')">🔊 듣기</button></div>
+        <div id="ch8">
+        <div class="verse"><span class="verse-num">1</span> 여호와께서 또 모세에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">2</span> 아론에게 말하여 이르라 등불을 켤 때에는 일곱 등잔을 등잔대 앞으로 비추게 할지니라 하시매</div>
+        <div class="verse"><span class="verse-num">3</span> 아론이 그리하여 등불을 등잔대 앞으로 비추도록 켰으니 여호와께서 모세에게 명령하심과 같았더라</div>
+        <div class="verse"><span class="verse-num">4</span> 이 등잔대의 제작법은 이러하니 곧 금을 쳐서 만든 것인데 밑판에서 그 꽃까지 쳐서 만든 것이라 모세가 여호와께서 자기에게 보이신 양식을 따라 이 등잔대를 만들었더라</div>
+        <div class="verse"><span class="verse-num">5</span> 여호와께서 모세에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">6</span> 이스라엘 자손 중에서 레위인을 데려다가 정결하게 하라</div>
+        <div class="verse"><span class="verse-num">7</span> 너는 이같이 하여 그들을 정결하게 하되 곧 속죄의 물을 그들에게 뿌리고 그들에게 그들의 전신을 삭도로 밀게 하고 그 의복을 빨게 하여 몸을 정결하게 하고</div>
+        <div class="verse"><span class="verse-num">8</span> 또 그들에게 수송아지 한 마리를 번제물로, 기름 섞은 고운 가루를 그 소제물로 가져오게 하고 그 외에 너는 또 수송아지 한 마리를 속죄제물로 가져오고</div>
+        <div class="verse"><span class="verse-num">9</span> 레위인을 회막 앞에 나오게 하고 이스라엘 자손의 온 회중을 모으고</div>
+        <div class="verse"><span class="verse-num">10</span> 레위인을 여호와 앞에 나오게 하고 이스라엘 자손이 그들에게 안수하게 한 후에</div>
+        <div class="verse"><span class="verse-num">11</span> 아론이 이스라엘 자손을 위하여 레위인을 흔들어 바치는 제물로 여호와 앞에 드릴지니 이는 그들에게 여호와께 봉사하게 하기 위함이라</div>
+        <div class="verse"><span class="verse-num">12</span> 레위인으로 수송아지들의 머리에 안수하게 하고 네가 그 하나는 속죄제물로, 하나는 번제물로 여호와께 드려 레위인을 속죄하고</div>
+        <div class="verse"><span class="verse-num">13</span> 레위인을 아론과 그의 아들들 앞에 세워 여호와께 요제로 드릴지니라</div>
+        <div class="verse"><span class="verse-num">14</span> 너는 이같이 이스라엘 자손 중에서 레위인을 구별하라 그리하면 그들이 내게 속할 것이라</div>
+        <div class="verse"><span class="verse-num">15</span> 네가 그들을 정결하게 하여 요제로 드린 후에 그들이 회막에 들어가서 봉사할 것이니라</div>
+        <div class="verse"><span class="verse-num">16</span> 그들은 이스라엘 자손 중에서 내게 온전히 드린 바 된 자라 이스라엘 자손 중 모든 초태생 곧 모든 처음 태어난 자 대신 내가 그들을 취하였나니</div>
+        <div class="verse"><span class="verse-num">17</span> 이스라엘 자손 중에 처음 태어난 것은 사람이든지 짐승이든지 다 내게 속하였음은 내가 애굽 땅에서 모든 처음 태어난 자를 치던 날에 그들을 내게 구별하였음이라</div>
+        <div class="verse"><span class="verse-num">18</span> 이러므로 내가 이스라엘 자손 중 모든 처음 태어난 자 대신 레위인을 취하였느니라</div>
+        <div class="verse"><span class="verse-num">19</span> 내가 이스라엘 자손 중에서 레위인을 취하여 그들을 아론과 그의 아들들에게 주어 그들로 회막에서 이스라엘 자손을 대신하여 봉사하게 하며 또 이스라엘 자손을 위하여 속죄하게 하였나니 이는 이스라엘 자손이 성소에 가까이 할 때에 그들 중에 재앙이 없게 하려 하였음이니라</div>
+        <div class="verse"><span class="verse-num">20</span> 모세와 아론과 이스라엘 자손의 온 회중이 여호와께서 레위인에 대하여 모세에게 명령하신 것을 다 따라 레위인에게 행하였으되 곧 이스라엘 자손이 그와 같이 그들에게 행하였더라</div>
+        <div class="verse"><span class="verse-num">21</span> 레위인이 이에 죄에서 스스로 깨끗하게 하고 그들의 옷을 빨매 아론이 그들을 여호와 앞에 요제로 드리고 그가 또 그들을 위하여 속죄하여 정결하게 한</div>
+        <div class="verse"><span class="verse-num">22</span> 후에 레위인이 회막에 들어가서 아론과 그의 아들들 앞에서 봉사하니라 여호와께서 레위인의 일에 대하여 모세에게 명령하게 하신 것을 따라 그와 같이 그들에게 행하였더라</div>
+        <div class="verse"><span class="verse-num">23</span> 여호와께서 또 모세에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">24</span> 레위인은 이같이 할지니 곧 이십오 세 이상으로는 회막에 들어가서 복무하고 봉사할 것이요</div>
+        <div class="verse"><span class="verse-num">25</span> 오십 세부터는 그 일을 쉬어 봉사하지 아니할 것이나</div>
+        <div class="verse"><span class="verse-num">26</span> 그의 형제와 함께 회막에서 돕는 직무를 지킬 것이요 일하지 아니할 것이라 너는 레위인의 직무에 대하여 이같이 할지니라</div>
+        </div>
+        <div class="chapter-title">민수기 9장 (1~23절)<button class="listen-btn" onclick="listen(this,'ch9')">🔊 듣기</button></div>
+        <div id="ch9">
+        <div class="verse"><span class="verse-num">1</span> 애굽 땅에서 나온 다음 해 첫째 달에 여호와께서 시내 광야에서 모세에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">2</span> 이스라엘 자손에게 유월절을 그 정한 기일에 지키게 하라</div>
+        <div class="verse"><span class="verse-num">3</span> 그 정한 기일 곧 이 달 열넷째 날 해 질 때에 너희는 그것을 지키되 그 모든 율례와 그 모든 규례대로 지킬지니라</div>
+        <div class="verse"><span class="verse-num">4</span> 모세가 이스라엘 자손에게 명령하여 유월절을 지키라 하매</div>
+        <div class="verse"><span class="verse-num">5</span> 그들이 첫째 달 열넷째 날 해 질 때에 시내 광야에서 유월절을 지켰으되 이스라엘 자손이 여호와께서 모세에게 명령하신 것을 다 따라 행하였더라</div>
+        <div class="verse"><span class="verse-num">6</span> 그 때에 사람의 시체로 말미암아 부정하게 되어서 유월절을 지킬 수 없는 사람들이 있었는데 그들이 그 날에 모세와 아론 앞에 이르러</div>
+        <div class="verse"><span class="verse-num">7</span> 그에게 이르되 우리가 사람의 시체로 말미암아 부정하게 되었거니와 우리를 금지하여 이스라엘 자손과 함께 정한 기일에 여호와께 헌물을 드리지 못하게 하심은 어찌함이니이까</div>
+        <div class="verse"><span class="verse-num">8</span> 모세가 그들에게 이르되 기다리라 여호와께서 너희에게 대하여 어떻게 명령하시는지 내가 들으리라</div>
+        <div class="verse"><span class="verse-num">9</span> 여호와께서 모세에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">10</span> 이스라엘 자손에게 말하여 이르라 너희나 너희 후손 중에 시체로 말미암아 부정하게 되든지 먼 여행 중에 있다 할지라도 다 여호와 앞에 마땅히 유월절을 지키되</div>
+        <div class="verse"><span class="verse-num">11</span> 둘째 달 열넷째 날 해 질 때에 그것을 지켜서 어린 양에 무교병과 쓴 나물을 아울러 먹을 것이요</div>
+        <div class="verse"><span class="verse-num">12</span> 아침까지 그것을 조금도 남겨두지 말며 그 뼈를 하나도 꺾지 말아서 유월절 모든 율례대로 지킬 것이니라</div>
+        <div class="verse"><span class="verse-num">13</span> 그러나 사람이 정결하기도 하고 여행 중에도 있지 아니하면서 유월절을 지키지 아니하는 자는 그 백성 중에서 끊어지리니 이런 사람은 그 정한 기일에 여호와께 헌물을 드리지 아니하였은즉 그의 죄를 담당할지며</div>
+        <div class="verse"><span class="verse-num">14</span> 만일 타국인이 너희 중에 거류하여 여호와 앞에 유월절을 지키고자 하면 유월절 율례대로 그 규례를 따라서 행할지니 거류민에게나 본토인에게나 그 율례는 동일할 것이니라</div>
+        <div class="verse"><span class="verse-num">15</span> 성막을 세운 날에 구름이 성막 곧 증거의 성막을 덮었고 저녁이 되면 성막 위에 불 모양 같은 것이 나타나서 아침까지 이르렀으되</div>
+        <div class="verse"><span class="verse-num">16</span> 항상 그러하여 낮에는 구름이 그것을 덮었고 밤이면 불 모양이 있었는데</div>
+        <div class="verse"><span class="verse-num">17</span> 구름이 성막에서 떠오르는 때에는 이스라엘 자손이 곧 행진하였고 구름이 머무는 곳에 이스라엘 자손이 진을 쳤으니</div>
+        <div class="verse"><span class="verse-num">18</span> 이스라엘 자손이 여호와의 명령을 따라 행진하였고 여호와의 명령을 따라 진을 쳤으며 구름이 성막 위에 머무는 동안에는 그들이 진영에 머물렀고</div>
+        <div class="verse"><span class="verse-num">19</span> 구름이 성막 위에 머무는 날이 오랠 때에는 이스라엘 자손이 여호와의 명령을 지켜 행진하지 아니하였으며</div>
+        <div class="verse"><span class="verse-num">20</span> 혹시 구름이 성막 위에 머무는 날이 적을 때에도 그들이 다만 여호와의 명령을 따라 진영에 머물고 여호와의 명령을 따라 행진하였으며</div>
+        <div class="verse"><span class="verse-num">21</span> 혹시 구름이 저녁부터 아침까지 있다가 아침에 그 구름이 떠오를 때에는 그들이 행진하였고 구름이 밤낮 있다가 떠오르면 곧 행진하였으며</div>
+        <div class="verse"><span class="verse-num">22</span> 이틀이든지 한 달이든지 일 년이든지 구름이 성막 위에 머물러 있을 동안에는 이스라엘 자손이 진영에 머물고 행진하지 아니하다가 떠오르면 행진하였으니</div>
+        <div class="verse"><span class="verse-num">23</span> 곧 그들이 여호와의 명령을 따라 진을 치며 여호와의 명령을 따라 행진하고 또 모세를 통하여 이르신 여호와의 명령을 따라 여호와의 직임을 지켰더라</div>
+        </div>
+        <div class="chapter-title">민수기 10장 (1~36절)<button class="listen-btn" onclick="listen(this,'ch10')">🔊 듣기</button></div>
+        <div id="ch10">
+        <div class="verse"><span class="verse-num">1</span> 여호와께서 모세에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">2</span> 은 나팔 둘을 만들되 두들겨 만들어서 그것으로 회중을 소집하며 진영을 출발하게 할 것이라</div>
+        <div class="verse"><span class="verse-num">3</span> 나팔 두 개를 불 때에는 온 회중이 회막 문 앞에 모여서 네게로 나아올 것이요</div>
+        <div class="verse"><span class="verse-num">4</span> 하나만 불 때에는 이스라엘의 천부장 된 지휘관들이 모여서 네게로 나아올 것이며</div>
+        <div class="verse"><span class="verse-num">5</span> 너희가 그것을 크게 불 때에는 동쪽 진영들이 행진할 것이며</div>
+        <div class="verse"><span class="verse-num">6</span> 두 번째로 크게 불 때에는 남쪽 진영들이 행진할 것이라 떠나려 할 때에는 나팔 소리를 크게 불 것이며</div>
+        <div class="verse"><span class="verse-num">7</span> 또 회중을 모을 때에도 나팔을 불 것이나 소리를 크게 내지 말며</div>
+        <div class="verse"><span class="verse-num">8</span> 그 나팔은 아론의 자손인 제사장들이 불지니 이는 너희 대대에 영원한 율례니라</div>
+        <div class="verse"><span class="verse-num">9</span> 또 너희 땅에서 너희가 자기를 압박하는 대적을 치러 나갈 때에는 나팔을 크게 불지니 그리하면 너희 하나님 여호와가 너희를 기억하고 너희를 너희의 대적에게서 구원하시리라</div>
+        <div class="verse"><span class="verse-num">10</span> 또 너희의 희락의 날과 너희가 정한 절기와 초하루에는 번제물을 드리고 화목제물을 드리며 나팔을 불라 그로 말미암아 너희의 하나님이 너희를 기억하시리라 나는 너희의 하나님 여호와니라</div>
+        <div class="verse"><span class="verse-num">11</span> 둘째 해 둘째 달 스무날에 구름이 증거의 성막에서 떠오르매</div>
+        <div class="verse"><span class="verse-num">12</span> 이스라엘 자손이 시내 광야에서 출발하여 자기 길을 가더니 바란 광야에 구름이 머무니라</div>
+        <div class="verse"><span class="verse-num">13</span> 이와 같이 그들이 여호와께서 모세에게 명령하신 것을 따라 행진하기를 시작하였는데</div>
+        <div class="verse"><span class="verse-num">14</span> 선두로 유다 자손의 진영의 군기에 속한 자들이 그들의 진영별로 행진하였으니 유다 군대는 암미나답의 아들 나손이 이끌었고</div>
+        <div class="verse"><span class="verse-num">15</span> 잇사갈 자손 지파의 군대는 수알의 아들 느다넬이 이끌었고</div>
+        <div class="verse"><span class="verse-num">16</span> 스불론 자손 지파의 군대는 헬론의 아들 엘리압이 이끌었더라</div>
+        <div class="verse"><span class="verse-num">17</span> 이에 성막을 걷으매 게르손 자손과 므라리 자손이 성막을 메고 출발하였으며</div>
+        <div class="verse"><span class="verse-num">18</span> 다음으로 르우벤 진영의 군기에 속한 자들이 그들의 진영별로 출발하였으니 르우벤의 군대는 스데울의 아들 엘리술이 이끌었고</div>
+        <div class="verse"><span class="verse-num">19</span> 시므온 자손 지파의 군대는 수리삿대의 아들 슬루미엘이 이끌었고</div>
+        <div class="verse"><span class="verse-num">20</span> 갓 자손 지파의 군대는 드우엘의 아들 엘리아삽이 이끌었더라</div>
+        <div class="verse"><span class="verse-num">21</span> 고핫인은 성물을 메고 행진하였고 그들이 이르기 전에 성막을 세웠으며</div>
+        <div class="verse"><span class="verse-num">22</span> 다음으로 에브라임 자손 진영의 군기에 속한 자들이 그들의 진영별로 행진하였으니 에브라임 군대는 암미훗의 아들 엘리사마가 이끌었고</div>
+        <div class="verse"><span class="verse-num">23</span> 므낫세 자손 지파의 군대는 브다술의 아들 가말리엘이 이끌었고</div>
+        <div class="verse"><span class="verse-num">24</span> 베냐민 자손 지파의 군대는 기드오니의 아들 아비단이 이끌었더라</div>
+        <div class="verse"><span class="verse-num">25</span> 다음으로 단 자손 진영의 군기에 속한 자들이 그들의 진영별로 행진하였으니 이 군대는 모든 진영의 마지막 진영이었더라 단 군대는 암미삿대의 아들 아히에셀이 이끌었고</div>
+        <div class="verse"><span class="verse-num">26</span> 아셀 자손 지파의 군대는 오그란의 아들 바기엘이 이끌었고</div>
+        <div class="verse"><span class="verse-num">27</span> 납달리 자손 지파의 군대는 에난의 아들 아히라가 이끌었더라</div>
+        <div class="verse"><span class="verse-num">28</span> 이스라엘 자손이 행진할 때에 이와 같이 그들의 군대를 따라 나아갔더라</div>
+        <div class="verse"><span class="verse-num">29</span> 모세가 모세의 장인 미디안 사람 르우엘의 아들 호밥에게 이르되 여호와께서 주마 하신 곳으로 우리가 행진하나니 우리와 동행하자 그리하면 선대하리라 여호와께서 이스라엘에게 복을 내리리라 하셨느니라</div>
+        <div class="verse"><span class="verse-num">30</span> 호밥이 그에게 이르되 나는 가지 아니하고 내 고향 내 친족에게로 가리라</div>
+        <div class="verse"><span class="verse-num">31</span> 모세가 이르되 청하건대 우리를 떠나지 마소서 당신은 우리가 광야에서 어떻게 진 칠지를 아나니 우리의 눈이 되리이다</div>
+        <div class="verse"><span class="verse-num">32</span> 우리와 동행하면 여호와께서 우리에게 복을 내리시는 대로 우리도 당신에게 행하리이다</div>
+        <div class="verse"><span class="verse-num">33</span> 그들이 여호와의 산에서 떠나 삼 일 길을 갈 때에 여호와의 언약궤가 그 삼 일 길에 앞서 가며 그들의 쉴 곳을 찾았고</div>
+        <div class="verse"><span class="verse-num">34</span> 그들이 진영을 떠날 때에 낮에는 여호와의 구름이 그 위에 덮였었더라</div>
+        <div class="verse"><span class="verse-num">35</span> 궤가 떠날 때에는 모세가 말하되 여호와여 일어나사 주의 대적들을 흩으시고 주를 미워하는 자가 주 앞에서 도망하게 하소서 하였고</div>
+        <div class="verse"><span class="verse-num">36</span> 궤가 쉴 때에는 말하되 여호와여 이스라엘 종족들에게로 돌아오소서 하였더라</div>
+        </div>
+        <div class="chapter-title">민수기 11장 (1~35절)<button class="listen-btn" onclick="listen(this,'ch11')">🔊 듣기</button></div>
+        <div id="ch11">
+        <div class="verse"><span class="verse-num">1</span> 여호와께서 들으시기에 백성이 악한 말로 원망하매 여호와께서 들으시고 진노하사 여호와의 불을 그들 중에 붙여서 진영 끝을 사르게 하시매</div>
+        <div class="verse"><span class="verse-num">2</span> 백성이 모세에게 부르짖으므로 모세가 여호와께 기도하니 불이 꺼졌더라</div>
+        <div class="verse"><span class="verse-num">3</span> 그 곳 이름을 다베라라 불렀으니 이는 여호와의 불이 그들 중에 붙은 까닭이었더라</div>
+        <div class="verse"><span class="verse-num">4</span> 그들 중에 섞여 사는 다른 인종들이 탐욕을 품으매 이스라엘 자손도 다시 울며 이르되 누가 우리에게 고기를 주어 먹게 하랴</div>
+        <div class="verse"><span class="verse-num">5</span> 우리가 애굽에 있을 때에는 값없이 생선과 오이와 참외와 부추와 파와 마늘들을 먹은 것이 생각나거늘</div>
+        <div class="verse"><span class="verse-num">6</span> 이제는 우리의 기력이 다하여 이 만나 외에는 보이는 것이 아무 것도 없도다 하니</div>
+        <div class="verse"><span class="verse-num">7</span> 만나는 깟씨와 같고 모양은 진주와 같은 것이라</div>
+        <div class="verse"><span class="verse-num">8</span> 백성이 두루 다니며 그것을 거두어 맷돌에 갈기도 하며 절구에 찧기도 하고 가마에 삶기도 하여 과자를 만들었으니 그 맛이 기름 섞은 과자 맛 같았더라</div>
+        <div class="verse"><span class="verse-num">9</span> 밤에 이슬이 진영에 내릴 때에 만나도 함께 내렸더라</div>
+        <div class="verse"><span class="verse-num">10</span> 백성의 온 종족들이 각기 자기 장막 문에서 우는 것을 모세가 들으니라 이러므로 여호와의 진노가 심히 크고 모세도 기뻐하지 아니하여</div>
+        <div class="verse"><span class="verse-num">11</span> 모세가 여호와께 여짜오되 어찌하여 주께서 종을 괴롭게 하시나이까 어찌하여 내게 주의 목전에서 은혜를 입게 아니하시고 이 모든 백성을 내게 맡기사 내가 그 짐을 지게 하시나이까</div>
+        <div class="verse"><span class="verse-num">12</span> 이 모든 백성을 내가 배었나이까 내가 그들을 낳았나이까 어찌 주께서 내게 양육하는 아버지가 젖 먹는 아이를 품듯 그들을 품에 품고 주께서 그들의 열조에게 맹세하신 땅으로 가라 하시나이까</div>
+        <div class="verse"><span class="verse-num">13</span> 이 모든 백성에게 줄 고기를 내가 어디서 얻으리이까 그들이 나를 향하여 울며 이르되 우리에게 고기를 주어 먹게 하라 하온즉</div>
+        <div class="verse"><span class="verse-num">14</span> 책임이 심히 중하여 나 혼자는 이 모든 백성을 감당할 수 없나이다</div>
+        <div class="verse"><span class="verse-num">15</span> 주께서 내게 이같이 행하실진대 구하옵나니 내게 은혜를 베푸사 즉시 나를 죽여 내가 고난 당함을 내가 보지 않게 하옵소서</div>
+        <div class="verse"><span class="verse-num">16</span> 여호와께서 모세에게 이르시되 이스라엘 노인 중에 네가 알기로 백성의 장로와 지도자가 될 만한 자 칠십 명을 모아 내게 데리고 와 회막에 이르러 거기서 너와 함께 서게 하라</div>
+        <div class="verse"><span class="verse-num">17</span> 내가 강림하여 거기서 너와 말하고 네게 임한 영을 그들에게도 임하게 하리니 그들이 너와 함께 백성의 짐을 담당하고 너 혼자 담당하지 아니하리라</div>
+        <div class="verse"><span class="verse-num">18</span> 또 백성에게 이르기를 너희의 몸을 거룩히 하여 내일 고기 먹기를 기다리라 너희가 울며 이르기를 누가 우리에게 고기를 주어 먹게 하랴 애굽에 있을 때가 우리에게 좋았다 하는 말이 여호와께 들렸으므로 여호와께서 너희에게 고기를 주어 먹게 하실 것이라</div>
+        <div class="verse"><span class="verse-num">19</span> 하루나 이틀이나 닷새나 열흘이나 스무 날만 먹을 뿐 아니라</div>
+        <div class="verse"><span class="verse-num">20</span> 냄새도 싫어하기까지 한 달 동안 먹게 하시리니 이는 너희가 너희 중에 계시는 여호와를 멸시하고 그 앞에서 울며 이르기를 우리가 어찌하여 애굽에서 나왔던가 함이라 하라</div>
+        <div class="verse"><span class="verse-num">21</span> 모세가 이르되 나와 함께 있는 이 백성의 보행자가 육십만 명이온데 주의 말씀이 한 달 동안 고기를 주어 먹게 하겠다 하시오니</div>
+        <div class="verse"><span class="verse-num">22</span> 그들을 위하여 양 떼와 소 떼를 잡은들 족하오며 바다의 모든 고기를 모은들 족하오리이까</div>
+        <div class="verse"><span class="verse-num">23</span> 여호와께서 모세에게 이르시되 여호와의 손이 짧으냐 네가 이제 내 말이 네게 응하는 여부를 보리라</div>
+        <div class="verse"><span class="verse-num">24</span> 모세가 나가서 여호와의 말씀을 백성에게 알리고 백성의 장로 칠십 인을 모아 장막에 둘러 세우매</div>
+        <div class="verse"><span class="verse-num">25</span> 여호와께서 구름 가운데 강림하사 모세에게 말씀하시고 그에게 임한 영을 칠십 장로에게도 임하게 하시니 영이 임하신 때에 그들이 예언을 하다가 다시는 하지 아니하였더라</div>
+        <div class="verse"><span class="verse-num">26</span> 그 기명된 자 중 엘닷이라 하는 자와 메닷이라 하는 자 두 사람이 진영에 머물고 장막에 나아가지 아니하였으나 그들에게도 영이 임하였으므로 진영에서 예언한지라</div>
+        <div class="verse"><span class="verse-num">27</span> 한 소년이 달려와서 모세에게 전하여 이르되 엘닷과 메닷이 진중에서 예언하나이다 하매</div>
+        <div class="verse"><span class="verse-num">28</span> 택한 자 중 한 사람 곧 모세를 섬기는 눈의 아들 여호수아가 말하여 이르되 내 주 모세여 그들을 말리소서</div>
+        <div class="verse"><span class="verse-num">29</span> 모세가 그에게 이르되 네가 나를 두고 시기하느냐 여호와께서 그의 영을 그의 모든 백성에게 주사 다 선지자가 되게 하시기를 원하노라</div>
+        <div class="verse"><span class="verse-num">30</span> 모세와 이스라엘 장로들이 진중으로 돌아왔더라</div>
+        <div class="verse"><span class="verse-num">31</span> 바람이 여호와에게서 나와 바다에서부터 메추라기를 몰아 진영 곁 이쪽 저쪽 곧 진영 사방으로 각기 하룻길 되는 지면 위 두 규빗쯤에 내리게 한지라</div>
+        <div class="verse"><span class="verse-num">32</span> 백성이 일어나 그 날 종일 종야와 그 이튿날 종일토록 메추라기를 모으니 적게 모은 자도 열 호멜이라 그들이 자기들을 위하여 진영 사면에 펴 두었더라</div>
+        <div class="verse"><span class="verse-num">33</span> 고기가 아직 이 사이에 있어 씹히기 전에 여호와께서 백성에게 대하여 진노하사 심히 큰 재앙으로 치셨으므로</div>
+        <div class="verse"><span class="verse-num">34</span> 그 곳 이름을 기브롯 핫다아와라 불렀으니 욕심을 낸 백성을 거기 장사함이었더라</div>
+        <div class="verse"><span class="verse-num">35</span> 백성이 기브롯 핫다아와에서 행진하여 하세롯에 이르러 거기 거하니라</div>
+        </div>
+        <div class="chapter-title">민수기 12장 (1~16절)<button class="listen-btn" onclick="listen(this,'ch12')">🔊 듣기</button></div>
+        <div id="ch12">
+        <div class="verse"><span class="verse-num">1</span> 모세가 구스 여자를 취하였더니 그 구스 여자를 취하였으므로 미리암과 아론이 모세를 비방하니라</div>
+        <div class="verse"><span class="verse-num">2</span> 그들이 이르되 여호와께서 모세와만 말씀하셨느냐 우리와도 말씀하지 아니하셨느냐 하매 여호와께서 이 말을 들으셨더라</div>
+        <div class="verse"><span class="verse-num">3</span> 이 사람 모세는 온유함이 지면의 모든 사람보다 더하더라</div>
+        <div class="verse"><span class="verse-num">4</span> 여호와께서 갑자기 모세와 아론과 미리암에게 이르시되 너희 세 사람은 회막으로 나아오라 하시니 그 세 사람이 나아가매</div>
+        <div class="verse"><span class="verse-num">5</span> 여호와께서 구름 기둥 가운데로부터 강림하사 장막 문에 서시고 아론과 미리암을 부르시는지라 그 두 사람이 나아가매</div>
+        <div class="verse"><span class="verse-num">6</span> 이르시되 내 말을 들으라 너희 중에 선지자가 있으면 나 여호와가 환상으로 나를 그에게 알리기도 하고 꿈으로 그와 말하기도 하거니와</div>
+        <div class="verse"><span class="verse-num">7</span> 내 종 모세와는 그렇지 아니하니 그는 내 온 집에 충성함이라</div>
+        <div class="verse"><span class="verse-num">8</span> 그와는 내가 대면하여 명백히 말하고 은밀한 말로 하지 아니하며 그는 또 여호와의 형상을 보거늘 너희가 어찌하여 내 종 모세 비방하기를 두려워하지 아니하느냐</div>
+        <div class="verse"><span class="verse-num">9</span> 여호와께서 그들을 향하여 진노하시고 떠나시매</div>
+        <div class="verse"><span class="verse-num">10</span> 구름이 장막 위에서 떠나갔고 미리암은 나병에 걸려 눈과 같더라 아론이 미리암을 본즉 나병에 걸렸는지라</div>
+        <div class="verse"><span class="verse-num">11</span> 아론이 이에 모세에게 이르되 슬프도다 내 주여 우리가 어리석은 일을 하여 죄를 지었으나 청하건대 그 벌을 우리에게 돌리지 마소서</div>
+        <div class="verse"><span class="verse-num">12</span> 그가 살이 반이나 썩어 모태로부터 죽어서 나온 자 같이 되지 않게 하소서</div>
+        <div class="verse"><span class="verse-num">13</span> 모세가 여호와께 부르짖어 이르되 하나님이여 원하건대 그를 고쳐 주옵소서</div>
+        <div class="verse"><span class="verse-num">14</span> 여호와께서 모세에게 이르시되 그의 아버지가 그의 얼굴에 침을 뱉었을지라도 그가 이레 동안 부끄러워하지 않겠느냐 그런즉 그를 진영 밖에 이레 동안 가두고 그 후에 들어오게 할지니라 하시니</div>
+        <div class="verse"><span class="verse-num">15</span> 이에 미리암이 진영 밖에 이레 동안 갇혀 있었고 백성은 그를 다시 들어오게 하기까지 행진하지 아니하다가</div>
+        <div class="verse"><span class="verse-num">16</span> 그 후에 백성이 하세롯을 떠나 바란 광야에 진을 치니라</div>
+        </div>
+        <p class="amen-text">
+            이 말씀은 살아계신 하나님의 말씀입니다. 아멘
+        </p>
+    </div>
+
+    <div class="confession-box lords-prayer-box">
+        <div class="confession-title">주기도문</div>
+        하늘에 계신 우리 아버지,<br>
+        아버지의 이름을 거룩하게 하시며 아버지의 나라가 오게 하시며,<br>
+        아버지의 뜻이 하늘에서와 같이 땅에서도 이루어지게 하소서.<br>
+        오늘 우리에게 일용할 양식을 주시고,<br>
+        우리가 우리에게 잘못한 사람을 용서하여 준 것같이 우리 죄를 용서하여 주시고,<br>
+        우리를 시험에 빠지지 않게 하시고 악에서 구하소서.<br>
+        나라와 권능과 영광이 영원히 아버지의 것입니다. 아멘.
+    </div>
+
+    <div class="closing-words">
+        모든 성경은 유익합니다.<br>
+        모든 성경을 모든 가정에서<br>
+        성경 말씀을 읽고 듣게 되면 성경말씀은 마음판에 새겨져 삶이 말씀을 증거할 것입니다.<br>
+        <span class="closing-highlight">성경 한 권이면 충분합니다.</span>
+    </div>
+
+    <div class="footer">
+        &copy; 예수님을 읽다, 예수님을 살다 · 정재학 목사
+    </div>
+
+</div>
+
+    <div class="nav-row"><a href="G025N0106.html">◀ 이전</a><a href="G027N1318.html">다음 ▶</a></div>
+
+
+</div>
+<a class="home-btn" href="index.html">☰ 목록</a>
+<div class="font-ctrl" aria-label="글자 크기">
+    <button type="button" onclick="fontStep(-1)" aria-label="글자 작게">가<small>−</small></button>
+    <span id="fontLv">100%</span>
+    <button type="button" onclick="fontStep(1)" aria-label="글자 크게">가<small>+</small></button>
+</div>
+<script>
+// 글자 크기: 이 기기에 저장되어 다음에 열어도 유지됩니다
+(function(){
+  var LV=[0.85,1,1.15,1.3,1.5], KEY='rj-font', c=document.querySelector('.container');
+  var i=parseInt(localStorage.getItem(KEY)||'1',10); if(!(i>=0&&i<LV.length)) i=1;
+  function apply(){ c.style.zoom=LV[i]; document.getElementById('fontLv').textContent=Math.round(LV[i]*100)+'%'; }
+  window.fontStep=function(d){ i=Math.max(0,Math.min(LV.length-1,i+d)); localStorage.setItem(KEY,i); apply(); };
+  apply();
+})();
+</script>
+
+<script>
+// 성경 듣기: 임시로 기기의 음성 읽기 기능을 사용합니다 (추후 리딩지저스 앱 음성으로 교체 예정)
+function listen(btn, id){
+  const s = window.speechSynthesis;
+  if(!s){ alert('이 기기에서는 음성 읽기를 지원하지 않습니다.'); return; }
+  const wasOn = btn.classList.contains('on');
+  s.cancel(); document.querySelectorAll('.listen-btn.on').forEach(b=>{b.classList.remove('on'); b.textContent='🔊 듣기';});
+  if(wasOn) return;
+  const el = document.getElementById(id);
+  const text = [...el.querySelectorAll('.verse')].map(v=>v.textContent.replace(/^\s*[\d\-]+\s*/,'')).join(' ');
+  const u = new SpeechSynthesisUtterance(text); u.lang='ko-KR'; u.rate=0.95;
+  u.onend = ()=>{btn.classList.remove('on'); btn.textContent='🔊 듣기';};
+  btn.classList.add('on'); btn.textContent='⏹ 멈춤'; s.speak(u);
+}
+</script>
+</body>
+</html>

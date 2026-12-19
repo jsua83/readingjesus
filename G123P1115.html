@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>예수님을 읽다, 예수님을 살다 · Reading Jesus 123 · 잠언 11~15장</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+            font-size: 20px; 
+            line-height: 1.9;
+            color: #222222;
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* --- 1. 상단 타이틀 섹션 --- */
+        .header-section {
+            text-align: center;
+            background-color: #1a365d;
+            color: #ffffff;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(26, 54, 93, 0.2);
+        }
+        .header-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 15px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 15px;
+        }
+        .header-section .sub-title {
+            font-size: 22px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin: 8px 0;
+        }
+
+        /* --- 공통 박스 디자인 --- */
+        .confession-box {
+            background-color: #fef8ec;
+            border: 2px solid #f6e0b5;
+            border-left: 8px solid #d69e2e;
+            padding: 20px 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .confession-title {
+            font-weight: 800;
+            color: #975a16;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-decoration: underline;
+            text-underline-position: under;
+        }
+        
+        .lords-prayer-box {
+            background-color: #ebf8ff;
+            border: 2px solid #bee3f8;
+            border-left: 8px solid #3182ce;
+        }
+        .lords-prayer-box .confession-title {
+            color: #2b6cb0;
+        }
+
+        /* --- 2. 찬송가 섹션 --- */
+        .hymn-section {
+            text-align: center;
+            margin: 50px 0;
+            background-color: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .hymn-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .hymn-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 3. 5가지 포인트 섹션 --- */
+        .points-wrapper {
+            background-color: #f0fdf4;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            border: 1px solid #bbf7d0;
+        }
+        .points-main-title {
+            color: #166534;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #86efac;
+            padding-bottom: 15px;
+        }
+        
+        .point-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 6px solid #22c55e;
+            font-size: 20px;
+        }
+        .point-title {
+            display: block;
+            font-weight: 800;
+            color: #15803d;
+            font-size: 22px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0fdf4;
+        }
+        .quote {
+            background-color: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 10px 15px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* --- 도입 문구 --- */
+        .intro-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #2b6cb0;
+            margin: 50px 0;
+            background-color: #ebf8ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* --- 4. 성경 본문 섹션 --- */
+        .bible-section {
+            margin-top: 60px;
+        }
+        .bible-main-title {
+            color: #2c5282;
+            font-size: 28px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chapter-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #c53030;
+            margin: 50px 0 20px 0;
+            background-color: #fff5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 6px solid #c53030;
+        }
+        .verse {
+            margin-bottom: 12px;
+            font-size: 22px; 
+            text-align: justify;
+        }
+        .verse-num {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-weight: bold;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .amen-text {
+            text-align: right;
+            font-weight: 800;
+            font-size: 24px;
+            color: #e53e3e;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #e2e8f0;
+        }
+
+        /* --- 5. 마무리 및 푸터 --- */
+        .closing-words {
+            text-align: center;
+            margin: 60px 0 40px 0;
+            padding: 40px 30px;
+            background-color: #2d3748;
+            color: #f7fafc;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .closing-highlight {
+            color: #ecc94b;
+            font-size: 26px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #718096;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; }
+            .header-section h1 { font-size: 24px; }
+            .header-section .sub-title { font-size: 18px; }
+            .points-main-title { font-size: 22px; }
+            .point-title { font-size: 20px; }
+            .verse { font-size: 20px; }
+        }
+    
+        .header-section .series { font-size: 18px; color: #fbd38d; letter-spacing: 2px; font-weight: 700; margin: 0 0 6px 0; }
+        .hymn-pick { text-align:left; background:#fff; border:1px dashed #a0aec0; border-radius:10px; padding:15px 20px; margin:15px auto 0; max-width:560px; font-size:18px; }
+        .hymn-pick b { color:#2b6cb0; }
+        .hymn-placeholder { margin:15px auto 0; max-width:560px; height:180px; border:2px dashed #cbd5e0; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#a0aec0; font-size:18px; background:#fff; }
+        .help-box { background:#fffaf0; border:2px solid #fbd38d; border-left:8px solid #dd6b20; border-radius:12px; padding:25px 25px; margin:40px 0; }
+        .help-title { font-size:24px; font-weight:800; color:#c05621; margin-bottom:15px; }
+        .help-box p { margin:0 0 16px 0; font-size:21px; text-align:justify; }
+        .help-box p { line-height:1.9; text-align:left; word-break:keep-all; }
+        .help-box .hl { font-weight:800; color:#1a202c; background:linear-gradient(transparent 58%, #fde68a 58%); padding:0 2px; }
+        .help-box .hl-key { font-weight:800; color:#c53030; background:linear-gradient(transparent 58%, #fed7d7 58%); padding:0 2px; }
+        .read-tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+        .rt { font-size:17px; padding:5px 12px; border-radius:20px; background:#fff; border:1px solid #fbd38d; color:#4a5568; }
+        .rt b { margin-right:4px; }
+        .rt.basic b { color:#2b6cb0; }
+        .rt.core { background:#fff5f5; border-color:#feb2b2; }
+        .rt.core b { color:#c53030; }
+        .help-theme { font-size:23px; font-weight:800; color:#1a202c; margin:4px 0 14px; padding-left:12px; border-left:5px solid #dd6b20; line-height:1.5; }
+        .src-note { font-size:15px; color:#718096; text-align:right; margin-top:5px; }
+        .listen-btn { display:inline-block; margin-left:10px; padding:2px 14px; font-size:16px; border-radius:20px; border:1px solid #3182ce; background:#ebf8ff; color:#2b6cb0; cursor:pointer; vertical-align:middle; }
+        .listen-btn.on { background:#3182ce; color:#fff; }
+        .nav-row { display:flex; justify-content:space-between; gap:10px; margin:30px 0 10px; flex-wrap:wrap; }
+        .nav-row a { flex:1; text-align:center; padding:12px; border-radius:10px; background:#edf2f7; color:#1a365d; text-decoration:none; font-weight:700; font-size:18px; }
+        .home-btn { position:fixed; right:16px; bottom:18px; z-index:50; background:#1a365d; color:#fff; text-decoration:none; font-weight:800; font-size:18px; padding:12px 20px; border-radius:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+        .font-ctrl { position:fixed; left:16px; bottom:18px; z-index:50; display:flex; align-items:center; gap:4px; background:#fff; border:1px solid #cbd5e0; border-radius:30px; padding:4px; box-shadow:0 4px 12px rgba(0,0,0,0.18); font-family:inherit; }
+        .font-ctrl button { border:none; background:#edf2f7; color:#1a365d; font-weight:800; font-size:18px; width:48px; height:40px; border-radius:22px; cursor:pointer; font-family:inherit; }
+        .font-ctrl button small { font-size:14px; margin-left:1px; }
+        .font-ctrl span { font-size:13px; color:#4a5568; min-width:40px; text-align:center; }
+        .home-btn:hover { background:#2b6cb0; }
+        body { padding-bottom:70px; }
+        .slides { display:grid; grid-template-columns:1fr; gap:18px; }
+        .slide { border-radius:10px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.12); background:#fff; position:relative; cursor:zoom-in; }
+        .slide img { width:100%; display:block; }
+        .slide .no { position:absolute; top:8px; right:10px; background:rgba(26,54,93,0.85); color:#fff; font-size:14px; padding:2px 10px; border-radius:12px; }
+        .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:99; align-items:center; justify-content:center; flex-direction:column; }
+        .lightbox.show { display:flex; }
+        .lightbox img { max-width:100vw; max-height:85vh; }
+        .lightbox .bar { color:#fff; margin-top:12px; font-size:18px; display:flex; gap:20px; align-items:center; }
+        .lightbox button { font-size:20px; padding:8px 18px; border-radius:8px; border:none; background:#e2e8f0; cursor:pointer; }
+        .sheet-head { background:#ea580c; color:#fff; font-weight:800; font-size:22px; padding:8px 15px; border-radius:6px; margin:35px 0 15px; }
+        .sheet-item { font-size:21px; margin:0 0 18px 0; line-height:2.1; }
+        .blank { display:inline-block; min-width:90px; border-bottom:2px solid #1a365d; text-align:center; color:transparent; cursor:pointer; padding:0 6px; border-radius:4px; background:#f7fafc; }
+        .blank.open { color:#c53030; font-weight:800; background:#fff5f5; }
+        .think { background:#ebf8ff; border-left:8px solid #2b6cb0; border-radius:10px; padding:18px 20px; color:#1e40af; font-weight:700; font-size:21px; margin:25px 0; }
+        .think .t { color:#c53030; font-size:22px; margin-bottom:8px; }
+        .memo { width:100%; box-sizing:border-box; min-height:90px; font-size:18px; padding:10px; border:1px solid #cbd5e0; border-radius:8px; font-family:inherit; margin:6px 0 4px; }
+        .memo-note { font-size:14px; color:#a0aec0; }
+        .week-card { border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin:20px 0; }
+        .week-card h3 { margin:0 0 12px; color:#1a365d; font-size:22px; }
+        .week-card a { display:block; padding:10px 14px; margin:6px 0; border-radius:8px; background:#f7fafc; color:#2d3748; text-decoration:none; font-size:19px; }
+        .week-card a.rj { background:#ebf8ff; font-weight:700; }
+        .week-card a.lj { background:#fff7ed; font-weight:700; }
+        .intro-card { background:#f7fafc; }
+        .intro-head { font-size:20px; font-weight:800; color:#1a365d; margin-bottom:10px; word-break:keep-all; line-height:1.5; }
+        .week-card summary { font-size:21px; font-weight:800; color:#1a365d; cursor:pointer; padding:4px 0; }
+        .week-card[open] summary { margin-bottom:10px; }
+        .week-card a.off { color:#a0aec0; font-weight:400; }
+        .week-card a.off small { font-size:14px; }
+        .week-card a.vid { background:#fff5f5; color:#9b2c2c; font-weight:700; border:1px solid #fed7d7; }
+        .vid-ic { display:inline-block; background:#e53e3e; color:#fff; border-radius:6px; font-size:13px; padding:1px 7px; margin-right:4px; vertical-align:middle; }
+
+        /* ===== 화면 크기 자동 맞춤 (휴대폰 · 태블릿 · PC) ===== */
+        html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+        img { max-width:100%; height:auto; }
+        .verse, .help-box p, .sheet-item, .closing-words, .intro-text, .help-title, .help-theme, .hymn-pick, .think { word-break:keep-all; overflow-wrap:break-word; }
+        .verse { text-align:left; padding-left:44px; text-indent:-44px; }
+        .verse-num { text-indent:0; }
+        /* 휴대폰 (세로) */
+        @media (max-width: 600px) {
+            body { padding:0; font-size:18px; }
+            .container { border-radius:0; box-shadow:none; padding:18px 14px 30px; }
+            .header-section { padding:26px 14px; border-radius:12px; }
+            .header-section h1 { font-size:23px; }
+            .chapter-title { font-size:22px; }
+            .verse { font-size:19px; line-height:1.85; }
+            .help-box { padding:18px 16px; margin:28px 0; border-left-width:6px; }
+            .help-title { font-size:21px; }
+            .help-box p { font-size:19px; }
+            .sheet-item, .think { font-size:19px; }
+            .sheet-head { font-size:20px; }
+            .home-btn { font-size:16px; padding:10px 16px; right:12px; bottom:14px; }
+        }
+        /* 작은 휴대폰 */
+        @media (max-width: 360px) {
+            .verse, .help-box p, .sheet-item { font-size:18px; }
+            .header-section h1 { font-size:21px; }
+        }
+        /* 태블릿 (갤럭시탭 · 아이패드) */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body { padding:20px 16px; }
+            .container { max-width:none; padding:36px 40px; }
+            .verse { font-size:23px; line-height:1.95; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+        /* PC · 태블릿 가로 */
+        @media (min-width: 1025px) {
+            .container { max-width:960px; padding:44px 56px; }
+            .verse { font-size:23px; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <p class="series">READING JESUS 123</p>
+        <h1>예수님을 읽다, 예수님을 살다</h1>
+        <p class="sub-title">찬송가 212장 겸손히 주를 섬길 때</p>
+        <p class="sub-title">잠언 11~15장</p>
+    </div>
+
+    <div class="confession-box">
+        <div class="confession-title">사도신경</div>
+        나는 전능하신 아버지 하나님, 천지의 창조주를 믿습니다.<br>
+        나는 그의 유일하신 아들, 우리 주 예수 그리스도를 믿습니다.<br>
+        그는 성령으로 잉태되어 동정녀 마리아에게서 나시고,<br>
+        본디오 빌라도에게 고난을 받아 십자가에 못 박혀 죽으시고,<br>
+        장사된 지 사흘만에 죽은 자 가운데서 다시 살아나셨으며,<br>
+        하늘에 오르시어 전능하신 아버지 하나님 우편에 앉아 계시다가,<br>
+        거기로 부터 살아있는 자와 죽은 자를 심판하러 오십니다.<br>
+        나는 성령을 믿으며, 거룩한 공교회와 성도의 교제와<br>
+        죄를 용서 받는 것과 몸의 부활과 영생을 믿습니다. 아멘.
+    </div>
+
+    <div class="hymn-section">
+        <div class="hymn-title">찬송가 212장 겸손히 주를 섬길 때</div>
+        <img class="hymn-image" src="img/hymn/212.jpg" alt="찬송가 212장 악보" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.outerHTML='<div class=&quot;hymn-placeholder&quot;>🎼 악보 이미지 자리</div>'}">
+        <img class="hymn-image" src="img/hymn/212-2.jpg" alt="찬송가 212장 악보 2" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+        <img class="hymn-image" src="img/hymn/212-3.jpg" alt="찬송가 212장 악보 3" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+    </div>
+
+    <div class="help-box">
+        <div class="help-title">오늘의 말씀, 잠언 11~15장을 읽기에 도움을 주는 말씀</div>
+        <div class="read-tags"><span class="rt basic"><b>기본읽기</b> 잠언 11~15장</span><span class="rt core"><b>핵심읽기</b> 잠언 15장</span></div>
+        <div class="help-theme">유순한 대답은 분노를 쉬게 하여도</div>
+
+        <p>11~15장은 의인과 악인의 길을 계속 비교합니다. <strong class="hl-key">속이는 저울은 여호와께서 미워하시나 공평한 추는 그가 기뻐하시느니라</strong> <strong class="hl-key">교만이 오면 욕도 오거니와 겸손한 자에게는 지혜가 있느니라</strong></p>
+        <p>잠언은 이 교훈을 <strong class="hl">영원의 관점</strong>에서 보게 합니다. <strong class="hl-key">재물은 진노하시는 날에 무익하나 공의는 죽음에서 건지느니라</strong> <strong class="hl-key">흩어 구제하여도 더욱 부하게 되는 일이 있나니</strong> 보이지 않는 것을 믿음으로 보는 것이 지혜입니다.</p>
+        <p>말은 사람을 살리기도 하고 상하게도 합니다. <strong class="hl-key">칼로 찌름 같이 함부로 말하는 자가 있거니와 지혜로운 자의 혀는 양약과 같으니라</strong> <strong class="hl-key">유순한 대답은 분노를 쉬게 하여도 과격한 말은 노를 격동하느니라</strong> <strong class="hl-key">지혜로운 자와 동행하면 지혜를 얻고 미련한 자와 사귀면 해를 받느니라</strong></p>
+        <p><strong class="hl-key">어떤 길은 사람이 보기에 바르나 필경은 사망의 길이니라</strong> 그러나 <strong class="hl-key">여호와를 경외하는 것은 생명의 샘이니 사망의 그물에서 벗어나게 하느니라</strong> 사망의 길에서 우리를 건지시려고 <strong class="hl">예수님은 친히 길이요 생명</strong>이 되셨습니다(요 14:6). <strong class="hl-key">여호와를 경외하는 것은 지혜의 훈계라 겸손은 존귀의 길잡이니라</strong></p>
+    </div>
+
+    <div class="bible-section">
+        <h2 class="bible-main-title">📖 성경 본문 읽기</h2>
+        <div class="chapter-title">잠언 11장 (1~31절)<button class="listen-btn" onclick="listen(this,'ch11')">🔊 듣기</button></div>
+        <div id="ch11">
+        <div class="verse"><span class="verse-num">1</span> 속이는 저울은 여호와께서 미워하시나 공평한 추는 그가 기뻐하시느니라</div>
+        <div class="verse"><span class="verse-num">2</span> 교만이 오면 욕도 오거니와 겸손한 자에게는 지혜가 있느니라</div>
+        <div class="verse"><span class="verse-num">3</span> 정직한 자의 성실은 자기를 인도하거니와 사악한 자의 패역은 자기를 망하게 하느니라</div>
+        <div class="verse"><span class="verse-num">4</span> 재물은 진노하시는 날에 무익하나 공의는 죽음에서 건지느니라</div>
+        <div class="verse"><span class="verse-num">5</span> 완전한 자의 공의는 자기의 길을 곧게 하려니와 악한 자는 자기의 악으로 말미암아 넘어지리라</div>
+        <div class="verse"><span class="verse-num">6</span> 정직한 자의 공의는 자기를 건지려니와 사악한 자는 자기의 악에 잡히리라</div>
+        <div class="verse"><span class="verse-num">7</span> 악인은 죽을 때에 그 소망이 끊어지나니 불의의 소망이 없어지느니라</div>
+        <div class="verse"><span class="verse-num">8</span> 의인은 환난에서 구원을 얻으나 악인은 자기의 길로 가느니라</div>
+        <div class="verse"><span class="verse-num">9</span> 악인은 입으로 그의 이웃을 망하게 하여도 의인은 그의 지식으로 말미암아 구원을 얻느니라</div>
+        <div class="verse"><span class="verse-num">10</span> 의인이 형통하면 성읍이 즐거워하고 악인이 패망하면 기뻐 외치느니라</div>
+        <div class="verse"><span class="verse-num">11</span> 성읍은 정직한 자의 축복으로 인하여 진흥하고 악한 자의 입으로 말미암아 무너지느니라</div>
+        <div class="verse"><span class="verse-num">12</span> 지혜 없는 자는 그의 이웃을 멸시하나 명철한 자는 잠잠하느니라</div>
+        <div class="verse"><span class="verse-num">13</span> 두루 다니며 한담하는 자는 남의 비밀을 누설하나 마음이 신실한 자는 그런 것을 숨기느니라</div>
+        <div class="verse"><span class="verse-num">14</span> 지략이 없으면 백성이 망하여도 지략이 많으면 평안을 누리느니라</div>
+        <div class="verse"><span class="verse-num">15</span> 타인을 위하여 보증이 되는 자는 손해를 당하여도 보증이 되기를 싫어하는 자는 평안하니라</div>
+        <div class="verse"><span class="verse-num">16</span> 유덕한 여자는 존영을 얻고 근면한 남자는 재물을 얻느니라</div>
+        <div class="verse"><span class="verse-num">17</span> 인자한 자는 자기의 영혼을 이롭게 하고 잔인한 자는 자기의 몸을 해롭게 하느니라</div>
+        <div class="verse"><span class="verse-num">18</span> 악인의 삯은 허무하되 공의를 뿌린 자의 상은 확실하니라</div>
+        <div class="verse"><span class="verse-num">19</span> 공의를 굳게 지키는 자는 생명에 이르고 악을 따르는 자는 사망에 이르느니라</div>
+        <div class="verse"><span class="verse-num">20</span> 마음이 굽은 자는 여호와께 미움을 받아도 행위가 온전한 자는 그의 기뻐하심을 받느니라</div>
+        <div class="verse"><span class="verse-num">21</span> 악인은 피차 손을 잡을지라도 벌을 면하지 못할 것이나 의인의 자손은 구원을 얻으리라</div>
+        <div class="verse"><span class="verse-num">22</span> 아름다운 여인이 삼가지 아니하는 것은 마치 돼지 코에 금 고리 같으니라</div>
+        <div class="verse"><span class="verse-num">23</span> 의인의 소원은 오직 선하나 악인의 소망은 진노를 이루느니라</div>
+        <div class="verse"><span class="verse-num">24</span> 흩어 구제하여도 더욱 부하게 되는 일이 있나니 과도히 아껴도 가난하게 될 뿐이니라</div>
+        <div class="verse"><span class="verse-num">25</span> 구제를 좋아하는 자는 풍족하여질 것이요 남을 윤택하게 하는 자는 자기도 윤택하여지리라</div>
+        <div class="verse"><span class="verse-num">26</span> 곡식을 내놓지 아니하는 자는 백성에게 저주를 받을 것이나 파는 자는 그의 머리에 복이 임하리라</div>
+        <div class="verse"><span class="verse-num">27</span> 선을 간절히 구하는 자는 은총을 얻으려니와 악을 더듬어 찾는 자에게는 악이 임하리라</div>
+        <div class="verse"><span class="verse-num">28</span> 자기의 재물을 의지하는 자는 패망하려니와 의인은 푸른 잎사귀 같아서 번성하리라</div>
+        <div class="verse"><span class="verse-num">29</span> 자기 집을 해롭게 하는 자의 소득은 바람이라 미련한 자는 마음이 지혜로운 자의 종이 되리라</div>
+        <div class="verse"><span class="verse-num">30</span> 의인의 열매는 생명 나무라 지혜로운 자는 사람을 얻느니라</div>
+        <div class="verse"><span class="verse-num">31</span> 보라 의인이라도 이 세상에서 보응을 받겠거든 하물며 악인과 죄인이리요</div>
+        </div>
+        <div class="chapter-title">잠언 12장 (1~28절)<button class="listen-btn" onclick="listen(this,'ch12')">🔊 듣기</button></div>
+        <div id="ch12">
+        <div class="verse"><span class="verse-num">1</span> 훈계를 좋아하는 자는 지식을 좋아하거니와 징계를 싫어하는 자는 짐승과 같으니라</div>
+        <div class="verse"><span class="verse-num">2</span> 선인은 여호와께 은총을 받으려니와 악을 꾀하는 자는 정죄하심을 받으리라</div>
+        <div class="verse"><span class="verse-num">3</span> 사람이 악으로서 굳게 서지 못하거니와 의인의 뿌리는 움직이지 아니하느니라</div>
+        <div class="verse"><span class="verse-num">4</span> 어진 여인은 그 지아비의 면류관이나 욕을 끼치는 여인은 그 지아비의 뼈가 썩음 같게 하느니라</div>
+        <div class="verse"><span class="verse-num">5</span> 의인의 생각은 정직하여도 악인의 도모는 속임이니라</div>
+        <div class="verse"><span class="verse-num">6</span> 악인의 말은 사람을 엿보아 피를 흘리자 하는 것이거니와 정직한 자의 입은 사람을 구원하느니라</div>
+        <div class="verse"><span class="verse-num">7</span> 악인은 엎드러져서 소멸되려니와 의인의 집은 서 있으리라</div>
+        <div class="verse"><span class="verse-num">8</span> 사람은 그 지혜대로 칭찬을 받으려니와 마음이 굽은 자는 멸시를 받으리라</div>
+        <div class="verse"><span class="verse-num">9</span> 비천히 여김을 받을지라도 종을 부리는 자는 스스로 높은 체하고도 음식이 핍절한 자보다 나으니라</div>
+        <div class="verse"><span class="verse-num">10</span> 의인은 자기의 가축의 생명을 돌보나 악인의 긍휼은 잔인이니라</div>
+        <div class="verse"><span class="verse-num">11</span> 자기의 토지를 경작하는 자는 먹을 것이 많거니와 방탕한 것을 따르는 자는 지혜가 없느니라</div>
+        <div class="verse"><span class="verse-num">12</span> 악인은 불의의 이익을 탐하나 의인은 그 뿌리로 말미암아 결실하느니라</div>
+        <div class="verse"><span class="verse-num">13</span> 악인은 입술의 허물로 말미암아 그물에 걸려도 의인은 환난에서 벗어나느니라</div>
+        <div class="verse"><span class="verse-num">14</span> 사람은 입의 열매로 말미암아 복록에 족하며 그 손이 행하는 대로 자기가 받느니라</div>
+        <div class="verse"><span class="verse-num">15</span> 미련한 자는 자기 행위를 바른 줄로 여기나 지혜로운 자는 권고를 듣느니라</div>
+        <div class="verse"><span class="verse-num">16</span> 미련한 자는 당장 분노를 나타내거니와 슬기로운 자는 수욕을 참느니라</div>
+        <div class="verse"><span class="verse-num">17</span> 진리를 말하는 자는 의를 나타내어도 거짓 증인은 속이는 말을 하느니라</div>
+        <div class="verse"><span class="verse-num">18</span> 칼로 찌름 같이 함부로 말하는 자가 있거니와 지혜로운 자의 혀는 양약과 같으니라</div>
+        <div class="verse"><span class="verse-num">19</span> 진실한 입술은 영원히 보존되거니와 거짓 혀는 잠시 동안만 있을 뿐이니라</div>
+        <div class="verse"><span class="verse-num">20</span> 악을 꾀하는 자의 마음에는 속임이 있고 화평을 의논하는 자에게는 희락이 있느니라</div>
+        <div class="verse"><span class="verse-num">21</span> 의인에게는 어떤 재앙도 임하지 아니하려니와 악인에게는 앙화가 가득하리라</div>
+        <div class="verse"><span class="verse-num">22</span> 거짓 입술은 여호와께 미움을 받아도 진실하게 행하는 자는 그의 기뻐하심을 받느니라</div>
+        <div class="verse"><span class="verse-num">23</span> 슬기로운 자는 지식을 감추어도 미련한 자의 마음은 미련한 것을 전파하느니라</div>
+        <div class="verse"><span class="verse-num">24</span> 부지런한 자의 손은 사람을 다스리게 되어도 게으른 자는 부림을 받느니라</div>
+        <div class="verse"><span class="verse-num">25</span> 근심이 사람의 마음에 있으면 그것으로 번뇌하게 되나 선한 말은 그것을 즐겁게 하느니라</div>
+        <div class="verse"><span class="verse-num">26</span> 의인은 그 이웃의 인도자가 되나 악인의 소행은 자신을 미혹하느니라</div>
+        <div class="verse"><span class="verse-num">27</span> 게으른 자는 그 잡을 것도 사냥하지 아니하나니 사람의 부귀는 부지런한 것이니라</div>
+        <div class="verse"><span class="verse-num">28</span> 공의로운 길에 생명이 있나니 그 길에는 사망이 없느니라</div>
+        </div>
+        <div class="chapter-title">잠언 13장 (1~25절)<button class="listen-btn" onclick="listen(this,'ch13')">🔊 듣기</button></div>
+        <div id="ch13">
+        <div class="verse"><span class="verse-num">1</span> 지혜로운 아들은 아비의 훈계를 들으나 거만한 자는 꾸지람을 즐겨 듣지 아니하느니라</div>
+        <div class="verse"><span class="verse-num">2</span> 사람은 입의 열매로 인하여 복록을 누리거니와 마음이 궤사한 자는 강포를 당하느니라</div>
+        <div class="verse"><span class="verse-num">3</span> 입을 지키는 자는 자기의 생명을 보전하나 입술을 크게 벌리는 자에게는 멸망이 오느니라</div>
+        <div class="verse"><span class="verse-num">4</span> 게으른 자는 마음으로 원하여도 얻지 못하나 부지런한 자의 마음은 풍족함을 얻느니라</div>
+        <div class="verse"><span class="verse-num">5</span> 의인은 거짓말을 미워하나 악인은 행위가 흉악하여 부끄러운 데에 이르느니라</div>
+        <div class="verse"><span class="verse-num">6</span> 공의는 행실이 정직한 자를 보호하고 악은 죄인을 패망하게 하느니라</div>
+        <div class="verse"><span class="verse-num">7</span> 스스로 부한 체하여도 아무 것도 없는 자가 있고 스스로 가난한 체하여도 재물이 많은 자가 있느니라</div>
+        <div class="verse"><span class="verse-num">8</span> 사람의 재물이 자기 생명의 속전일 수 있으나 가난한 자는 협박을 받을 일이 없느니라</div>
+        <div class="verse"><span class="verse-num">9</span> 의인의 빛은 환하게 빛나고 악인의 등불은 꺼지느니라</div>
+        <div class="verse"><span class="verse-num">10</span> 교만에서는 다툼만 일어날 뿐이라 권면을 듣는 자는 지혜가 있느니라</div>
+        <div class="verse"><span class="verse-num">11</span> 망령되이 얻은 재물은 줄어가고 손으로 모은 것은 늘어가느니라</div>
+        <div class="verse"><span class="verse-num">12</span> 소망이 더디 이루어지면 그것이 마음을 상하게 하거니와 소원이 이루어지는 것은 곧 생명 나무니라</div>
+        <div class="verse"><span class="verse-num">13</span> 말씀을 멸시하는 자는 자기에게 패망을 이루고 계명을 두려워하는 자는 상을 받느니라</div>
+        <div class="verse"><span class="verse-num">14</span> 지혜 있는 자의 교훈은 생명의 샘이니 사망의 그물에서 벗어나게 하느니라</div>
+        <div class="verse"><span class="verse-num">15</span> 선한 지혜는 은혜를 베푸나 사악한 자의 길은 험하니라</div>
+        <div class="verse"><span class="verse-num">16</span> 무릇 슬기로운 자는 지식으로 행하거니와 미련한 자는 자기의 미련한 것을 나타내느니라</div>
+        <div class="verse"><span class="verse-num">17</span> 악한 사자는 재앙에 빠져도 충성된 사신은 양약이 되느니라</div>
+        <div class="verse"><span class="verse-num">18</span> 훈계를 저버리는 자에게는 궁핍과 수욕이 이르거니와 경계를 받는 자는 존영을 받느니라</div>
+        <div class="verse"><span class="verse-num">19</span> 소원을 성취하면 마음에 달아도 미련한 자는 악에서 떠나기를 싫어하느니라</div>
+        <div class="verse"><span class="verse-num">20</span> 지혜로운 자와 동행하면 지혜를 얻고 미련한 자와 사귀면 해를 받느니라</div>
+        <div class="verse"><span class="verse-num">21</span> 재앙은 죄인을 따르고 선한 보응은 의인에게 이르느니라</div>
+        <div class="verse"><span class="verse-num">22</span> 선인은 그 산업을 자자 손손에게 끼쳐도 죄인의 재물은 의인을 위하여 쌓이느니라</div>
+        <div class="verse"><span class="verse-num">23</span> 가난한 자는 밭을 경작함으로 양식이 많아지거니와 불의로 말미암아 가산을 탕진하는 자가 있느니라</div>
+        <div class="verse"><span class="verse-num">24</span> 매를 아끼는 자는 그의 자식을 미워함이라 자식을 사랑하는 자는 근실히 징계하느니라</div>
+        <div class="verse"><span class="verse-num">25</span> 의인은 포식하여도 악인의 배는 주리느니라</div>
+        </div>
+        <div class="chapter-title">잠언 14장 (1~35절)<button class="listen-btn" onclick="listen(this,'ch14')">🔊 듣기</button></div>
+        <div id="ch14">
+        <div class="verse"><span class="verse-num">1</span> 지혜로운 여인은 자기 집을 세우되 미련한 여인은 자기 손으로 그것을 허느니라</div>
+        <div class="verse"><span class="verse-num">2</span> 정직하게 행하는 자는 여호와를 경외하여도 패역하게 행하는 자는 여호와를 경멸하느니라</div>
+        <div class="verse"><span class="verse-num">3</span> 미련한 자는 교만하여 입으로 매를 자청하고 지혜로운 자의 입술은 자기를 보전하느니라</div>
+        <div class="verse"><span class="verse-num">4</span> 소가 없으면 구유는 깨끗하려니와 소의 힘으로 얻는 것이 많으니라</div>
+        <div class="verse"><span class="verse-num">5</span> 신실한 증인은 거짓말을 아니하여도 거짓 증인은 거짓말을 뱉느니라</div>
+        <div class="verse"><span class="verse-num">6</span> 거만한 자는 지혜를 구하여도 얻지 못하거니와 명철한 자는 지식 얻기가 쉬우니라</div>
+        <div class="verse"><span class="verse-num">7</span> 너는 미련한 자의 앞을 떠나라 그 입술에 지식 있음을 보지 못함이니라</div>
+        <div class="verse"><span class="verse-num">8</span> 슬기로운 자의 지혜는 자기의 길을 아는 것이라도 미련한 자의 어리석음은 속이는 것이니라</div>
+        <div class="verse"><span class="verse-num">9</span> 미련한 자는 죄를 심상히 여겨도 정직한 자 중에는 은혜가 있느니라</div>
+        <div class="verse"><span class="verse-num">10</span> 마음의 고통은 자기가 알고 마음의 즐거움은 타인이 참여하지 못하느니라</div>
+        <div class="verse"><span class="verse-num">11</span> 악한 자의 집은 망하겠고 정직한 자의 장막은 흥하리라</div>
+        <div class="verse"><span class="verse-num">12</span> 어떤 길은 사람이 보기에 바르나 필경은 사망의 길이니라</div>
+        <div class="verse"><span class="verse-num">13</span> 웃을 때에도 마음에 슬픔이 있고 즐거움의 끝에도 근심이 있느니라</div>
+        <div class="verse"><span class="verse-num">14</span> 마음이 굽은 자는 자기 행위로 보응이 가득하겠고 선한 사람도 자기의 행위로 그러하리라</div>
+        <div class="verse"><span class="verse-num">15</span> 어리석은 자는 온갖 말을 믿으나 슬기로운 자는 자기의 행동을 삼가느니라</div>
+        <div class="verse"><span class="verse-num">16</span> 지혜로운 자는 두려워하여 악을 떠나나 어리석은 자는 방자하여 스스로 믿느니라</div>
+        <div class="verse"><span class="verse-num">17</span> 노하기를 속히 하는 자는 어리석은 일을 행하고 악한 계교를 꾀하는 자는 미움을 받느니라</div>
+        <div class="verse"><span class="verse-num">18</span> 어리석은 자는 어리석음으로 기업을 삼아도 슬기로운 자는 지식으로 면류관을 삼느니라</div>
+        <div class="verse"><span class="verse-num">19</span> 악인은 선인 앞에 엎드리고 불의한 자는 의인의 문에 엎드리느니라</div>
+        <div class="verse"><span class="verse-num">20</span> 가난한 자는 이웃에게도 미움을 받게 되나 부요한 자는 친구가 많으니라</div>
+        <div class="verse"><span class="verse-num">21</span> 이웃을 업신여기는 자는 죄를 범하는 자요 빈곤한 자를 불쌍히 여기는 자는 복이 있는 자니라</div>
+        <div class="verse"><span class="verse-num">22</span> 악을 도모하는 자는 잘못 가는 것이 아니냐 선을 도모하는 자에게는 인자와 진리가 있으리라</div>
+        <div class="verse"><span class="verse-num">23</span> 모든 수고에는 이익이 있어도 입술의 말은 궁핍을 이룰 뿐이니라</div>
+        <div class="verse"><span class="verse-num">24</span> 지혜로운 자의 재물은 그의 면류관이요 미련한 자의 소유는 다만 미련한 것이니라</div>
+        <div class="verse"><span class="verse-num">25</span> 진실한 증인은 사람의 생명을 구원하여도 거짓말을 뱉는 사람은 속이느니라</div>
+        <div class="verse"><span class="verse-num">26</span> 여호와를 경외하는 자에게는 견고한 의뢰가 있나니 그 자녀들에게 피난처가 있으리라</div>
+        <div class="verse"><span class="verse-num">27</span> 여호와를 경외하는 것은 생명의 샘이니 사망의 그물에서 벗어나게 하느니라</div>
+        <div class="verse"><span class="verse-num">28</span> 백성이 많은 것은 왕의 영광이요 백성이 적은 것은 주권자의 패망이니라</div>
+        <div class="verse"><span class="verse-num">29</span> 노하기를 더디 하는 자는 크게 명철하여도 마음이 조급한 자는 어리석음을 나타내느니라</div>
+        <div class="verse"><span class="verse-num">30</span> 평온한 마음은 육신의 생명이나 시기는 뼈를 썩게 하느니라</div>
+        <div class="verse"><span class="verse-num">31</span> 가난한 사람을 학대하는 자는 그를 지으신 이를 멸시하는 자요 궁핍한 사람을 불쌍히 여기는 자는 주를 공경하는 자니라</div>
+        <div class="verse"><span class="verse-num">32</span> 악인은 그의 환난에 엎드러져도 의인은 그의 죽음에도 소망이 있느니라</div>
+        <div class="verse"><span class="verse-num">33</span> 지혜는 명철한 자의 마음에 머물거니와 미련한 자의 속에 있는 것은 나타나느니라</div>
+        <div class="verse"><span class="verse-num">34</span> 공의는 나라를 영화롭게 하고 죄는 백성을 욕되게 하느니라</div>
+        <div class="verse"><span class="verse-num">35</span> 슬기롭게 행하는 신하는 왕에게 은총을 입고 욕을 끼치는 신하는 그의 진노를 당하느니라</div>
+        </div>
+        <div class="chapter-title">잠언 15장 (1~33절)<button class="listen-btn" onclick="listen(this,'ch15')">🔊 듣기</button></div>
+        <div id="ch15">
+        <div class="verse"><span class="verse-num">1</span> 유순한 대답은 분노를 쉬게 하여도 과격한 말은 노를 격동하느니라</div>
+        <div class="verse"><span class="verse-num">2</span> 지혜 있는 자의 혀는 지식을 선히 베풀고 미련한 자의 입은 미련한 것을 쏟느니라</div>
+        <div class="verse"><span class="verse-num">3</span> 여호와의 눈은 어디서든지 악인과 선인을 감찰하시느니라</div>
+        <div class="verse"><span class="verse-num">4</span> 온순한 혀는 곧 생명 나무이지만 패역한 혀는 마음을 상하게 하느니라</div>
+        <div class="verse"><span class="verse-num">5</span> 아비의 훈계를 업신여기는 자는 미련한 자요 경계를 받는 자는 슬기를 얻을 자니라</div>
+        <div class="verse"><span class="verse-num">6</span> 의인의 집에는 많은 보물이 있어도 악인의 소득은 고통이 되느니라</div>
+        <div class="verse"><span class="verse-num">7</span> 지혜로운 자의 입술은 지식을 전파하여도 미련한 자의 마음은 정함이 없느니라</div>
+        <div class="verse"><span class="verse-num">8</span> 악인의 제사는 여호와께서 미워하셔도 정직한 자의 기도는 그가 기뻐하시느니라</div>
+        <div class="verse"><span class="verse-num">9</span> 악인의 길은 여호와께서 미워하셔도 공의를 따라가는 자는 그가 사랑하시느니라</div>
+        <div class="verse"><span class="verse-num">10</span> 도를 배반하는 자는 엄한 징계를 받을 것이요 견책을 싫어하는 자는 죽을 것이니라</div>
+        <div class="verse"><span class="verse-num">11</span> 스올과 아바돈도 여호와의 앞에 드러나거든 하물며 사람의 마음이리요</div>
+        <div class="verse"><span class="verse-num">12</span> 거만한 자는 견책 받기를 좋아하지 아니하며 지혜 있는 자에게로 가지도 아니하느니라</div>
+        <div class="verse"><span class="verse-num">13</span> 마음의 즐거움은 얼굴을 빛나게 하여도 마음의 근심은 심령을 상하게 하느니라</div>
+        <div class="verse"><span class="verse-num">14</span> 명철한 자의 마음은 지식을 요구하고 미련한 자의 입은 미련한 것을 즐기느니라</div>
+        <div class="verse"><span class="verse-num">15</span> 고난 받는 자는 그 날이 다 험악하나 마음이 즐거운 자는 항상 잔치하느니라</div>
+        <div class="verse"><span class="verse-num">16</span> 가산이 적어도 여호와를 경외하는 것이 크게 부하고 번뇌하는 것보다 나으니라</div>
+        <div class="verse"><span class="verse-num">17</span> 채소를 먹으며 서로 사랑하는 것이 살진 소를 먹으며 서로 미워하는 것보다 나으니라</div>
+        <div class="verse"><span class="verse-num">18</span> 분을 쉽게 내는 자는 다툼을 일으켜도 노하기를 더디 하는 자는 시비를 그치게 하느니라</div>
+        <div class="verse"><span class="verse-num">19</span> 게으른 자의 길은 가시 울타리 같으나 정직한 자의 길은 대로니라</div>
+        <div class="verse"><span class="verse-num">20</span> 지혜로운 아들은 아비를 즐겁게 하여도 미련한 자는 어미를 업신여기느니라</div>
+        <div class="verse"><span class="verse-num">21</span> 무지한 자는 미련한 것을 즐겨 하여도 명철한 자는 그 길을 바르게 하느니라</div>
+        <div class="verse"><span class="verse-num">22</span> 의논이 없으면 경영이 무너지고 지략이 많으면 경영이 성립하느니라</div>
+        <div class="verse"><span class="verse-num">23</span> 사람은 그 입의 대답으로 말미암아 기쁨을 얻나니 때에 맞는 말이 얼마나 아름다운고</div>
+        <div class="verse"><span class="verse-num">24</span> 지혜로운 자는 위로 향한 생명 길로 말미암음으로 그 아래에 있는 스올을 떠나게 되느니라</div>
+        <div class="verse"><span class="verse-num">25</span> 여호와는 교만한 자의 집을 허시며 과부의 지계를 정하시느니라</div>
+        <div class="verse"><span class="verse-num">26</span> 악한 꾀는 여호와께서 미워하시나 선한 말은 정결하니라</div>
+        <div class="verse"><span class="verse-num">27</span> 이익을 탐하는 자는 자기 집을 해롭게 하나 뇌물을 싫어하는 자는 살게 되느니라</div>
+        <div class="verse"><span class="verse-num">28</span> 의인의 마음은 대답할 말을 깊이 생각하여도 악인의 입은 악을 쏟느니라</div>
+        <div class="verse"><span class="verse-num">29</span> 여호와는 악인을 멀리 하시고 의인의 기도를 들으시느니라</div>
+        <div class="verse"><span class="verse-num">30</span> 눈이 밝은 것은 마음을 기쁘게 하고 좋은 기별은 뼈를 윤택하게 하느니라</div>
+        <div class="verse"><span class="verse-num">31</span> 생명의 경계를 듣는 귀는 지혜로운 자 가운데에 있느니라</div>
+        <div class="verse"><span class="verse-num">32</span> 훈계 받기를 싫어하는 자는 자기의 영혼을 경히 여김이라 견책을 달게 받는 자는 지식을 얻느니라</div>
+        <div class="verse"><span class="verse-num">33</span> 여호와를 경외하는 것은 지혜의 훈계라 겸손은 존귀의 길잡이니라</div>
+        </div>
+        <p class="amen-text">
+            이 말씀은 살아계신 하나님의 말씀입니다. 아멘
+        </p>
+    </div>
+
+    <div class="confession-box lords-prayer-box">
+        <div class="confession-title">주기도문</div>
+        하늘에 계신 우리 아버지,<br>
+        아버지의 이름을 거룩하게 하시며 아버지의 나라가 오게 하시며,<br>
+        아버지의 뜻이 하늘에서와 같이 땅에서도 이루어지게 하소서.<br>
+        오늘 우리에게 일용할 양식을 주시고,<br>
+        우리가 우리에게 잘못한 사람을 용서하여 준 것같이 우리 죄를 용서하여 주시고,<br>
+        우리를 시험에 빠지지 않게 하시고 악에서 구하소서.<br>
+        나라와 권능과 영광이 영원히 아버지의 것입니다. 아멘.
+    </div>
+
+    <div class="closing-words">
+        모든 성경은 유익합니다.<br>
+        모든 성경을 모든 가정에서<br>
+        성경 말씀을 읽고 듣게 되면 성경말씀은 마음판에 새겨져 삶이 말씀을 증거할 것입니다.<br>
+        <span class="closing-highlight">성경 한 권이면 충분합니다.</span>
+    </div>
+
+    <div class="footer">
+        &copy; 예수님을 읽다, 예수님을 살다 · 정재학 목사
+    </div>
+
+</div>
+
+    <div class="nav-row"><a href="G122P0610.html">◀ 이전</a><a href="G124P1620.html">다음 ▶</a></div>
+
+
+</div>
+<a class="home-btn" href="index.html">☰ 목록</a>
+<div class="font-ctrl" aria-label="글자 크기">
+    <button type="button" onclick="fontStep(-1)" aria-label="글자 작게">가<small>−</small></button>
+    <span id="fontLv">100%</span>
+    <button type="button" onclick="fontStep(1)" aria-label="글자 크게">가<small>+</small></button>
+</div>
+<script>
+// 글자 크기: 이 기기에 저장되어 다음에 열어도 유지됩니다
+(function(){
+  var LV=[0.85,1,1.15,1.3,1.5], KEY='rj-font', c=document.querySelector('.container');
+  var i=parseInt(localStorage.getItem(KEY)||'1',10); if(!(i>=0&&i<LV.length)) i=1;
+  function apply(){ c.style.zoom=LV[i]; document.getElementById('fontLv').textContent=Math.round(LV[i]*100)+'%'; }
+  window.fontStep=function(d){ i=Math.max(0,Math.min(LV.length-1,i+d)); localStorage.setItem(KEY,i); apply(); };
+  apply();
+})();
+</script>
+
+<script>
+// 성경 듣기: 임시로 기기의 음성 읽기 기능을 사용합니다 (추후 리딩지저스 앱 음성으로 교체 예정)
+function listen(btn, id){
+  const s = window.speechSynthesis;
+  if(!s){ alert('이 기기에서는 음성 읽기를 지원하지 않습니다.'); return; }
+  const wasOn = btn.classList.contains('on');
+  s.cancel(); document.querySelectorAll('.listen-btn.on').forEach(b=>{b.classList.remove('on'); b.textContent='🔊 듣기';});
+  if(wasOn) return;
+  const el = document.getElementById(id);
+  const text = [...el.querySelectorAll('.verse')].map(v=>v.textContent.replace(/^\s*[\d\-]+\s*/,'')).join(' ');
+  const u = new SpeechSynthesisUtterance(text); u.lang='ko-KR'; u.rate=0.95;
+  u.onend = ()=>{btn.classList.remove('on'); btn.textContent='🔊 듣기';};
+  btn.classList.add('on'); btn.textContent='⏹ 멈춤'; s.speak(u);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>예수님을 읽다, 예수님을 살다 · Reading Jesus 232 · 고린도전서 13~16장</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+            font-size: 20px; 
+            line-height: 1.9;
+            color: #222222;
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* --- 1. 상단 타이틀 섹션 --- */
+        .header-section {
+            text-align: center;
+            background-color: #1a365d;
+            color: #ffffff;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(26, 54, 93, 0.2);
+        }
+        .header-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 15px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 15px;
+        }
+        .header-section .sub-title {
+            font-size: 22px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin: 8px 0;
+        }
+
+        /* --- 공통 박스 디자인 --- */
+        .confession-box {
+            background-color: #fef8ec;
+            border: 2px solid #f6e0b5;
+            border-left: 8px solid #d69e2e;
+            padding: 20px 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .confession-title {
+            font-weight: 800;
+            color: #975a16;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-decoration: underline;
+            text-underline-position: under;
+        }
+        
+        .lords-prayer-box {
+            background-color: #ebf8ff;
+            border: 2px solid #bee3f8;
+            border-left: 8px solid #3182ce;
+        }
+        .lords-prayer-box .confession-title {
+            color: #2b6cb0;
+        }
+
+        /* --- 2. 찬송가 섹션 --- */
+        .hymn-section {
+            text-align: center;
+            margin: 50px 0;
+            background-color: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .hymn-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .hymn-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 3. 5가지 포인트 섹션 --- */
+        .points-wrapper {
+            background-color: #f0fdf4;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            border: 1px solid #bbf7d0;
+        }
+        .points-main-title {
+            color: #166534;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #86efac;
+            padding-bottom: 15px;
+        }
+        
+        .point-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 6px solid #22c55e;
+            font-size: 20px;
+        }
+        .point-title {
+            display: block;
+            font-weight: 800;
+            color: #15803d;
+            font-size: 22px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0fdf4;
+        }
+        .quote {
+            background-color: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 10px 15px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* --- 도입 문구 --- */
+        .intro-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #2b6cb0;
+            margin: 50px 0;
+            background-color: #ebf8ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* --- 4. 성경 본문 섹션 --- */
+        .bible-section {
+            margin-top: 60px;
+        }
+        .bible-main-title {
+            color: #2c5282;
+            font-size: 28px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chapter-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #c53030;
+            margin: 50px 0 20px 0;
+            background-color: #fff5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 6px solid #c53030;
+        }
+        .verse {
+            margin-bottom: 12px;
+            font-size: 22px; 
+            text-align: justify;
+        }
+        .verse-num {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-weight: bold;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .amen-text {
+            text-align: right;
+            font-weight: 800;
+            font-size: 24px;
+            color: #e53e3e;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #e2e8f0;
+        }
+
+        /* --- 5. 마무리 및 푸터 --- */
+        .closing-words {
+            text-align: center;
+            margin: 60px 0 40px 0;
+            padding: 40px 30px;
+            background-color: #2d3748;
+            color: #f7fafc;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .closing-highlight {
+            color: #ecc94b;
+            font-size: 26px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #718096;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; }
+            .header-section h1 { font-size: 24px; }
+            .header-section .sub-title { font-size: 18px; }
+            .points-main-title { font-size: 22px; }
+            .point-title { font-size: 20px; }
+            .verse { font-size: 20px; }
+        }
+    
+        .header-section .series { font-size: 18px; color: #fbd38d; letter-spacing: 2px; font-weight: 700; margin: 0 0 6px 0; }
+        .hymn-pick { text-align:left; background:#fff; border:1px dashed #a0aec0; border-radius:10px; padding:15px 20px; margin:15px auto 0; max-width:560px; font-size:18px; }
+        .hymn-pick b { color:#2b6cb0; }
+        .hymn-placeholder { margin:15px auto 0; max-width:560px; height:180px; border:2px dashed #cbd5e0; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#a0aec0; font-size:18px; background:#fff; }
+        .help-box { background:#fffaf0; border:2px solid #fbd38d; border-left:8px solid #dd6b20; border-radius:12px; padding:25px 25px; margin:40px 0; }
+        .help-title { font-size:24px; font-weight:800; color:#c05621; margin-bottom:15px; }
+        .help-box p { margin:0 0 16px 0; font-size:21px; text-align:justify; }
+        .help-box p { line-height:1.9; text-align:left; word-break:keep-all; }
+        .help-box .hl { font-weight:800; color:#1a202c; background:linear-gradient(transparent 58%, #fde68a 58%); padding:0 2px; }
+        .help-box .hl-key { font-weight:800; color:#c53030; background:linear-gradient(transparent 58%, #fed7d7 58%); padding:0 2px; }
+        .read-tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+        .rt { font-size:17px; padding:5px 12px; border-radius:20px; background:#fff; border:1px solid #fbd38d; color:#4a5568; }
+        .rt b { margin-right:4px; }
+        .rt.basic b { color:#2b6cb0; }
+        .rt.core { background:#fff5f5; border-color:#feb2b2; }
+        .rt.core b { color:#c53030; }
+        .help-theme { font-size:23px; font-weight:800; color:#1a202c; margin:4px 0 14px; padding-left:12px; border-left:5px solid #dd6b20; line-height:1.5; }
+        .src-note { font-size:15px; color:#718096; text-align:right; margin-top:5px; }
+        .listen-btn { display:inline-block; margin-left:10px; padding:2px 14px; font-size:16px; border-radius:20px; border:1px solid #3182ce; background:#ebf8ff; color:#2b6cb0; cursor:pointer; vertical-align:middle; }
+        .listen-btn.on { background:#3182ce; color:#fff; }
+        .nav-row { display:flex; justify-content:space-between; gap:10px; margin:30px 0 10px; flex-wrap:wrap; }
+        .nav-row a { flex:1; text-align:center; padding:12px; border-radius:10px; background:#edf2f7; color:#1a365d; text-decoration:none; font-weight:700; font-size:18px; }
+        .home-btn { position:fixed; right:16px; bottom:18px; z-index:50; background:#1a365d; color:#fff; text-decoration:none; font-weight:800; font-size:18px; padding:12px 20px; border-radius:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+        .font-ctrl { position:fixed; left:16px; bottom:18px; z-index:50; display:flex; align-items:center; gap:4px; background:#fff; border:1px solid #cbd5e0; border-radius:30px; padding:4px; box-shadow:0 4px 12px rgba(0,0,0,0.18); font-family:inherit; }
+        .font-ctrl button { border:none; background:#edf2f7; color:#1a365d; font-weight:800; font-size:18px; width:48px; height:40px; border-radius:22px; cursor:pointer; font-family:inherit; }
+        .font-ctrl button small { font-size:14px; margin-left:1px; }
+        .font-ctrl span { font-size:13px; color:#4a5568; min-width:40px; text-align:center; }
+        .home-btn:hover { background:#2b6cb0; }
+        body { padding-bottom:70px; }
+        .slides { display:grid; grid-template-columns:1fr; gap:18px; }
+        .slide { border-radius:10px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.12); background:#fff; position:relative; cursor:zoom-in; }
+        .slide img { width:100%; display:block; }
+        .slide .no { position:absolute; top:8px; right:10px; background:rgba(26,54,93,0.85); color:#fff; font-size:14px; padding:2px 10px; border-radius:12px; }
+        .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:99; align-items:center; justify-content:center; flex-direction:column; }
+        .lightbox.show { display:flex; }
+        .lightbox img { max-width:100vw; max-height:85vh; }
+        .lightbox .bar { color:#fff; margin-top:12px; font-size:18px; display:flex; gap:20px; align-items:center; }
+        .lightbox button { font-size:20px; padding:8px 18px; border-radius:8px; border:none; background:#e2e8f0; cursor:pointer; }
+        .sheet-head { background:#ea580c; color:#fff; font-weight:800; font-size:22px; padding:8px 15px; border-radius:6px; margin:35px 0 15px; }
+        .sheet-item { font-size:21px; margin:0 0 18px 0; line-height:2.1; }
+        .blank { display:inline-block; min-width:90px; border-bottom:2px solid #1a365d; text-align:center; color:transparent; cursor:pointer; padding:0 6px; border-radius:4px; background:#f7fafc; }
+        .blank.open { color:#c53030; font-weight:800; background:#fff5f5; }
+        .think { background:#ebf8ff; border-left:8px solid #2b6cb0; border-radius:10px; padding:18px 20px; color:#1e40af; font-weight:700; font-size:21px; margin:25px 0; }
+        .think .t { color:#c53030; font-size:22px; margin-bottom:8px; }
+        .memo { width:100%; box-sizing:border-box; min-height:90px; font-size:18px; padding:10px; border:1px solid #cbd5e0; border-radius:8px; font-family:inherit; margin:6px 0 4px; }
+        .memo-note { font-size:14px; color:#a0aec0; }
+        .week-card { border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin:20px 0; }
+        .week-card h3 { margin:0 0 12px; color:#1a365d; font-size:22px; }
+        .week-card a { display:block; padding:10px 14px; margin:6px 0; border-radius:8px; background:#f7fafc; color:#2d3748; text-decoration:none; font-size:19px; }
+        .week-card a.rj { background:#ebf8ff; font-weight:700; }
+        .week-card a.lj { background:#fff7ed; font-weight:700; }
+        .intro-card { background:#f7fafc; }
+        .intro-head { font-size:20px; font-weight:800; color:#1a365d; margin-bottom:10px; word-break:keep-all; line-height:1.5; }
+        .week-card summary { font-size:21px; font-weight:800; color:#1a365d; cursor:pointer; padding:4px 0; }
+        .week-card[open] summary { margin-bottom:10px; }
+        .week-card a.off { color:#a0aec0; font-weight:400; }
+        .week-card a.off small { font-size:14px; }
+        .week-card a.vid { background:#fff5f5; color:#9b2c2c; font-weight:700; border:1px solid #fed7d7; }
+        .vid-ic { display:inline-block; background:#e53e3e; color:#fff; border-radius:6px; font-size:13px; padding:1px 7px; margin-right:4px; vertical-align:middle; }
+
+        /* ===== 화면 크기 자동 맞춤 (휴대폰 · 태블릿 · PC) ===== */
+        html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+        img { max-width:100%; height:auto; }
+        .verse, .help-box p, .sheet-item, .closing-words, .intro-text, .help-title, .help-theme, .hymn-pick, .think { word-break:keep-all; overflow-wrap:break-word; }
+        .verse { text-align:left; padding-left:44px; text-indent:-44px; }
+        .verse-num { text-indent:0; }
+        /* 휴대폰 (세로) */
+        @media (max-width: 600px) {
+            body { padding:0; font-size:18px; }
+            .container { border-radius:0; box-shadow:none; padding:18px 14px 30px; }
+            .header-section { padding:26px 14px; border-radius:12px; }
+            .header-section h1 { font-size:23px; }
+            .chapter-title { font-size:22px; }
+            .verse { font-size:19px; line-height:1.85; }
+            .help-box { padding:18px 16px; margin:28px 0; border-left-width:6px; }
+            .help-title { font-size:21px; }
+            .help-box p { font-size:19px; }
+            .sheet-item, .think { font-size:19px; }
+            .sheet-head { font-size:20px; }
+            .home-btn { font-size:16px; padding:10px 16px; right:12px; bottom:14px; }
+        }
+        /* 작은 휴대폰 */
+        @media (max-width: 360px) {
+            .verse, .help-box p, .sheet-item { font-size:18px; }
+            .header-section h1 { font-size:21px; }
+        }
+        /* 태블릿 (갤럭시탭 · 아이패드) */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body { padding:20px 16px; }
+            .container { max-width:none; padding:36px 40px; }
+            .verse { font-size:23px; line-height:1.95; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+        /* PC · 태블릿 가로 */
+        @media (min-width: 1025px) {
+            .container { max-width:960px; padding:44px 56px; }
+            .verse { font-size:23px; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <p class="series">READING JESUS 232</p>
+        <h1>예수님을 읽다, 예수님을 살다</h1>
+        <p class="sub-title">찬송가 161장 할렐루야 우리 예수</p>
+        <p class="sub-title">고린도전서 13~16장</p>
+    </div>
+
+    <div class="confession-box">
+        <div class="confession-title">사도신경</div>
+        나는 전능하신 아버지 하나님, 천지의 창조주를 믿습니다.<br>
+        나는 그의 유일하신 아들, 우리 주 예수 그리스도를 믿습니다.<br>
+        그는 성령으로 잉태되어 동정녀 마리아에게서 나시고,<br>
+        본디오 빌라도에게 고난을 받아 십자가에 못 박혀 죽으시고,<br>
+        장사된 지 사흘만에 죽은 자 가운데서 다시 살아나셨으며,<br>
+        하늘에 오르시어 전능하신 아버지 하나님 우편에 앉아 계시다가,<br>
+        거기로 부터 살아있는 자와 죽은 자를 심판하러 오십니다.<br>
+        나는 성령을 믿으며, 거룩한 공교회와 성도의 교제와<br>
+        죄를 용서 받는 것과 몸의 부활과 영생을 믿습니다. 아멘.
+    </div>
+
+    <div class="hymn-section">
+        <div class="hymn-title">찬송가 161장 할렐루야 우리 예수</div>
+        <img class="hymn-image" src="img/hymn/161.jpg" alt="찬송가 161장 악보" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.outerHTML='<div class=&quot;hymn-placeholder&quot;>🎼 악보 이미지 자리</div>'}">
+        <img class="hymn-image" src="img/hymn/161-2.jpg" alt="찬송가 161장 악보 2" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+        <img class="hymn-image" src="img/hymn/161-3.jpg" alt="찬송가 161장 악보 3" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+    </div>
+
+    <div class="help-box">
+        <div class="help-title">오늘의 말씀, 고린도전서 13~16장을 읽기에 도움을 주는 말씀</div>
+        <div class="read-tags"><span class="rt basic"><b>기본읽기</b> 고린도전서 13~16장</span><span class="rt core"><b>핵심읽기</b> 고린도전서 13장, 15장</span></div>
+        <div class="help-theme">그 중의 제일은 사랑이라</div>
+
+        <p>은사를 자랑하며 다투는 교회에 바울은 <strong class="hl">가장 큰 길, 사랑</strong>을 보여 줍니다. <strong class="hl-key">사랑은 오래 참고 사랑은 온유하며 시기하지 아니하며</strong> <strong class="hl-key">믿음, 소망, 사랑, 이 세 가지는 항상 있을 것인데 그 중의 제일은 사랑이라</strong></p>
+        <p>예배의 은사는 공동체의 덕을 세우기 위해 써야 합니다. <strong class="hl-key">모든 것을 품위 있게 하고 질서 있게 하라</strong></p>
+        <p>15장은 <strong class="hl">부활장</strong>입니다. <strong class="hl-key">이는 성경대로 그리스도께서 우리 죄를 위하여 죽으시고</strong> <strong class="hl-key">성경대로 사흘 만에 다시 살아나사</strong> <strong class="hl-key">그리스도께서 죽은 자 가운데서 다시 살아나사 잠자는 자들의 첫 열매가 되셨도다</strong> 그리스도의 부활이 성도의 부활을 보증합니다.</p>
+        <p><strong class="hl-key">사망아 너의 승리가 어디 있느냐</strong> <strong class="hl-key">우리 주 예수 그리스도로 말미암아 우리에게 승리를 주시는 하나님께 감사하노니</strong> <strong class="hl-key">항상 주의 일에 더욱 힘쓰는 자들이 되라 이는 너희 수고가 주 안에서 헛되지 않은 줄 앎이라</strong> 바울은 연보를 당부하며 마무리합니다. <strong class="hl-key">너희 모든 일을 사랑으로 행하라</strong></p>
+    </div>
+
+    <div class="bible-section">
+        <h2 class="bible-main-title">📖 성경 본문 읽기</h2>
+        <div class="chapter-title">고린도전서 13장 (1~13절)<button class="listen-btn" onclick="listen(this,'ch13')">🔊 듣기</button></div>
+        <div id="ch13">
+        <div class="verse"><span class="verse-num">1</span> 내가 사람의 방언과 천사의 말을 할지라도 사랑이 없으면 소리 나는 구리와 울리는 꽹과리가 되고</div>
+        <div class="verse"><span class="verse-num">2</span> 내가 예언하는 능력이 있어 모든 비밀과 모든 지식을 알고 또 산을 옮길 만한 모든 믿음이 있을지라도 사랑이 없으면 내가 아무 것도 아니요</div>
+        <div class="verse"><span class="verse-num">3</span> 내가 내게 있는 모든 것으로 구제하고 또 내 몸을 불사르게 내줄지라도 사랑이 없으면 내게 아무 유익이 없느니라</div>
+        <div class="verse"><span class="verse-num">4</span> 사랑은 오래 참고 사랑은 온유하며 시기하지 아니하며 사랑은 자랑하지 아니하며 교만하지 아니하며</div>
+        <div class="verse"><span class="verse-num">5</span> 무례히 행하지 아니하며 자기의 유익을 구하지 아니하며 성내지 아니하며 악한 것을 생각하지 아니하며</div>
+        <div class="verse"><span class="verse-num">6</span> 불의를 기뻐하지 아니하며 진리와 함께 기뻐하고</div>
+        <div class="verse"><span class="verse-num">7</span> 모든 것을 참으며 모든 것을 믿으며 모든 것을 바라며 모든 것을 견디느니라</div>
+        <div class="verse"><span class="verse-num">8</span> 사랑은 언제까지나 떨어지지 아니하되 예언도 폐하고 방언도 그치고 지식도 폐하리라</div>
+        <div class="verse"><span class="verse-num">9</span> 우리는 부분적으로 알고 부분적으로 예언하니</div>
+        <div class="verse"><span class="verse-num">10</span> 온전한 것이 올 때에는 부분적으로 하던 것이 폐하리라</div>
+        <div class="verse"><span class="verse-num">11</span> 내가 어렸을 때에는 말하는 것이 어린 아이와 같고 깨닫는 것이 어린 아이와 같고 생각하는 것이 어린 아이와 같다가 장성한 사람이 되어서는 어린 아이의 일을 버렸노라</div>
+        <div class="verse"><span class="verse-num">12</span> 우리가 지금은 거울로 보는 것 같이 희미하나 그 때에는 얼굴과 얼굴을 대하여 볼 것이요 지금은 내가 부분적으로 아나 그 때에는 주께서 나를 아신 것 같이 내가 온전히 알리라</div>
+        <div class="verse"><span class="verse-num">13</span> 그런즉 믿음, 소망, 사랑, 이 세 가지는 항상 있을 것인데 그 중의 제일은 사랑이라</div>
+        </div>
+        <div class="chapter-title">고린도전서 14장 (1~40절)<button class="listen-btn" onclick="listen(this,'ch14')">🔊 듣기</button></div>
+        <div id="ch14">
+        <div class="verse"><span class="verse-num">1</span> 사랑을 추구하며 신령한 것들을 사모하되 특별히 예언을 하려고 하라</div>
+        <div class="verse"><span class="verse-num">2</span> 방언을 말하는 자는 사람에게 하지 아니하고 하나님께 하나니 이는 알아 듣는 자가 없고 영으로 비밀을 말함이라</div>
+        <div class="verse"><span class="verse-num">3</span> 그러나 예언하는 자는 사람에게 말하여 덕을 세우며 권면하며 위로하는 것이요</div>
+        <div class="verse"><span class="verse-num">4</span> 방언을 말하는 자는 자기의 덕을 세우고 예언하는 자는 교회의 덕을 세우나니</div>
+        <div class="verse"><span class="verse-num">5</span> 나는 너희가 다 방언 말하기를 원하나 특별히 예언하기를 원하노라 만일 방언을 말하는 자가 통역하여 교회의 덕을 세우지 아니하면 예언하는 자만 못하니라</div>
+        <div class="verse"><span class="verse-num">6</span> 그런즉 형제들아 내가 너희에게 나아가서 방언으로 말하고 계시나 지식이나 예언이나 가르치는 것으로 말하지 아니하면 너희에게 무엇이 유익하리요</div>
+        <div class="verse"><span class="verse-num">7</span> 혹 피리나 거문고와 같이 생명 없는 것이 소리를 낼 때에 그 음의 분별을 나타내지 아니하면 피리 부는 것인지 거문고 타는 것인지 어찌 알게 되리요</div>
+        <div class="verse"><span class="verse-num">8</span> 만일 나팔이 분명하지 못한 소리를 내면 누가 전투를 준비하리요</div>
+        <div class="verse"><span class="verse-num">9</span> 이와 같이 너희도 혀로써 알아 듣기 쉬운 말을 하지 아니하면 그 말하는 것을 어찌 알리요 이는 허공에다 말하는 것이라</div>
+        <div class="verse"><span class="verse-num">10</span> 이같이 세상에 소리의 종류가 많으나 뜻 없는 소리는 없나니</div>
+        <div class="verse"><span class="verse-num">11</span> 그러므로 내가 그 소리의 뜻을 알지 못하면 내가 말하는 자에게 외국인이 되고 말하는 자도 내게 외국인이 되리니</div>
+        <div class="verse"><span class="verse-num">12</span> 그러므로 너희도 영적인 것을 사모하는 자인즉 교회의 덕을 세우기 위하여 그것이 풍성하기를 구하라</div>
+        <div class="verse"><span class="verse-num">13</span> 그러므로 방언을 말하는 자는 통역하기를 기도할지니</div>
+        <div class="verse"><span class="verse-num">14</span> 내가 만일 방언으로 기도하면 나의 영이 기도하거니와 나의 마음은 열매를 맺지 못하리라</div>
+        <div class="verse"><span class="verse-num">15</span> 그러면 어떻게 할까 내가 영으로 기도하고 또 마음으로 기도하며 내가 영으로 찬송하고 또 마음으로 찬송하리라</div>
+        <div class="verse"><span class="verse-num">16</span> 그렇지 아니하면 네가 영으로 축복할 때에 알지 못하는 처지에 있는 자가 네가 무슨 말을 하는지 알지 못하고 네 감사에 어찌 아멘 하리요</div>
+        <div class="verse"><span class="verse-num">17</span> 너는 감사를 잘하였으나 그러나 다른 사람은 덕 세움을 받지 못하리라</div>
+        <div class="verse"><span class="verse-num">18</span> 내가 너희 모든 사람보다 방언을 더 말하므로 하나님께 감사하노라</div>
+        <div class="verse"><span class="verse-num">19</span> 그러나 교회에서 내가 남을 가르치기 위하여 깨달은 마음으로 다섯 마디 말을 하는 것이 일만 마디 방언으로 말하는 것보다 나으니라</div>
+        <div class="verse"><span class="verse-num">20</span> 형제들아 지혜에는 아이가 되지 말고 악에는 어린 아이가 되라 지혜에는 장성한 사람이 되라</div>
+        <div class="verse"><span class="verse-num">21</span> 율법에 기록된 바 주께서 이르시되 내가 다른 방언을 말하는 자와 다른 입술로 이 백성에게 말할지라도 그들이 여전히 듣지 아니하리라 하였으니</div>
+        <div class="verse"><span class="verse-num">22</span> 그러므로 방언은 믿는 자들을 위하지 아니하고 믿지 아니하는 자들을 위하는 표적이나 예언은 믿지 아니하는 자들을 위하지 않고 믿는 자들을 위함이니라</div>
+        <div class="verse"><span class="verse-num">23</span> 그러므로 온 교회가 함께 모여 다 방언으로 말하면 알지 못하는 자들이나 믿지 아니하는 자들이 들어와서 너희를 미쳤다 하지 아니하겠느냐</div>
+        <div class="verse"><span class="verse-num">24</span> 그러나 다 예언을 하면 믿지 아니하는 자들이나 알지 못하는 자들이 들어와서 모든 사람에게 책망을 들으며 모든 사람에게 판단을 받고</div>
+        <div class="verse"><span class="verse-num">25</span> 그 마음의 숨은 일들이 드러나게 되므로 엎드리어 하나님께 경배하며 하나님이 참으로 너희 가운데 계신다 전파하리라</div>
+        <div class="verse"><span class="verse-num">26</span> 그런즉 형제들아 어찌할까 너희가 모일 때에 각각 찬송시도 있으며 가르치는 말씀도 있으며 계시도 있으며 방언도 있으며 통역함도 있나니 모든 것을 덕을 세우기 위하여 하라</div>
+        <div class="verse"><span class="verse-num">27</span> 만일 누가 방언으로 말하거든 두 사람이나 많아야 세 사람이 차례를 따라 하고 한 사람이 통역할 것이요</div>
+        <div class="verse"><span class="verse-num">28</span> 만일 통역하는 자가 없으면 교회에서는 잠잠하고 자기와 하나님께 말할 것이요</div>
+        <div class="verse"><span class="verse-num">29</span> 예언하는 자는 둘이나 셋이나 말하고 다른 이들은 분별할 것이요</div>
+        <div class="verse"><span class="verse-num">30</span> 만일 곁에 앉아 있는 다른 이에게 계시가 있으면 먼저 하던 자는 잠잠할지니라</div>
+        <div class="verse"><span class="verse-num">31</span> 너희는 다 모든 사람으로 배우게 하고 모든 사람으로 권면을 받게 하기 위하여 하나씩 하나씩 예언할 수 있느니라</div>
+        <div class="verse"><span class="verse-num">32</span> 예언하는 자들의 영은 예언하는 자들에게 제재를 받나니</div>
+        <div class="verse"><span class="verse-num">33</span> 하나님은 무질서의 하나님이 아니시요 오직 화평의 하나님이시니라 모든 성도가 교회에서 함과 같이</div>
+        <div class="verse"><span class="verse-num">34</span> 여자는 교회에서 잠잠하라 그들에게는 말하는 것을 허락함이 없나니 율법에 이른 것 같이 오직 복종할 것이요</div>
+        <div class="verse"><span class="verse-num">35</span> 만일 무엇을 배우려거든 집에서 자기 남편에게 물을지니 여자가 교회에서 말하는 것은 부끄러운 것이라</div>
+        <div class="verse"><span class="verse-num">36</span> 하나님의 말씀이 너희로부터 난 것이냐 또는 너희에게만 임한 것이냐</div>
+        <div class="verse"><span class="verse-num">37</span> 만일 누구든지 자기를 선지자나 혹은 신령한 자로 생각하거든 내가 너희에게 편지하는 이 글이 주의 명령인 줄 알라</div>
+        <div class="verse"><span class="verse-num">38</span> 만일 누구든지 알지 못하면 그는 알지 못한 자니라</div>
+        <div class="verse"><span class="verse-num">39</span> 그런즉 내 형제들아 예언하기를 사모하며 방언 말하기를 금하지 말라</div>
+        <div class="verse"><span class="verse-num">40</span> 모든 것을 품위 있게 하고 질서 있게 하라</div>
+        </div>
+        <div class="chapter-title">고린도전서 15장 (1~58절)<button class="listen-btn" onclick="listen(this,'ch15')">🔊 듣기</button></div>
+        <div id="ch15">
+        <div class="verse"><span class="verse-num">1</span> 형제들아 내가 너희에게 전한 복음을 너희에게 알게 하노니 이는 너희가 받은 것이요 또 그 가운데 선 것이라</div>
+        <div class="verse"><span class="verse-num">2</span> 너희가 만일 내가 전한 그 말을 굳게 지키고 헛되이 믿지 아니하였으면 그로 말미암아 구원을 받으리라</div>
+        <div class="verse"><span class="verse-num">3</span> 내가 받은 것을 먼저 너희에게 전하였노니 이는 성경대로 그리스도께서 우리 죄를 위하여 죽으시고</div>
+        <div class="verse"><span class="verse-num">4</span> 장사 지낸 바 되셨다가 성경대로 사흘 만에 다시 살아나사</div>
+        <div class="verse"><span class="verse-num">5</span> 게바에게 보이시고 후에 열두 제자에게와</div>
+        <div class="verse"><span class="verse-num">6</span> 그 후에 오백여 형제에게 일시에 보이셨나니 그 중에 지금까지 대다수는 살아 있고 어떤 사람은 잠들었으며</div>
+        <div class="verse"><span class="verse-num">7</span> 그 후에 야고보에게 보이셨으며 그 후에 모든 사도에게와</div>
+        <div class="verse"><span class="verse-num">8</span> 맨 나중에 만삭되지 못하여 난 자 같은 내게도 보이셨느니라</div>
+        <div class="verse"><span class="verse-num">9</span> 나는 사도 중에 가장 작은 자라 나는 하나님의 교회를 박해하였으므로 사도라 칭함 받기를 감당하지 못할 자니라</div>
+        <div class="verse"><span class="verse-num">10</span> 그러나 내가 나 된 것은 하나님의 은혜로 된 것이니 내게 주신 그의 은혜가 헛되지 아니하여 내가 모든 사도보다 더 많이 수고하였으나 내가 한 것이 아니요 오직 나와 함께 하신 하나님의 은혜로라</div>
+        <div class="verse"><span class="verse-num">11</span> 그러므로 나나 그들이나 이같이 전파하매 너희도 이같이 믿었느니라</div>
+        <div class="verse"><span class="verse-num">12</span> 그리스도께서 죽은 자 가운데서 다시 살아나셨다 전파되었거늘 너희 중에서 어떤 사람들은 어찌하여 죽은 자 가운데서 부활이 없다 하느냐</div>
+        <div class="verse"><span class="verse-num">13</span> 만일 죽은 자의 부활이 없으면 그리스도도 다시 살아나지 못하셨으리라</div>
+        <div class="verse"><span class="verse-num">14</span> 그리스도께서 만일 다시 살아나지 못하셨으면 우리가 전파하는 것도 헛것이요 또 너희 믿음도 헛것이며</div>
+        <div class="verse"><span class="verse-num">15</span> 또 우리가 하나님의 거짓 증인으로 발견되리니 우리가 하나님이 그리스도를 다시 살리셨다고 증언하였음이라 만일 죽은 자가 다시 살아나는 일이 없으면 하나님이 그리스도를 다시 살리지 아니하셨으리라</div>
+        <div class="verse"><span class="verse-num">16</span> 만일 죽은 자가 다시 살아나는 일이 없으면 그리스도도 다시 살아나신 일이 없었을 터이요</div>
+        <div class="verse"><span class="verse-num">17</span> 그리스도께서 다시 살아나신 일이 없으면 너희의 믿음도 헛되고 너희가 여전히 죄 가운데 있을 것이요</div>
+        <div class="verse"><span class="verse-num">18</span> 또한 그리스도 안에서 잠자는 자도 망하였으리니</div>
+        <div class="verse"><span class="verse-num">19</span> 만일 그리스도 안에서 우리가 바라는 것이 다만 이 세상의 삶뿐이면 모든 사람 가운데 우리가 더욱 불쌍한 자이리라</div>
+        <div class="verse"><span class="verse-num">20</span> 그러나 이제 그리스도께서 죽은 자 가운데서 다시 살아나사 잠자는 자들의 첫 열매가 되셨도다</div>
+        <div class="verse"><span class="verse-num">21</span> 사망이 한 사람으로 말미암았으니 죽은 자의 부활도 한 사람으로 말미암는도다</div>
+        <div class="verse"><span class="verse-num">22</span> 아담 안에서 모든 사람이 죽은 것 같이 그리스도 안에서 모든 사람이 삶을 얻으리라</div>
+        <div class="verse"><span class="verse-num">23</span> 그러나 각각 자기 차례대로 되리니 먼저는 첫 열매인 그리스도요 다음에는 그가 강림하실 때에 그리스도에게 속한 자요</div>
+        <div class="verse"><span class="verse-num">24</span> 그 후에는 마지막이니 그가 모든 통치와 모든 권세와 능력을 멸하시고 나라를 아버지 하나님께 바칠 때라</div>
+        <div class="verse"><span class="verse-num">25</span> 그가 모든 원수를 그 발 아래에 둘 때까지 반드시 왕 노릇 하시리니</div>
+        <div class="verse"><span class="verse-num">26</span> 맨 나중에 멸망 받을 원수는 사망이니라</div>
+        <div class="verse"><span class="verse-num">27</span> 만물을 그의 발 아래에 두셨다 하셨으니 만물을 아래에 둔다 말씀하실 때에 만물을 그의 아래에 두신 이가 그 중에 들지 아니한 것이 분명하도다</div>
+        <div class="verse"><span class="verse-num">28</span> 만물을 그에게 복종하게 하실 때에는 아들 자신도 그 때에 만물을 자기에게 복종하게 하신 이에게 복종하게 되리니 이는 하나님이 만유의 주로서 만유 안에 계시려 하심이라</div>
+        <div class="verse"><span class="verse-num">29</span> 만일 죽은 자들이 도무지 다시 살아나지 못하면 죽은 자들을 위하여 세례를 받는 자들이 무엇을 하겠느냐 어찌하여 그들을 위하여 세례를 받느냐</div>
+        <div class="verse"><span class="verse-num">30</span> 또 어찌하여 우리가 언제나 위험을 무릅쓰리요</div>
+        <div class="verse"><span class="verse-num">31</span> 형제들아 내가 그리스도 예수 우리 주 안에서 가진 바 너희에 대한 나의 자랑을 두고 단언하노니 나는 날마다 죽노라</div>
+        <div class="verse"><span class="verse-num">32</span> 내가 사람의 방법으로 에베소에서 맹수와 더불어 싸웠다면 내게 무슨 유익이 있으리요 죽은 자가 다시 살아나지 못한다면 내일 죽을 터이니 먹고 마시자 하리라</div>
+        <div class="verse"><span class="verse-num">33</span> 속지 말라 악한 동무들은 선한 행실을 더럽히나니</div>
+        <div class="verse"><span class="verse-num">34</span> 깨어 의를 행하고 죄를 짓지 말라 하나님을 알지 못하는 자가 있기로 내가 너희를 부끄럽게 하기 위하여 말하노라</div>
+        <div class="verse"><span class="verse-num">35</span> 누가 묻기를 죽은 자들이 어떻게 다시 살아나며 어떠한 몸으로 오느냐 하리니</div>
+        <div class="verse"><span class="verse-num">36</span> 어리석은 자여 네가 뿌리는 씨가 죽지 않으면 살아나지 못하겠고</div>
+        <div class="verse"><span class="verse-num">37</span> 또 네가 뿌리는 것은 장래의 형체를 뿌리는 것이 아니요 다만 밀이나 다른 것의 알맹이 뿐이로되</div>
+        <div class="verse"><span class="verse-num">38</span> 하나님이 그 뜻대로 그에게 형체를 주시되 각 종자에게 그 형체를 주시느니라</div>
+        <div class="verse"><span class="verse-num">39</span> 육체는 다 같은 육체가 아니니 하나는 사람의 육체요 하나는 짐승의 육체요 하나는 새의 육체요 하나는 물고기의 육체라</div>
+        <div class="verse"><span class="verse-num">40</span> 하늘에 속한 형체도 있고 땅에 속한 형체도 있으나 하늘에 속한 것의 영광이 따로 있고 땅에 속한 것의 영광이 따로 있으니</div>
+        <div class="verse"><span class="verse-num">41</span> 해의 영광이 다르고 달의 영광이 다르며 별의 영광도 다른데 별과 별의 영광이 다르도다</div>
+        <div class="verse"><span class="verse-num">42</span> 죽은 자의 부활도 그와 같으니 썩을 것으로 심고 썩지 아니할 것으로 다시 살아나며</div>
+        <div class="verse"><span class="verse-num">43</span> 욕된 것으로 심고 영광스러운 것으로 다시 살아나며 약한 것으로 심고 강한 것으로 다시 살아나며</div>
+        <div class="verse"><span class="verse-num">44</span> 육의 몸으로 심고 신령한 몸으로 다시 살아나나니 육의 몸이 있은즉 또 영의 몸도 있느니라</div>
+        <div class="verse"><span class="verse-num">45</span> 기록된 바 첫 사람 아담은 생령이 되었다 함과 같이 마지막 아담은 살려 주는 영이 되었나니</div>
+        <div class="verse"><span class="verse-num">46</span> 그러나 먼저는 신령한 사람이 아니요 육의 사람이요 그 다음에 신령한 사람이니라</div>
+        <div class="verse"><span class="verse-num">47</span> 첫 사람은 땅에서 났으니 흙에 속한 자이거니와 둘째 사람은 하늘에서 나셨느니라</div>
+        <div class="verse"><span class="verse-num">48</span> 무릇 흙에 속한 자들은 저 흙에 속한 자와 같고 무릇 하늘에 속한 자들은 저 하늘에 속한 이와 같으니</div>
+        <div class="verse"><span class="verse-num">49</span> 우리가 흙에 속한 자의 형상을 입은 것 같이 또한 하늘에 속한 이의 형상을 입으리라</div>
+        <div class="verse"><span class="verse-num">50</span> 형제들아 내가 이것을 말하노니 혈과 육은 하나님 나라를 이어 받을 수 없고 또한 썩는 것은 썩지 아니하는 것을 유업으로 받지 못하느니라</div>
+        <div class="verse"><span class="verse-num">51</span> 보라 내가 너희에게 비밀을 말하노니 우리가 다 잠 잘 것이 아니요 마지막 나팔에 순식간에 홀연히 다 변화되리니</div>
+        <div class="verse"><span class="verse-num">52</span> 나팔 소리가 나매 죽은 자들이 썩지 아니할 것으로 다시 살아나고 우리도 변화되리라</div>
+        <div class="verse"><span class="verse-num">53</span> 이 썩을 것이 반드시 썩지 아니할 것을 입겠고 이 죽을 것이 죽지 아니함을 입으리로다</div>
+        <div class="verse"><span class="verse-num">54</span> 이 썩을 것이 썩지 아니함을 입고 이 죽을 것이 죽지 아니함을 입을 때에는 사망을 삼키고 이기리라고 기록된 말씀이 이루어지리라</div>
+        <div class="verse"><span class="verse-num">55</span> 사망아 너의 승리가 어디 있느냐 사망아 네가 쏘는 것이 어디 있느냐</div>
+        <div class="verse"><span class="verse-num">56</span> 사망이 쏘는 것은 죄요 죄의 권능은 율법이라</div>
+        <div class="verse"><span class="verse-num">57</span> 우리 주 예수 그리스도로 말미암아 우리에게 승리를 주시는 하나님께 감사하노니</div>
+        <div class="verse"><span class="verse-num">58</span> 그러므로 내 사랑하는 형제들아 견실하며 흔들리지 말고 항상 주의 일에 더욱 힘쓰는 자들이 되라 이는 너희 수고가 주 안에서 헛되지 않은 줄 앎이라</div>
+        </div>
+        <div class="chapter-title">고린도전서 16장 (1~24절)<button class="listen-btn" onclick="listen(this,'ch16')">🔊 듣기</button></div>
+        <div id="ch16">
+        <div class="verse"><span class="verse-num">1</span> 성도를 위하는 연보에 관하여는 내가 갈라디아 교회들에게 명한 것 같이 너희도 그렇게 하라</div>
+        <div class="verse"><span class="verse-num">2</span> 매주 첫날에 너희 각 사람이 수입에 따라 모아 두어서 내가 갈 때에 연보를 하지 않게 하라</div>
+        <div class="verse"><span class="verse-num">3</span> 내가 이를 때에 너희가 인정한 사람에게 편지를 주어 너희의 은혜를 예루살렘으로 가지고 가게 하리니</div>
+        <div class="verse"><span class="verse-num">4</span> 만일 나도 가는 것이 합당하면 그들이 나와 함께 가리라</div>
+        <div class="verse"><span class="verse-num">5</span> 내가 마게도냐를 지날 터이니 마게도냐를 지난 후에 너희에게 가서</div>
+        <div class="verse"><span class="verse-num">6</span> 혹 너희와 함께 머물며 겨울을 지낼 듯도 하니 이는 너희가 나를 내가 갈 곳으로 보내어 주게 하려 함이라</div>
+        <div class="verse"><span class="verse-num">7</span> 이제는 지나는 길에 너희 보기를 원하지 아니하노니 이는 만일 주께서 허락하시면 얼마 동안 너희와 함께 머물기를 바람이라</div>
+        <div class="verse"><span class="verse-num">8</span> 내가 오순절까지 에베소에 머물려 함은</div>
+        <div class="verse"><span class="verse-num">9</span> 내게 광대하고 유효한 문이 열렸으나 대적하는 자가 많음이라</div>
+        <div class="verse"><span class="verse-num">10</span> 디모데가 이르거든 너희는 조심하여 그로 두려움이 없이 너희 가운데 있게 하라 이는 그도 나와 같이 주의 일을 힘쓰는 자임이라</div>
+        <div class="verse"><span class="verse-num">11</span> 그러므로 누구든지 그를 멸시하지 말고 평안히 보내어 내게로 오게 하라 나는 그가 형제들과 함께 오기를 기다리노라</div>
+        <div class="verse"><span class="verse-num">12</span> 형제 아볼로에 대하여는 그에게 형제들과 함께 너희에게 가라고 내가 많이 권하였으되 지금은 갈 뜻이 전혀 없으나 기회가 있으면 가리라</div>
+        <div class="verse"><span class="verse-num">13</span> 깨어 믿음에 굳게 서서 남자답게 강건하라</div>
+        <div class="verse"><span class="verse-num">14</span> 너희 모든 일을 사랑으로 행하라</div>
+        <div class="verse"><span class="verse-num">15</span> 형제들아 스데바나의 집은 곧 아가야의 첫 열매요 또 성도 섬기기로 작정한 줄을 너희가 아는지라 내가 너희를 권하노니</div>
+        <div class="verse"><span class="verse-num">16</span> 이같은 사람들과 또 함께 일하며 수고하는 모든 사람에게 순종하라</div>
+        <div class="verse"><span class="verse-num">17</span> 내가 스데바나와 브드나도와 아가이고가 온 것을 기뻐하노니 그들이 너희의 부족한 것을 채웠음이라</div>
+        <div class="verse"><span class="verse-num">18</span> 그들이 나와 너희 마음을 시원하게 하였으니 그러므로 너희는 이런 사람들을 알아 주라</div>
+        <div class="verse"><span class="verse-num">19</span> 아시아의 교회들이 너희에게 문안하고 아굴라와 브리스가와 그 집에 있는 교회가 주 안에서 너희에게 간절히 문안하고</div>
+        <div class="verse"><span class="verse-num">20</span> 모든 형제도 너희에게 문안하니 너희는 거룩하게 입맞춤으로 서로 문안하라</div>
+        <div class="verse"><span class="verse-num">21</span> 나 바울은 친필로 너희에게 문안하노니</div>
+        <div class="verse"><span class="verse-num">22</span> 만일 누구든지 주를 사랑하지 아니하면 저주를 받을지어다 우리 주여 오시옵소서</div>
+        <div class="verse"><span class="verse-num">23</span> 주 예수 그리스도의 은혜가 너희와 함께 하고</div>
+        <div class="verse"><span class="verse-num">24</span> 나의 사랑이 그리스도 예수 안에서 너희 무리와 함께 할지어다</div>
+        </div>
+        <p class="amen-text">
+            이 말씀은 살아계신 하나님의 말씀입니다. 아멘
+        </p>
+    </div>
+
+    <div class="confession-box lords-prayer-box">
+        <div class="confession-title">주기도문</div>
+        하늘에 계신 우리 아버지,<br>
+        아버지의 이름을 거룩하게 하시며 아버지의 나라가 오게 하시며,<br>
+        아버지의 뜻이 하늘에서와 같이 땅에서도 이루어지게 하소서.<br>
+        오늘 우리에게 일용할 양식을 주시고,<br>
+        우리가 우리에게 잘못한 사람을 용서하여 준 것같이 우리 죄를 용서하여 주시고,<br>
+        우리를 시험에 빠지지 않게 하시고 악에서 구하소서.<br>
+        나라와 권능과 영광이 영원히 아버지의 것입니다. 아멘.
+    </div>
+
+    <div class="closing-words">
+        모든 성경은 유익합니다.<br>
+        모든 성경을 모든 가정에서<br>
+        성경 말씀을 읽고 듣게 되면 성경말씀은 마음판에 새겨져 삶이 말씀을 증거할 것입니다.<br>
+        <span class="closing-highlight">성경 한 권이면 충분합니다.</span>
+    </div>
+
+    <div class="footer">
+        &copy; 예수님을 읽다, 예수님을 살다 · 정재학 목사
+    </div>
+
+</div>
+
+    <div class="nav-row"><a href="G231C0912.html">◀ 이전</a><a href="G233C0103.html">다음 ▶</a></div>
+
+
+</div>
+<a class="home-btn" href="index.html">☰ 목록</a>
+<div class="font-ctrl" aria-label="글자 크기">
+    <button type="button" onclick="fontStep(-1)" aria-label="글자 작게">가<small>−</small></button>
+    <span id="fontLv">100%</span>
+    <button type="button" onclick="fontStep(1)" aria-label="글자 크게">가<small>+</small></button>
+</div>
+<script>
+// 글자 크기: 이 기기에 저장되어 다음에 열어도 유지됩니다
+(function(){
+  var LV=[0.85,1,1.15,1.3,1.5], KEY='rj-font', c=document.querySelector('.container');
+  var i=parseInt(localStorage.getItem(KEY)||'1',10); if(!(i>=0&&i<LV.length)) i=1;
+  function apply(){ c.style.zoom=LV[i]; document.getElementById('fontLv').textContent=Math.round(LV[i]*100)+'%'; }
+  window.fontStep=function(d){ i=Math.max(0,Math.min(LV.length-1,i+d)); localStorage.setItem(KEY,i); apply(); };
+  apply();
+})();
+</script>
+
+<script>
+// 성경 듣기: 임시로 기기의 음성 읽기 기능을 사용합니다 (추후 리딩지저스 앱 음성으로 교체 예정)
+function listen(btn, id){
+  const s = window.speechSynthesis;
+  if(!s){ alert('이 기기에서는 음성 읽기를 지원하지 않습니다.'); return; }
+  const wasOn = btn.classList.contains('on');
+  s.cancel(); document.querySelectorAll('.listen-btn.on').forEach(b=>{b.classList.remove('on'); b.textContent='🔊 듣기';});
+  if(wasOn) return;
+  const el = document.getElementById(id);
+  const text = [...el.querySelectorAll('.verse')].map(v=>v.textContent.replace(/^\s*[\d\-]+\s*/,'')).join(' ');
+  const u = new SpeechSynthesisUtterance(text); u.lang='ko-KR'; u.rate=0.95;
+  u.onend = ()=>{btn.classList.remove('on'); btn.textContent='🔊 듣기';};
+  btn.classList.add('on'); btn.textContent='⏹ 멈춤'; s.speak(u);
+}
+</script>
+</body>
+</html>

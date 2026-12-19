@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>예수님을 읽다, 예수님을 살다</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+            font-size: 20px; 
+            line-height: 1.9;
+            color: #222222;
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* --- 1. 상단 타이틀 섹션 --- */
+        .header-section {
+            text-align: center;
+            background-color: #1a365d;
+            color: #ffffff;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(26, 54, 93, 0.2);
+        }
+        .header-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 15px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 15px;
+        }
+        .header-section .sub-title {
+            font-size: 22px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin: 8px 0;
+        }
+
+        /* --- 공통 박스 디자인 --- */
+        .confession-box {
+            background-color: #fef8ec;
+            border: 2px solid #f6e0b5;
+            border-left: 8px solid #d69e2e;
+            padding: 20px 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .confession-title {
+            font-weight: 800;
+            color: #975a16;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-decoration: underline;
+            text-underline-position: under;
+        }
+        
+        .lords-prayer-box {
+            background-color: #ebf8ff;
+            border: 2px solid #bee3f8;
+            border-left: 8px solid #3182ce;
+        }
+        .lords-prayer-box .confession-title {
+            color: #2b6cb0;
+        }
+
+        /* --- 2. 찬송가 섹션 --- */
+        .hymn-section {
+            text-align: center;
+            margin: 50px 0;
+            background-color: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .hymn-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .hymn-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 3. 5가지 포인트 섹션 --- */
+        .points-wrapper {
+            background-color: #f0fdf4;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            border: 1px solid #bbf7d0;
+        }
+        .points-main-title {
+            color: #166534;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #86efac;
+            padding-bottom: 15px;
+        }
+        
+        .point-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 6px solid #22c55e;
+            font-size: 20px;
+        }
+        .point-title {
+            display: block;
+            font-weight: 800;
+            color: #15803d;
+            font-size: 22px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0fdf4;
+        }
+        .quote {
+            background-color: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 10px 15px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* --- 도입 문구 --- */
+        .intro-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #2b6cb0;
+            margin: 50px 0;
+            background-color: #ebf8ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* --- 4. 성경 본문 섹션 --- */
+        .bible-section {
+            margin-top: 60px;
+        }
+        .bible-main-title {
+            color: #2c5282;
+            font-size: 28px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chapter-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #c53030;
+            margin: 50px 0 20px 0;
+            background-color: #fff5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 6px solid #c53030;
+        }
+        .verse {
+            margin-bottom: 12px;
+            font-size: 22px; 
+            text-align: justify;
+        }
+        .verse-num {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-weight: bold;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .amen-text {
+            text-align: right;
+            font-weight: 800;
+            font-size: 24px;
+            color: #e53e3e;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #e2e8f0;
+        }
+
+        /* --- 5. 마무리 및 푸터 --- */
+        .closing-words {
+            text-align: center;
+            margin: 60px 0 40px 0;
+            padding: 40px 30px;
+            background-color: #2d3748;
+            color: #f7fafc;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .closing-highlight {
+            color: #ecc94b;
+            font-size: 26px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #718096;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; }
+            .header-section h1 { font-size: 24px; }
+            .header-section .sub-title { font-size: 18px; }
+            .points-main-title { font-size: 22px; }
+            .point-title { font-size: 20px; }
+            .verse { font-size: 20px; }
+        }
+    
+        .header-section .series { font-size: 18px; color: #fbd38d; letter-spacing: 2px; font-weight: 700; margin: 0 0 6px 0; }
+        .hymn-pick { text-align:left; background:#fff; border:1px dashed #a0aec0; border-radius:10px; padding:15px 20px; margin:15px auto 0; max-width:560px; font-size:18px; }
+        .hymn-pick b { color:#2b6cb0; }
+        .hymn-placeholder { margin:15px auto 0; max-width:560px; height:180px; border:2px dashed #cbd5e0; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#a0aec0; font-size:18px; background:#fff; }
+        .help-box { background:#fffaf0; border:2px solid #fbd38d; border-left:8px solid #dd6b20; border-radius:12px; padding:25px 25px; margin:40px 0; }
+        .help-title { font-size:24px; font-weight:800; color:#c05621; margin-bottom:15px; }
+        .help-box p { margin:0 0 16px 0; font-size:21px; text-align:justify; }
+        .help-box p { line-height:1.9; text-align:left; word-break:keep-all; }
+        .help-box .hl { font-weight:800; color:#1a202c; background:linear-gradient(transparent 58%, #fde68a 58%); padding:0 2px; }
+        .help-box .hl-key { font-weight:800; color:#c53030; background:linear-gradient(transparent 58%, #fed7d7 58%); padding:0 2px; }
+        .read-tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+        .rt { font-size:17px; padding:5px 12px; border-radius:20px; background:#fff; border:1px solid #fbd38d; color:#4a5568; }
+        .rt b { margin-right:4px; }
+        .rt.basic b { color:#2b6cb0; }
+        .rt.core { background:#fff5f5; border-color:#feb2b2; }
+        .rt.core b { color:#c53030; }
+        .help-theme { font-size:23px; font-weight:800; color:#1a202c; margin:4px 0 14px; padding-left:12px; border-left:5px solid #dd6b20; line-height:1.5; }
+        .src-note { font-size:15px; color:#718096; text-align:right; margin-top:5px; }
+        .listen-btn { display:inline-block; margin-left:10px; padding:2px 14px; font-size:16px; border-radius:20px; border:1px solid #3182ce; background:#ebf8ff; color:#2b6cb0; cursor:pointer; vertical-align:middle; }
+        .listen-btn.on { background:#3182ce; color:#fff; }
+        .nav-row { display:flex; justify-content:space-between; gap:10px; margin:30px 0 10px; flex-wrap:wrap; }
+        .nav-row a { flex:1; text-align:center; padding:12px; border-radius:10px; background:#edf2f7; color:#1a365d; text-decoration:none; font-weight:700; font-size:18px; }
+        .home-btn { position:fixed; right:16px; bottom:18px; z-index:50; background:#1a365d; color:#fff; text-decoration:none; font-weight:800; font-size:18px; padding:12px 20px; border-radius:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+        .font-ctrl { position:fixed; left:16px; bottom:18px; z-index:50; display:flex; align-items:center; gap:4px; background:#fff; border:1px solid #cbd5e0; border-radius:30px; padding:4px; box-shadow:0 4px 12px rgba(0,0,0,0.18); font-family:inherit; }
+        .font-ctrl button { border:none; background:#edf2f7; color:#1a365d; font-weight:800; font-size:18px; width:48px; height:40px; border-radius:22px; cursor:pointer; font-family:inherit; }
+        .font-ctrl button small { font-size:14px; margin-left:1px; }
+        .font-ctrl span { font-size:13px; color:#4a5568; min-width:40px; text-align:center; }
+        .home-btn:hover { background:#2b6cb0; }
+        body { padding-bottom:70px; }
+        .slides { display:grid; grid-template-columns:1fr; gap:18px; }
+        .slide { border-radius:10px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.12); background:#fff; position:relative; cursor:zoom-in; }
+        .slide img { width:100%; display:block; }
+        .slide .no { position:absolute; top:8px; right:10px; background:rgba(26,54,93,0.85); color:#fff; font-size:14px; padding:2px 10px; border-radius:12px; }
+        .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:99; align-items:center; justify-content:center; flex-direction:column; }
+        .lightbox.show { display:flex; }
+        .lightbox img { max-width:100vw; max-height:85vh; }
+        .lightbox .bar { color:#fff; margin-top:12px; font-size:18px; display:flex; gap:20px; align-items:center; }
+        .lightbox button { font-size:20px; padding:8px 18px; border-radius:8px; border:none; background:#e2e8f0; cursor:pointer; }
+        .sheet-head { background:#ea580c; color:#fff; font-weight:800; font-size:22px; padding:8px 15px; border-radius:6px; margin:35px 0 15px; }
+        .sheet-item { font-size:21px; margin:0 0 18px 0; line-height:2.1; }
+        .blank { display:inline-block; min-width:90px; border-bottom:2px solid #1a365d; text-align:center; color:transparent; cursor:pointer; padding:0 6px; border-radius:4px; background:#f7fafc; }
+        .blank.open { color:#c53030; font-weight:800; background:#fff5f5; }
+        .think { background:#ebf8ff; border-left:8px solid #2b6cb0; border-radius:10px; padding:18px 20px; color:#1e40af; font-weight:700; font-size:21px; margin:25px 0; }
+        .think .t { color:#c53030; font-size:22px; margin-bottom:8px; }
+        .memo { width:100%; box-sizing:border-box; min-height:90px; font-size:18px; padding:10px; border:1px solid #cbd5e0; border-radius:8px; font-family:inherit; margin:6px 0 4px; }
+        .memo-note { font-size:14px; color:#a0aec0; }
+        .week-card { border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin:20px 0; }
+        .week-card h3 { margin:0 0 12px; color:#1a365d; font-size:22px; }
+        .week-card a { display:block; padding:10px 14px; margin:6px 0; border-radius:8px; background:#f7fafc; color:#2d3748; text-decoration:none; font-size:19px; }
+        .week-card a.rj { background:#ebf8ff; font-weight:700; }
+        .week-card a.lj { background:#fff7ed; font-weight:700; }
+        .intro-card { background:#f7fafc; }
+        .intro-head { font-size:20px; font-weight:800; color:#1a365d; margin-bottom:10px; word-break:keep-all; line-height:1.5; }
+        .week-card summary { font-size:21px; font-weight:800; color:#1a365d; cursor:pointer; padding:4px 0; }
+        .week-card[open] summary { margin-bottom:10px; }
+        .week-card a.off { color:#a0aec0; font-weight:400; }
+        .week-card a.off small { font-size:14px; }
+        .week-card a.vid { background:#fff5f5; color:#9b2c2c; font-weight:700; border:1px solid #fed7d7; }
+        .vid-ic { display:inline-block; background:#e53e3e; color:#fff; border-radius:6px; font-size:13px; padding:1px 7px; margin-right:4px; vertical-align:middle; }
+
+        /* ===== 화면 크기 자동 맞춤 (휴대폰 · 태블릿 · PC) ===== */
+        html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+        img { max-width:100%; height:auto; }
+        .verse, .help-box p, .sheet-item, .closing-words, .intro-text, .help-title, .help-theme, .hymn-pick, .think { word-break:keep-all; overflow-wrap:break-word; }
+        .verse { text-align:left; padding-left:44px; text-indent:-44px; }
+        .verse-num { text-indent:0; }
+        /* 휴대폰 (세로) */
+        @media (max-width: 600px) {
+            body { padding:0; font-size:18px; }
+            .container { border-radius:0; box-shadow:none; padding:18px 14px 30px; }
+            .header-section { padding:26px 14px; border-radius:12px; }
+            .header-section h1 { font-size:23px; }
+            .chapter-title { font-size:22px; }
+            .verse { font-size:19px; line-height:1.85; }
+            .help-box { padding:18px 16px; margin:28px 0; border-left-width:6px; }
+            .help-title { font-size:21px; }
+            .help-box p { font-size:19px; }
+            .sheet-item, .think { font-size:19px; }
+            .sheet-head { font-size:20px; }
+            .home-btn { font-size:16px; padding:10px 16px; right:12px; bottom:14px; }
+        }
+        /* 작은 휴대폰 */
+        @media (max-width: 360px) {
+            .verse, .help-box p, .sheet-item { font-size:18px; }
+            .header-section h1 { font-size:21px; }
+        }
+        /* 태블릿 (갤럭시탭 · 아이패드) */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body { padding:20px 16px; }
+            .container { max-width:none; padding:36px 40px; }
+            .verse { font-size:23px; line-height:1.95; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+        /* PC · 태블릿 가로 */
+        @media (min-width: 1025px) {
+            .container { max-width:960px; padding:44px 56px; }
+            .verse { font-size:23px; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <h1>예수님을 읽다, 예수님을 살다</h1>
+        <p class="series" style="margin:10px 0 0">READING JESUS · LIVING JESUS</p>
+    </div>
+    <div class="week-card intro-card">
+        <div class="intro-head">그리스도 중심 성경 읽기 - 예수님을 읽다, 예수님을 살다</div>
+        <a class="vid" href="https://youtu.be/obvBe-eO498" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 01 · 1권 도입 구약개관</a>
+    </div>
+    <details class="week-card" open>
+        <summary>01 Weekly · 창세기 1~24장</summary>
+        <a class="vid" href="https://youtu.be/LLu2xB_rIT4" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 02 · 1권 1강 창세기 1</a>
+        <a class="rj" href="RJ01W.html">READING JESUS 01 Weekly (창세기 1~24장)</a>
+        <a class="" href="G001G0104.html">001 · 창세기 1~4장</a>
+        <a class="" href="G002G0508.html">002 · 창세기 5~8장</a>
+        <a class="" href="G003G0912.html">003 · 창세기 9~12장</a>
+        <a class="" href="G004G1316.html">004 · 창세기 13~16장</a>
+        <a class="" href="G005G1720.html">005 · 창세기 17~20장</a>
+        <a class="" href="G006G2124.html">006 · 창세기 21~24장</a>
+        <a class="lj" href="LJ01W.html">LIVING JESUS 01 Weekly (창세기 1~24장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>02 Weekly · 창세기 25~50장</summary>
+        <a class="vid" href="https://youtu.be/yUeqd5_MsFY" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 03 · 1권 2강 창세기 2</a>
+        <a class="rj" href="RJ02W.html">READING JESUS 02 Weekly (창세기 25~50장)</a>
+        <a class="" href="G007G2528.html">007 · 창세기 25~28장</a>
+        <a class="" href="G008G2932.html">008 · 창세기 29~32장</a>
+        <a class="" href="G009G3336.html">009 · 창세기 33~36장</a>
+        <a class="" href="G010G3740.html">010 · 창세기 37~40장</a>
+        <a class="" href="G011G4145.html">011 · 창세기 41~45장</a>
+        <a class="" href="G012G4650.html">012 · 창세기 46~50장</a>
+        <a class="lj" href="LJ02W.html">LIVING JESUS 02 Weekly (창세기 25~50장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>03 Weekly · 출애굽기 1~40장</summary>
+        <a class="vid" href="https://youtu.be/nuumvEm2D9M" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 04 · 1권 3강 출애굽기</a>
+        <a class="rj" href="RJ03W.html">READING JESUS 03 Weekly (출애굽기 1~40장)</a>
+        <a class="" href="G013E0106.html">013 · 출애굽기 1~6장</a>
+        <a class="" href="G014E0712.html">014 · 출애굽기 7~12장</a>
+        <a class="" href="G015E1319.html">015 · 출애굽기 13~19장</a>
+        <a class="" href="G016E2026.html">016 · 출애굽기 20~26장</a>
+        <a class="" href="G017E2733.html">017 · 출애굽기 27~33장</a>
+        <a class="" href="G018E3440.html">018 · 출애굽기 34~40장</a>
+        <a class="lj" href="LJ03W.html">LIVING JESUS 03 Weekly (출애굽기 1~40장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>04 Weekly · 레위기 1~27장</summary>
+        <a class="vid" href="https://youtu.be/4Ttqlz3qR8Q" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 05 · 1권 4강 레위기</a>
+        <a class="rj" href="RJ04W.html">READING JESUS 04 Weekly (레위기 1~27장)</a>
+        <a class="" href="G019R0105.html">019 · 레위기 1~5장</a>
+        <a class="" href="G020R0610.html">020 · 레위기 6~10장</a>
+        <a class="" href="G021R1115.html">021 · 레위기 11~15장</a>
+        <a class="" href="G022R1620.html">022 · 레위기 16~20장</a>
+        <a class="" href="G023R2125.html">023 · 레위기 21~25장</a>
+        <a class="" href="G024R2627.html">024 · 레위기 26~27장</a>
+        <a class="lj" href="LJ04W.html">LIVING JESUS 04 Weekly (레위기 1~27장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>05 Weekly · 민수기 1~36장</summary>
+        <a class="vid" href="https://youtu.be/ODkCppuCsAA" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 06 · 1권 5강 민수기</a>
+        <a class="rj" href="RJ05W.html">READING JESUS 05 Weekly (민수기 1~36장)</a>
+        <a class="" href="G025N0106.html">025 · 민수기 1~6장</a>
+        <a class="" href="G026N0712.html">026 · 민수기 7~12장</a>
+        <a class="" href="G027N1318.html">027 · 민수기 13~18장</a>
+        <a class="" href="G028N1924.html">028 · 민수기 19~24장</a>
+        <a class="" href="G029N2530.html">029 · 민수기 25~30장</a>
+        <a class="" href="G030N3136.html">030 · 민수기 31~36장</a>
+        <a class="lj" href="LJ05W.html">LIVING JESUS 05 Weekly (민수기 1~36장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>06 Weekly · 신명기 1~34장</summary>
+        <a class="vid" href="https://youtu.be/nrGJvJz9WHI" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 07 · 1권 6강 신명기</a>
+        <a class="rj" href="RJ06W.html">READING JESUS 06 Weekly (신명기 1~34장)</a>
+        <a class="" href="G031D0106.html">031 · 신명기 1~6장</a>
+        <a class="" href="G032D0712.html">032 · 신명기 7~12장</a>
+        <a class="" href="G033D1318.html">033 · 신명기 13~18장</a>
+        <a class="" href="G034D1924.html">034 · 신명기 19~24장</a>
+        <a class="" href="G035D2529.html">035 · 신명기 25~29장</a>
+        <a class="" href="G036D3034.html">036 · 신명기 30~34장</a>
+        <a class="lj" href="LJ06W.html">LIVING JESUS 06 Weekly (신명기 1~34장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>07 Weekly · 여호수아 1~24장</summary>
+        <a class="vid" href="https://youtu.be/Eb6jCXeDHCg" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 08 · 1권 7강 여호수아</a>
+        <a class="rj" href="RJ07W.html">READING JESUS 07 Weekly (여호수아 1~24장)</a>
+        <a class="" href="G037J0104.html">037 · 여호수아 1~4장</a>
+        <a class="" href="G038J0508.html">038 · 여호수아 5~8장</a>
+        <a class="" href="G039J0912.html">039 · 여호수아 9~12장</a>
+        <a class="" href="G040J1316.html">040 · 여호수아 13~16장</a>
+        <a class="" href="G041J1720.html">041 · 여호수아 17~20장</a>
+        <a class="" href="G042J2124.html">042 · 여호수아 21~24장</a>
+        <a class="lj" href="LJ07W.html">LIVING JESUS 07 Weekly (여호수아 1~24장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>08 Weekly · 사사기 1장 ~ 룻기 4장</summary>
+        <a class="vid" href="https://youtu.be/A4BVjXOnJXY" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 09 · 2권 1강 사사기</a>
+        <a class="rj" href="RJ08W.html">READING JESUS 08 Weekly (사사기 1장 ~ 룻기 4장)</a>
+        <a class="" href="G043J0104.html">043 · 사사기 1~4장</a>
+        <a class="" href="G044J0508.html">044 · 사사기 5~8장</a>
+        <a class="" href="G045J0912.html">045 · 사사기 9~12장</a>
+        <a class="" href="G046J1316.html">046 · 사사기 13~16장</a>
+        <a class="" href="G047J1721.html">047 · 사사기 17~21장</a>
+        <a class="" href="G048R0104.html">048 · 룻기 1~4장</a>
+        <a class="lj" href="LJ08W.html">LIVING JESUS 08 Weekly (사사기 1장 ~ 룻기 4장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>09 Weekly · 사무엘상 1~31장</summary>
+        <a class="vid" href="https://youtu.be/YLuWUTeCltc" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 10 · 2권 2강 사무엘 상하 1</a>
+        <a class="rj" href="RJ09W.html">READING JESUS 09 Weekly (사무엘상 1~31장)</a>
+        <a class="" href="G049S0105.html">049 · 사무엘상 1~5장</a>
+        <a class="" href="G050S0610.html">050 · 사무엘상 6~10장</a>
+        <a class="" href="G051S1115.html">051 · 사무엘상 11~15장</a>
+        <a class="" href="G052S1620.html">052 · 사무엘상 16~20장</a>
+        <a class="" href="G053S2125.html">053 · 사무엘상 21~25장</a>
+        <a class="" href="G054S2631.html">054 · 사무엘상 26~31장</a>
+        <a class="lj" href="LJ09W.html">LIVING JESUS 09 Weekly (사무엘상 1~31장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>10 Weekly · 사무엘하 1~24장</summary>
+        <a class="vid" href="https://youtu.be/MVQgiGHrMec" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 11 · 2권 3강 사무엘 상하 2</a>
+        <a class="rj" href="RJ10W.html">READING JESUS 10 Weekly (사무엘하 1~24장)</a>
+        <a class="" href="G055S0104.html">055 · 사무엘하 1~4장</a>
+        <a class="" href="G056S0508.html">056 · 사무엘하 5~8장</a>
+        <a class="" href="G057S0912.html">057 · 사무엘하 9~12장</a>
+        <a class="" href="G058S1316.html">058 · 사무엘하 13~16장</a>
+        <a class="" href="G059S1720.html">059 · 사무엘하 17~20장</a>
+        <a class="" href="G060S2124.html">060 · 사무엘하 21~24장</a>
+        <a class="lj" href="LJ10W.html">LIVING JESUS 10 Weekly (사무엘하 1~24장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>11 Weekly · 열왕기상 1~22장</summary>
+        <a class="vid" href="https://youtu.be/OFxFwWNMEjw" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 12 · 2권 4강 열왕기 상하</a>
+        <a class="rj" href="RJ11W.html">READING JESUS 11 Weekly (열왕기상 1~22장)</a>
+        <a class="" href="G061K0104.html">061 · 열왕기상 1~4장</a>
+        <a class="" href="G062K0507.html">062 · 열왕기상 5~7장</a>
+        <a class="" href="G063K0810.html">063 · 열왕기상 8~10장</a>
+        <a class="" href="G064K1114.html">064 · 열왕기상 11~14장</a>
+        <a class="" href="G065K1518.html">065 · 열왕기상 15~18장</a>
+        <a class="" href="G066K1922.html">066 · 열왕기상 19~22장</a>
+        <a class="lj" href="LJ11W.html">LIVING JESUS 11 Weekly (열왕기상 1~22장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>12 Weekly · 열왕기하 1~25장</summary>
+        <a class="rj" href="RJ12W.html">READING JESUS 12 Weekly (열왕기하 1~25장)</a>
+        <a class="" href="G067K0104.html">067 · 열왕기하 1~4장</a>
+        <a class="" href="G068K0508.html">068 · 열왕기하 5~8장</a>
+        <a class="" href="G069K0912.html">069 · 열왕기하 9~12장</a>
+        <a class="" href="G070K1316.html">070 · 열왕기하 13~16장</a>
+        <a class="" href="G071K1720.html">071 · 열왕기하 17~20장</a>
+        <a class="" href="G072K2125.html">072 · 열왕기하 21~25장</a>
+        <a class="lj" href="LJ12W.html">LIVING JESUS 12 Weekly (열왕기하 1~25장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>13 Weekly · 역대상 1~29장</summary>
+        <a class="vid" href="https://youtu.be/DATMW23HVm4" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 13 · 2권 5강 역대 상하</a>
+        <a class="rj" href="RJ13W.html">READING JESUS 13 Weekly (역대상 1~29장)</a>
+        <a class="" href="G073C0105.html">073 · 역대상 1~5장</a>
+        <a class="" href="G074C0610.html">074 · 역대상 6~10장</a>
+        <a class="" href="G075C1115.html">075 · 역대상 11~15장</a>
+        <a class="" href="G076C1620.html">076 · 역대상 16~20장</a>
+        <a class="" href="G077C2125.html">077 · 역대상 21~25장</a>
+        <a class="" href="G078C2629.html">078 · 역대상 26~29장</a>
+        <a class="lj" href="LJ13W.html">LIVING JESUS 13 Weekly (역대상 1~29장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>14 Weekly · 역대하 1~36장</summary>
+        <a class="rj" href="RJ14W.html">READING JESUS 14 Weekly (역대하 1~36장)</a>
+        <a class="" href="G079C0106.html">079 · 역대하 1~6장</a>
+        <a class="" href="G080C0712.html">080 · 역대하 7~12장</a>
+        <a class="" href="G081C1318.html">081 · 역대하 13~18장</a>
+        <a class="" href="G082C1924.html">082 · 역대하 19~24장</a>
+        <a class="" href="G083C2530.html">083 · 역대하 25~30장</a>
+        <a class="" href="G084C3136.html">084 · 역대하 31~36장</a>
+        <a class="lj" href="LJ14W.html">LIVING JESUS 14 Weekly (역대하 1~36장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>15 Weekly · 에스라 1장 ~ 에스더 10장</summary>
+        <a class="vid" href="https://youtu.be/BxFFHUtlaSM" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 14 · 2권 6강 유배기</a>
+        <a class="vid" href="https://youtu.be/MIZFwFNaFkk" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 15 · 2권 7강 에스라 느헤미야 에스더</a>
+        <a class="rj" href="RJ15W.html">READING JESUS 15 Weekly (에스라 1장 ~ 에스더 10장)</a>
+        <a class="" href="G085E0105.html">085 · 에스라 1~5장</a>
+        <a class="" href="G086E0610.html">086 · 에스라 6~10장</a>
+        <a class="" href="G087N0106.html">087 · 느헤미야 1~6장</a>
+        <a class="" href="G088N0713.html">088 · 느헤미야 7~13장</a>
+        <a class="" href="G089E0105.html">089 · 에스더 1~5장</a>
+        <a class="" href="G090E0610.html">090 · 에스더 6~10장</a>
+        <a class="lj" href="LJ15W.html">LIVING JESUS 15 Weekly (에스라 1장 ~ 에스더 10장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>16 Weekly · 욥기 1~42장</summary>
+        <a class="vid" href="https://youtu.be/py_S7ICqOyQ" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 16 · 3권 1강 욥기</a>
+        <a class="rj" href="RJ16W.html">READING JESUS 16 Weekly (욥기 1~42장)</a>
+        <a class="" href="G091J0107.html">091 · 욥기 1~7장</a>
+        <a class="" href="G092J0814.html">092 · 욥기 8~14장</a>
+        <a class="" href="G093J1521.html">093 · 욥기 15~21장</a>
+        <a class="" href="G094J2228.html">094 · 욥기 22~28장</a>
+        <a class="" href="G095J2935.html">095 · 욥기 29~35장</a>
+        <a class="" href="G096J3642.html">096 · 욥기 36~42장</a>
+        <a class="lj" href="LJ16W.html">LIVING JESUS 16 Weekly (욥기 1~42장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>17 Weekly · 시편 1~36편</summary>
+        <a class="vid" href="https://youtu.be/dDzzD_vu0JI" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 17 · 3권 2강 시편 1</a>
+        <a class="rj" href="RJ17W.html">READING JESUS 17 Weekly (시편 1~36편)</a>
+        <a class="" href="G097P0106.html">097 · 시편 1~6편</a>
+        <a class="" href="G098P0712.html">098 · 시편 7~12편</a>
+        <a class="" href="G099P1318.html">099 · 시편 13~18편</a>
+        <a class="" href="G100P1924.html">100 · 시편 19~24편</a>
+        <a class="" href="G101P2530.html">101 · 시편 25~30편</a>
+        <a class="" href="G102P3136.html">102 · 시편 31~36편</a>
+        <a class="lj" href="LJ17W.html">LIVING JESUS 17 Weekly (시편 1~36편)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>18 Weekly · 시편 37~72편</summary>
+        <a class="vid" href="https://youtu.be/3js4uGzvsJY" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 18 · 3권 3강 시편 2</a>
+        <a class="rj" href="RJ18W.html">READING JESUS 18 Weekly (시편 37~72편)</a>
+        <a class="" href="G103P3742.html">103 · 시편 37~42편</a>
+        <a class="" href="G104P4348.html">104 · 시편 43~48편</a>
+        <a class="" href="G105P4954.html">105 · 시편 49~54편</a>
+        <a class="" href="G106P5560.html">106 · 시편 55~60편</a>
+        <a class="" href="G107P6166.html">107 · 시편 61~66편</a>
+        <a class="" href="G108P6772.html">108 · 시편 67~72편</a>
+        <a class="lj" href="LJ18W.html">LIVING JESUS 18 Weekly (시편 37~72편)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>19 Weekly · 시편 73~109편</summary>
+        <a class="vid" href="https://youtu.be/HlB72y13ork" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 19 · 3권 4강 시편 3</a>
+        <a class="rj" href="RJ19W.html">READING JESUS 19 Weekly (시편 73~109편)</a>
+        <a class="" href="G109P7378.html">109 · 시편 73~78편</a>
+        <a class="" href="G110P7984.html">110 · 시편 79~84편</a>
+        <a class="" href="G111P8590.html">111 · 시편 85~90편</a>
+        <a class="" href="G112P9196.html">112 · 시편 91~96편</a>
+        <a class="" href="G113P97102.html">113 · 시편 97~102편</a>
+        <a class="" href="G114P103109.html">114 · 시편 103~109편</a>
+        <a class="lj" href="LJ19W.html">LIVING JESUS 19 Weekly (시편 73~109편)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>20 Weekly · 시편 110~150편</summary>
+        <a class="vid" href="https://youtu.be/bDPOFSHgkQA" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 20 · 3권 5강 시편 4</a>
+        <a class="rj" href="RJ20W.html">READING JESUS 20 Weekly (시편 110~150편)</a>
+        <a class="" href="G115P110115.html">115 · 시편 110~115편</a>
+        <a class="" href="G116P116120.html">116 · 시편 116~120편</a>
+        <a class="" href="G117P121125.html">117 · 시편 121~125편</a>
+        <a class="" href="G118P126130.html">118 · 시편 126~130편</a>
+        <a class="" href="G119P131140.html">119 · 시편 131~140편</a>
+        <a class="" href="G120P141150.html">120 · 시편 141~150편</a>
+        <a class="lj" href="LJ20W.html">LIVING JESUS 20 Weekly (시편 110~150편)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>21 Weekly · 잠언 1~31장</summary>
+        <a class="vid" href="https://youtu.be/l8uNGDL9T0w" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 21 · 3권 6강 잠언</a>
+        <a class="rj" href="RJ21W.html">READING JESUS 21 Weekly (잠언 1~31장)</a>
+        <a class="" href="G121P0105.html">121 · 잠언 1~5장</a>
+        <a class="" href="G122P0610.html">122 · 잠언 6~10장</a>
+        <a class="" href="G123P1115.html">123 · 잠언 11~15장</a>
+        <a class="" href="G124P1620.html">124 · 잠언 16~20장</a>
+        <a class="" href="G125P2125.html">125 · 잠언 21~25장</a>
+        <a class="" href="G126P2631.html">126 · 잠언 26~31장</a>
+        <a class="lj" href="LJ21W.html">LIVING JESUS 21 Weekly (잠언 1~31장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>22 Weekly · 전도서 1장 ~ 아가 8장</summary>
+        <a class="vid" href="https://youtu.be/QIATHwMWS-I" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 22 · 3권 7강 전도서 아가</a>
+        <a class="rj" href="RJ22W.html">READING JESUS 22 Weekly (전도서 1장 ~ 아가 8장)</a>
+        <a class="" href="G127E0103.html">127 · 전도서 1~3장</a>
+        <a class="" href="G128E0406.html">128 · 전도서 4~6장</a>
+        <a class="" href="G129E0709.html">129 · 전도서 7~9장</a>
+        <a class="" href="G130E1012.html">130 · 전도서 10~12장</a>
+        <a class="" href="G131S0104.html">131 · 아가 1~4장</a>
+        <a class="" href="G132S0508.html">132 · 아가 5~8장</a>
+        <a class="lj" href="LJ22W.html">LIVING JESUS 22 Weekly (전도서 1장 ~ 아가 8장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>23 Weekly · 이사야 1~30장</summary>
+        <a class="vid" href="https://youtu.be/kRhEyqzxqUs" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 23 · 4권 1강 이사야</a>
+        <a class="rj" href="RJ23W.html">READING JESUS 23 Weekly (이사야 1~30장)</a>
+        <a class="" href="G133I0105.html">133 · 이사야 1~5장</a>
+        <a class="" href="G134I0610.html">134 · 이사야 6~10장</a>
+        <a class="" href="G135I1115.html">135 · 이사야 11~15장</a>
+        <a class="" href="G136I1620.html">136 · 이사야 16~20장</a>
+        <a class="" href="G137I2125.html">137 · 이사야 21~25장</a>
+        <a class="" href="G138I2630.html">138 · 이사야 26~30장</a>
+        <a class="lj" href="LJ23W.html">LIVING JESUS 23 Weekly (이사야 1~30장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>24 Weekly · 이사야 31~66장</summary>
+        <a class="rj" href="RJ24W.html">READING JESUS 24 Weekly (이사야 31~66장)</a>
+        <a class="" href="G139I3136.html">139 · 이사야 31~36장</a>
+        <a class="" href="G140I3742.html">140 · 이사야 37~42장</a>
+        <a class="" href="G141I4348.html">141 · 이사야 43~48장</a>
+        <a class="" href="G142I4954.html">142 · 이사야 49~54장</a>
+        <a class="" href="G143I5560.html">143 · 이사야 55~60장</a>
+        <a class="" href="G144I6166.html">144 · 이사야 61~66장</a>
+        <a class="lj" href="LJ24W.html">LIVING JESUS 24 Weekly (이사야 31~66장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>25 Weekly · 예레미야 1~30장</summary>
+        <a class="vid" href="https://youtu.be/MBoaA_5sid0" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 24 · 4권 2강 예레미야</a>
+        <a class="rj" href="RJ25W.html">READING JESUS 25 Weekly (예레미야 1~30장)</a>
+        <a class="" href="G145J0105.html">145 · 예레미야 1~5장</a>
+        <a class="" href="G146J0610.html">146 · 예레미야 6~10장</a>
+        <a class="" href="G147J1115.html">147 · 예레미야 11~15장</a>
+        <a class="" href="G148J1620.html">148 · 예레미야 16~20장</a>
+        <a class="" href="G149J2125.html">149 · 예레미야 21~25장</a>
+        <a class="" href="G150J2630.html">150 · 예레미야 26~30장</a>
+        <a class="lj" href="LJ25W.html">LIVING JESUS 25 Weekly (예레미야 1~30장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>26 Weekly · 예레미야 31장 ~ 예레미야애가 5장</summary>
+        <a class="rj" href="RJ26W.html">READING JESUS 26 Weekly (예레미야 31장 ~ 예레미야애가 5장)</a>
+        <a class="" href="G151J3135.html">151 · 예레미야 31~35장</a>
+        <a class="" href="G152J3640.html">152 · 예레미야 36~40장</a>
+        <a class="" href="G153J4145.html">153 · 예레미야 41~45장</a>
+        <a class="" href="G154J4650.html">154 · 예레미야 46~50장</a>
+        <a class="" href="G155J5152.html">155 · 예레미야 51~52장</a>
+        <a class="" href="G156J0105.html">156 · 예레미야애가 1~5장</a>
+        <a class="lj" href="LJ26W.html">LIVING JESUS 26 Weekly (예레미야 31장 ~ 예레미야애가 5장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>27 Weekly · 에스겔 1~24장</summary>
+        <a class="vid" href="https://youtu.be/t7MwSpxihPk" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 25 · 4권 3강 에스겔</a>
+        <a class="rj" href="RJ27W.html">READING JESUS 27 Weekly (에스겔 1~24장)</a>
+        <a class="" href="G157E0104.html">157 · 에스겔 1~4장</a>
+        <a class="" href="G158E0508.html">158 · 에스겔 5~8장</a>
+        <a class="" href="G159E0912.html">159 · 에스겔 9~12장</a>
+        <a class="" href="G160E1316.html">160 · 에스겔 13~16장</a>
+        <a class="" href="G161E1720.html">161 · 에스겔 17~20장</a>
+        <a class="" href="G162E2124.html">162 · 에스겔 21~24장</a>
+        <a class="lj" href="LJ27W.html">LIVING JESUS 27 Weekly (에스겔 1~24장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>28 Weekly · 에스겔 25~48장</summary>
+        <a class="rj" href="RJ28W.html">READING JESUS 28 Weekly (에스겔 25~48장)</a>
+        <a class="" href="G163E2528.html">163 · 에스겔 25~28장</a>
+        <a class="" href="G164E2932.html">164 · 에스겔 29~32장</a>
+        <a class="" href="G165E3336.html">165 · 에스겔 33~36장</a>
+        <a class="" href="G166E3740.html">166 · 에스겔 37~40장</a>
+        <a class="" href="G167E4144.html">167 · 에스겔 41~44장</a>
+        <a class="" href="G168E4548.html">168 · 에스겔 45~48장</a>
+        <a class="lj" href="LJ28W.html">LIVING JESUS 28 Weekly (에스겔 25~48장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>29 Weekly · 다니엘 1장 ~ 호세아 14장</summary>
+        <a class="vid" href="https://youtu.be/ytn1zktdYzM" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 26 · 4권 4강 묵시문학과 다니엘</a>
+        <a class="vid" href="https://youtu.be/4jdhnOw9rLw" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 27 · 4권 5강 소선지서</a>
+        <a class="rj" href="RJ29W.html">READING JESUS 29 Weekly (다니엘 1장 ~ 호세아 14장)</a>
+        <a class="" href="G169D0104.html">169 · 다니엘 1~4장</a>
+        <a class="" href="G170D0508.html">170 · 다니엘 5~8장</a>
+        <a class="" href="G171D0912.html">171 · 다니엘 9~12장</a>
+        <a class="" href="G172H0105.html">172 · 호세아 1~5장</a>
+        <a class="" href="G173H0610.html">173 · 호세아 6~10장</a>
+        <a class="" href="G174H1114.html">174 · 호세아 11~14장</a>
+        <a class="lj" href="LJ29W.html">LIVING JESUS 29 Weekly (다니엘 1장 ~ 호세아 14장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>30 Weekly · 요엘 1장 ~ 스바냐 3장</summary>
+        <a class="rj" href="RJ30W.html">READING JESUS 30 Weekly (요엘 1장 ~ 스바냐 3장)</a>
+        <a class="" href="G175J0103.html">175 · 요엘 1장 ~ 아모스 3장</a>
+        <a class="" href="G176A0409.html">176 · 아모스 4~9장</a>
+        <a class="" href="G177O0104.html">177 · 오바댜 1장 ~ 요나 4장</a>
+        <a class="" href="G178M0107.html">178 · 미가 1~7장</a>
+        <a class="" href="G179N0103.html">179 · 나훔 1장 ~ 하박국 3장</a>
+        <a class="" href="G180Z0103.html">180 · 스바냐 1~3장</a>
+        <a class="lj" href="LJ30W.html">LIVING JESUS 30 Weekly (요엘 1장 ~ 스바냐 3장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>31 Weekly · 학개 1장 ~ 말라기 4장</summary>
+        <a class="rj" href="RJ31W.html">READING JESUS 31 Weekly (학개 1장 ~ 말라기 4장)</a>
+        <a class="" href="G181H0102.html">181 · 학개 1~2장</a>
+        <a class="" href="G182Z0105.html">182 · 스가랴 1~5장</a>
+        <a class="" href="G183Z0610.html">183 · 스가랴 6~10장</a>
+        <a class="" href="G184Z1114.html">184 · 스가랴 11~14장</a>
+        <a class="" href="G185M0102.html">185 · 말라기 1~2장</a>
+        <a class="" href="G186M0304.html">186 · 말라기 3~4장</a>
+        <a class="lj" href="LJ31W.html">LIVING JESUS 31 Weekly (학개 1장 ~ 말라기 4장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>32 Weekly · 마태복음 1~18장</summary>
+        <a class="vid" href="https://youtu.be/aV-7QO8KdnY" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 28 · 5권 1강 복음서 1</a>
+        <a class="rj" href="RJ32W.html">READING JESUS 32 Weekly (마태복음 1~18장)</a>
+        <a class="" href="G187M0103.html">187 · 마태복음 1~3장</a>
+        <a class="" href="G188M0406.html">188 · 마태복음 4~6장</a>
+        <a class="" href="G189M0709.html">189 · 마태복음 7~9장</a>
+        <a class="" href="G190M1012.html">190 · 마태복음 10~12장</a>
+        <a class="" href="G191M1315.html">191 · 마태복음 13~15장</a>
+        <a class="" href="G192M1618.html">192 · 마태복음 16~18장</a>
+        <a class="lj" href="LJ32W.html">LIVING JESUS 32 Weekly (마태복음 1~18장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>33 Weekly · 마태복음 19장 ~ 마가복음 16장</summary>
+        <a class="vid" href="https://youtu.be/1AuD1F7RaDw" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 29 · 5권 2강 복음서 2</a>
+        <a class="rj" href="RJ33W.html">READING JESUS 33 Weekly (마태복음 19장 ~ 마가복음 16장)</a>
+        <a class="" href="G193M1921.html">193 · 마태복음 19~21장</a>
+        <a class="" href="G194M2224.html">194 · 마태복음 22~24장</a>
+        <a class="" href="G195M2528.html">195 · 마태복음 25~28장</a>
+        <a class="" href="G196M0105.html">196 · 마가복음 1~5장</a>
+        <a class="" href="G197M0610.html">197 · 마가복음 6~10장</a>
+        <a class="" href="G198M1116.html">198 · 마가복음 11~16장</a>
+        <a class="lj" href="LJ33W.html">LIVING JESUS 33 Weekly (마태복음 19장 ~ 마가복음 16장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>34 Weekly · 누가복음 1~24장</summary>
+        <a class="vid" href="https://youtu.be/9j9RhkVMoKw" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 30 · 5권 3강 복음서 3</a>
+        <a class="rj" href="RJ34W.html">READING JESUS 34 Weekly (누가복음 1~24장)</a>
+        <a class="" href="G199L0104.html">199 · 누가복음 1~4장</a>
+        <a class="" href="G200L0508.html">200 · 누가복음 5~8장</a>
+        <a class="" href="G201L0912.html">201 · 누가복음 9~12장</a>
+        <a class="" href="G202L1316.html">202 · 누가복음 13~16장</a>
+        <a class="" href="G203L1720.html">203 · 누가복음 17~20장</a>
+        <a class="" href="G204L2124.html">204 · 누가복음 21~24장</a>
+        <a class="lj" href="LJ34W.html">LIVING JESUS 34 Weekly (누가복음 1~24장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>35 Weekly · 요한복음 1~21장</summary>
+        <a class="vid" href="https://youtu.be/7AlFvpeVHXI" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 31 · 5권 4강 복음서 4</a>
+        <a class="rj" href="RJ35W.html">READING JESUS 35 Weekly (요한복음 1~21장)</a>
+        <a class="" href="G205J0104.html">205 · 요한복음 1~4장</a>
+        <a class="" href="G206J0508.html">206 · 요한복음 5~8장</a>
+        <a class="" href="G207J0912.html">207 · 요한복음 9~12장</a>
+        <a class="" href="G208J1316.html">208 · 요한복음 13~16장</a>
+        <a class="" href="G209J1719.html">209 · 요한복음 17~19장</a>
+        <a class="" href="G210J2021.html">210 · 요한복음 20~21장</a>
+        <a class="lj" href="LJ35W.html">LIVING JESUS 35 Weekly (요한복음 1~21장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>36 Weekly · 사도행전 1~15장</summary>
+        <a class="vid" href="https://youtu.be/ovYiJ_q0aMg" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 32 · 5권 5강 사도행전 1</a>
+        <a class="rj" href="RJ36W.html">READING JESUS 36 Weekly (사도행전 1~15장)</a>
+        <a class="" href="G211A0103.html">211 · 사도행전 1~3장</a>
+        <a class="" href="G212A0405.html">212 · 사도행전 4~5장</a>
+        <a class="" href="G213A0608.html">213 · 사도행전 6~8장</a>
+        <a class="" href="G214A0910.html">214 · 사도행전 9~10장</a>
+        <a class="" href="G215A1113.html">215 · 사도행전 11~13장</a>
+        <a class="" href="G216A1415.html">216 · 사도행전 14~15장</a>
+        <a class="lj" href="LJ36W.html">LIVING JESUS 36 Weekly (사도행전 1~15장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>37 Weekly · 사도행전 16~28장</summary>
+        <a class="vid" href="https://youtu.be/heD3yyHR77c" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 33 · 5권 6강 사도행전 2</a>
+        <a class="rj" href="RJ37W.html">READING JESUS 37 Weekly (사도행전 16~28장)</a>
+        <a class="" href="G217A1618.html">217 · 사도행전 16~18장</a>
+        <a class="" href="G218A1920.html">218 · 사도행전 19~20장</a>
+        <a class="" href="G219A2122.html">219 · 사도행전 21~22장</a>
+        <a class="" href="G220A2324.html">220 · 사도행전 23~24장</a>
+        <a class="" href="G221A2526.html">221 · 사도행전 25~26장</a>
+        <a class="" href="G222A2728.html">222 · 사도행전 27~28장</a>
+        <a class="lj" href="LJ37W.html">LIVING JESUS 37 Weekly (사도행전 16~28장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>38 Weekly · 로마서 1~16장</summary>
+        <a class="vid" href="https://youtu.be/cUYgRHn7lOk" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 34 · 5권 7강 로마서</a>
+        <a class="rj" href="RJ38W.html">READING JESUS 38 Weekly (로마서 1~16장)</a>
+        <a class="" href="G223R0103.html">223 · 로마서 1~3장</a>
+        <a class="" href="G224R0406.html">224 · 로마서 4~6장</a>
+        <a class="" href="G225R0708.html">225 · 로마서 7~8장</a>
+        <a class="" href="G226R0911.html">226 · 로마서 9~11장</a>
+        <a class="" href="G227R1214.html">227 · 로마서 12~14장</a>
+        <a class="" href="G228R1516.html">228 · 로마서 15~16장</a>
+        <a class="lj" href="LJ38W.html">LIVING JESUS 38 Weekly (로마서 1~16장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>39 Weekly · 고린도전서 1장 ~ 고린도후서 6장</summary>
+        <a class="vid" href="https://youtu.be/w6Zsa0LU7AE" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 35 · 6권 1강 바울 서신 1</a>
+        <a class="rj" href="RJ39W.html">READING JESUS 39 Weekly (고린도전서 1장 ~ 고린도후서 6장)</a>
+        <a class="" href="G229C0104.html">229 · 고린도전서 1~4장</a>
+        <a class="" href="G230C0508.html">230 · 고린도전서 5~8장</a>
+        <a class="" href="G231C0912.html">231 · 고린도전서 9~12장</a>
+        <a class="" href="G232C1316.html">232 · 고린도전서 13~16장</a>
+        <a class="" href="G233C0103.html">233 · 고린도후서 1~3장</a>
+        <a class="" href="G234C0406.html">234 · 고린도후서 4~6장</a>
+        <a class="lj" href="LJ39W.html">LIVING JESUS 39 Weekly (고린도전서 1장 ~ 고린도후서 6장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>40 Weekly · 고린도후서 7장 ~ 빌립보서 4장</summary>
+        <a class="vid" href="https://youtu.be/aP08iEL7vdQ" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 36 · 6권 2강 바울 서신 2</a>
+        <a class="vid" href="https://youtu.be/IvcfBnhTAGE" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 37 · 6권 3강 바울 서신 3</a>
+        <a class="rj" href="RJ40W.html">READING JESUS 40 Weekly (고린도후서 7장 ~ 빌립보서 4장)</a>
+        <a class="" href="G235C0709.html">235 · 고린도후서 7~9장</a>
+        <a class="" href="G236C1013.html">236 · 고린도후서 10~13장</a>
+        <a class="" href="G237G0106.html">237 · 갈라디아서 1~6장</a>
+        <a class="" href="G238E0103.html">238 · 에베소서 1~3장</a>
+        <a class="" href="G239E0406.html">239 · 에베소서 4~6장</a>
+        <a class="" href="G240B0104.html">240 · 빌립보서 1~4장</a>
+        <a class="lj" href="LJ40W.html">LIVING JESUS 40 Weekly (고린도후서 7장 ~ 빌립보서 4장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>41 Weekly · 골로새서 1장 ~ 빌레몬서</summary>
+        <a class="rj" href="RJ41W.html">READING JESUS 41 Weekly (골로새서 1장 ~ 빌레몬서)</a>
+        <a class="" href="G241G0104.html">241 · 골로새서 1~4장</a>
+        <a class="" href="G242D0105.html">242 · 데살로니가전서 1~5장</a>
+        <a class="" href="G243D0103.html">243 · 데살로니가후서 1~3장</a>
+        <a class="" href="G244D0106.html">244 · 디모데전서 1~6장</a>
+        <a class="" href="G245D0104.html">245 · 디모데후서 1~4장</a>
+        <a class="" href="G246D0101.html">246 · 디도서 1장 ~ 빌레몬서 1장</a>
+        <a class="lj" href="LJ41W.html">LIVING JESUS 41 Weekly (골로새서 1장 ~ 빌레몬서)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>42 Weekly · 히브리서 1장 ~ 야고보서 5장</summary>
+        <a class="vid" href="https://youtu.be/9coXCovH_Kc" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 38 · 6권 4강 히브리서</a>
+        <a class="rj" href="RJ42W.html">READING JESUS 42 Weekly (히브리서 1장 ~ 야고보서 5장)</a>
+        <a class="" href="G247H0103.html">247 · 히브리서 1~3장</a>
+        <a class="" href="G248H0406.html">248 · 히브리서 4~6장</a>
+        <a class="" href="G249H0709.html">249 · 히브리서 7~9장</a>
+        <a class="" href="G250H1013.html">250 · 히브리서 10~13장</a>
+        <a class="" href="G251J0103.html">251 · 야고보서 1~3장</a>
+        <a class="" href="G252J0405.html">252 · 야고보서 4~5장</a>
+        <a class="lj" href="LJ42W.html">LIVING JESUS 42 Weekly (히브리서 1장 ~ 야고보서 5장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>43 Weekly · 베드로전서 1장 ~ 유다서</summary>
+        <a class="vid" href="https://youtu.be/yxTmK4m2ekM" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 39 · 6권 5강 요한일서</a>
+        <a class="rj" href="RJ43W.html">READING JESUS 43 Weekly (베드로전서 1장 ~ 유다서)</a>
+        <a class="" href="G253P0105.html">253 · 베드로전서 1~5장</a>
+        <a class="" href="G254P0103.html">254 · 베드로후서 1~3장</a>
+        <a class="" href="G255J0103.html">255 · 요한일서 1~3장</a>
+        <a class="" href="G256J0405.html">256 · 요한일서 4~5장</a>
+        <a class="" href="G257J0101.html">257 · 요한이서 1장 ~ 요한삼서 1장</a>
+        <a class="" href="G258Y0101.html">258 · 유다서 1장</a>
+        <a class="lj" href="LJ43W.html">LIVING JESUS 43 Weekly (베드로전서 1장 ~ 유다서)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>44 Weekly · 요한계시록 1~11장</summary>
+        <a class="vid" href="https://youtu.be/imWjNPHxDyc" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 40 · 6권 6강 요한계시록 1</a>
+        <a class="rj" href="RJ44W.html">READING JESUS 44 Weekly (요한계시록 1~11장)</a>
+        <a class="" href="G259R0101.html">259 · 요한계시록 1장</a>
+        <a class="" href="G260R0203.html">260 · 요한계시록 2~3장</a>
+        <a class="" href="G261R0405.html">261 · 요한계시록 4~5장</a>
+        <a class="" href="G262R0607.html">262 · 요한계시록 6~7장</a>
+        <a class="" href="G263R0809.html">263 · 요한계시록 8~9장</a>
+        <a class="" href="G264R1011.html">264 · 요한계시록 10~11장</a>
+        <a class="lj" href="LJ44W.html">LIVING JESUS 44 Weekly (요한계시록 1~11장)</a>
+    </details>
+    <details class="week-card" open>
+        <summary>45 Weekly · 요한계시록 12~22장</summary>
+        <a class="vid" href="https://youtu.be/7hQSOYCETPE" target="_blank" rel="noopener"><span class="vid-ic">▶</span> 영상 41 · 6권 7강 요한계시록 2</a>
+        <a class="rj" href="RJ45W.html">READING JESUS 45 Weekly (요한계시록 12~22장)</a>
+        <a class="" href="G265R1213.html">265 · 요한계시록 12~13장</a>
+        <a class="" href="G266R1415.html">266 · 요한계시록 14~15장</a>
+        <a class="" href="G267R1617.html">267 · 요한계시록 16~17장</a>
+        <a class="" href="G268R1819.html">268 · 요한계시록 18~19장</a>
+        <a class="" href="G269R2021.html">269 · 요한계시록 20~21장</a>
+        <a class="" href="G270R2222.html">270 · 요한계시록 22장</a>
+        <a class="lj" href="LJ45W.html">LIVING JESUS 45 Weekly (요한계시록 12~22장)</a>
+    </details>
+
+    <div class="footer">
+        &copy; 예수님을 읽다, 예수님을 살다 · 정재학 목사
+    </div>
+</div>
+
+<div class="font-ctrl" aria-label="글자 크기">
+    <button type="button" onclick="fontStep(-1)" aria-label="글자 작게">가<small>−</small></button>
+    <span id="fontLv">100%</span>
+    <button type="button" onclick="fontStep(1)" aria-label="글자 크게">가<small>+</small></button>
+</div>
+<script>
+// 글자 크기: 이 기기에 저장되어 다음에 열어도 유지됩니다
+(function(){
+  var LV=[0.85,1,1.15,1.3,1.5], KEY='rj-font', c=document.querySelector('.container');
+  var i=parseInt(localStorage.getItem(KEY)||'1',10); if(!(i>=0&&i<LV.length)) i=1;
+  function apply(){ c.style.zoom=LV[i]; document.getElementById('fontLv').textContent=Math.round(LV[i]*100)+'%'; }
+  window.fontStep=function(d){ i=Math.max(0,Math.min(LV.length-1,i+d)); localStorage.setItem(KEY,i); apply(); };
+  apply();
+})();
+</script>
+
+</body>
+</html>

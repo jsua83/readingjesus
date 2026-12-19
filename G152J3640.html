@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>예수님을 읽다, 예수님을 살다 · Reading Jesus 152 · 예레미야 36~40장</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+            font-size: 20px; 
+            line-height: 1.9;
+            color: #222222;
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* --- 1. 상단 타이틀 섹션 --- */
+        .header-section {
+            text-align: center;
+            background-color: #1a365d;
+            color: #ffffff;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(26, 54, 93, 0.2);
+        }
+        .header-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 15px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 15px;
+        }
+        .header-section .sub-title {
+            font-size: 22px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin: 8px 0;
+        }
+
+        /* --- 공통 박스 디자인 --- */
+        .confession-box {
+            background-color: #fef8ec;
+            border: 2px solid #f6e0b5;
+            border-left: 8px solid #d69e2e;
+            padding: 20px 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .confession-title {
+            font-weight: 800;
+            color: #975a16;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-decoration: underline;
+            text-underline-position: under;
+        }
+        
+        .lords-prayer-box {
+            background-color: #ebf8ff;
+            border: 2px solid #bee3f8;
+            border-left: 8px solid #3182ce;
+        }
+        .lords-prayer-box .confession-title {
+            color: #2b6cb0;
+        }
+
+        /* --- 2. 찬송가 섹션 --- */
+        .hymn-section {
+            text-align: center;
+            margin: 50px 0;
+            background-color: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .hymn-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .hymn-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 3. 5가지 포인트 섹션 --- */
+        .points-wrapper {
+            background-color: #f0fdf4;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            border: 1px solid #bbf7d0;
+        }
+        .points-main-title {
+            color: #166534;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #86efac;
+            padding-bottom: 15px;
+        }
+        
+        .point-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 6px solid #22c55e;
+            font-size: 20px;
+        }
+        .point-title {
+            display: block;
+            font-weight: 800;
+            color: #15803d;
+            font-size: 22px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0fdf4;
+        }
+        .quote {
+            background-color: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 10px 15px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* --- 도입 문구 --- */
+        .intro-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #2b6cb0;
+            margin: 50px 0;
+            background-color: #ebf8ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* --- 4. 성경 본문 섹션 --- */
+        .bible-section {
+            margin-top: 60px;
+        }
+        .bible-main-title {
+            color: #2c5282;
+            font-size: 28px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chapter-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #c53030;
+            margin: 50px 0 20px 0;
+            background-color: #fff5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 6px solid #c53030;
+        }
+        .verse {
+            margin-bottom: 12px;
+            font-size: 22px; 
+            text-align: justify;
+        }
+        .verse-num {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-weight: bold;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .amen-text {
+            text-align: right;
+            font-weight: 800;
+            font-size: 24px;
+            color: #e53e3e;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #e2e8f0;
+        }
+
+        /* --- 5. 마무리 및 푸터 --- */
+        .closing-words {
+            text-align: center;
+            margin: 60px 0 40px 0;
+            padding: 40px 30px;
+            background-color: #2d3748;
+            color: #f7fafc;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .closing-highlight {
+            color: #ecc94b;
+            font-size: 26px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #718096;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; }
+            .header-section h1 { font-size: 24px; }
+            .header-section .sub-title { font-size: 18px; }
+            .points-main-title { font-size: 22px; }
+            .point-title { font-size: 20px; }
+            .verse { font-size: 20px; }
+        }
+    
+        .header-section .series { font-size: 18px; color: #fbd38d; letter-spacing: 2px; font-weight: 700; margin: 0 0 6px 0; }
+        .hymn-pick { text-align:left; background:#fff; border:1px dashed #a0aec0; border-radius:10px; padding:15px 20px; margin:15px auto 0; max-width:560px; font-size:18px; }
+        .hymn-pick b { color:#2b6cb0; }
+        .hymn-placeholder { margin:15px auto 0; max-width:560px; height:180px; border:2px dashed #cbd5e0; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#a0aec0; font-size:18px; background:#fff; }
+        .help-box { background:#fffaf0; border:2px solid #fbd38d; border-left:8px solid #dd6b20; border-radius:12px; padding:25px 25px; margin:40px 0; }
+        .help-title { font-size:24px; font-weight:800; color:#c05621; margin-bottom:15px; }
+        .help-box p { margin:0 0 16px 0; font-size:21px; text-align:justify; }
+        .help-box p { line-height:1.9; text-align:left; word-break:keep-all; }
+        .help-box .hl { font-weight:800; color:#1a202c; background:linear-gradient(transparent 58%, #fde68a 58%); padding:0 2px; }
+        .help-box .hl-key { font-weight:800; color:#c53030; background:linear-gradient(transparent 58%, #fed7d7 58%); padding:0 2px; }
+        .read-tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+        .rt { font-size:17px; padding:5px 12px; border-radius:20px; background:#fff; border:1px solid #fbd38d; color:#4a5568; }
+        .rt b { margin-right:4px; }
+        .rt.basic b { color:#2b6cb0; }
+        .rt.core { background:#fff5f5; border-color:#feb2b2; }
+        .rt.core b { color:#c53030; }
+        .help-theme { font-size:23px; font-weight:800; color:#1a202c; margin:4px 0 14px; padding-left:12px; border-left:5px solid #dd6b20; line-height:1.5; }
+        .src-note { font-size:15px; color:#718096; text-align:right; margin-top:5px; }
+        .listen-btn { display:inline-block; margin-left:10px; padding:2px 14px; font-size:16px; border-radius:20px; border:1px solid #3182ce; background:#ebf8ff; color:#2b6cb0; cursor:pointer; vertical-align:middle; }
+        .listen-btn.on { background:#3182ce; color:#fff; }
+        .nav-row { display:flex; justify-content:space-between; gap:10px; margin:30px 0 10px; flex-wrap:wrap; }
+        .nav-row a { flex:1; text-align:center; padding:12px; border-radius:10px; background:#edf2f7; color:#1a365d; text-decoration:none; font-weight:700; font-size:18px; }
+        .home-btn { position:fixed; right:16px; bottom:18px; z-index:50; background:#1a365d; color:#fff; text-decoration:none; font-weight:800; font-size:18px; padding:12px 20px; border-radius:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+        .font-ctrl { position:fixed; left:16px; bottom:18px; z-index:50; display:flex; align-items:center; gap:4px; background:#fff; border:1px solid #cbd5e0; border-radius:30px; padding:4px; box-shadow:0 4px 12px rgba(0,0,0,0.18); font-family:inherit; }
+        .font-ctrl button { border:none; background:#edf2f7; color:#1a365d; font-weight:800; font-size:18px; width:48px; height:40px; border-radius:22px; cursor:pointer; font-family:inherit; }
+        .font-ctrl button small { font-size:14px; margin-left:1px; }
+        .font-ctrl span { font-size:13px; color:#4a5568; min-width:40px; text-align:center; }
+        .home-btn:hover { background:#2b6cb0; }
+        body { padding-bottom:70px; }
+        .slides { display:grid; grid-template-columns:1fr; gap:18px; }
+        .slide { border-radius:10px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.12); background:#fff; position:relative; cursor:zoom-in; }
+        .slide img { width:100%; display:block; }
+        .slide .no { position:absolute; top:8px; right:10px; background:rgba(26,54,93,0.85); color:#fff; font-size:14px; padding:2px 10px; border-radius:12px; }
+        .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:99; align-items:center; justify-content:center; flex-direction:column; }
+        .lightbox.show { display:flex; }
+        .lightbox img { max-width:100vw; max-height:85vh; }
+        .lightbox .bar { color:#fff; margin-top:12px; font-size:18px; display:flex; gap:20px; align-items:center; }
+        .lightbox button { font-size:20px; padding:8px 18px; border-radius:8px; border:none; background:#e2e8f0; cursor:pointer; }
+        .sheet-head { background:#ea580c; color:#fff; font-weight:800; font-size:22px; padding:8px 15px; border-radius:6px; margin:35px 0 15px; }
+        .sheet-item { font-size:21px; margin:0 0 18px 0; line-height:2.1; }
+        .blank { display:inline-block; min-width:90px; border-bottom:2px solid #1a365d; text-align:center; color:transparent; cursor:pointer; padding:0 6px; border-radius:4px; background:#f7fafc; }
+        .blank.open { color:#c53030; font-weight:800; background:#fff5f5; }
+        .think { background:#ebf8ff; border-left:8px solid #2b6cb0; border-radius:10px; padding:18px 20px; color:#1e40af; font-weight:700; font-size:21px; margin:25px 0; }
+        .think .t { color:#c53030; font-size:22px; margin-bottom:8px; }
+        .memo { width:100%; box-sizing:border-box; min-height:90px; font-size:18px; padding:10px; border:1px solid #cbd5e0; border-radius:8px; font-family:inherit; margin:6px 0 4px; }
+        .memo-note { font-size:14px; color:#a0aec0; }
+        .week-card { border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin:20px 0; }
+        .week-card h3 { margin:0 0 12px; color:#1a365d; font-size:22px; }
+        .week-card a { display:block; padding:10px 14px; margin:6px 0; border-radius:8px; background:#f7fafc; color:#2d3748; text-decoration:none; font-size:19px; }
+        .week-card a.rj { background:#ebf8ff; font-weight:700; }
+        .week-card a.lj { background:#fff7ed; font-weight:700; }
+        .intro-card { background:#f7fafc; }
+        .intro-head { font-size:20px; font-weight:800; color:#1a365d; margin-bottom:10px; word-break:keep-all; line-height:1.5; }
+        .week-card summary { font-size:21px; font-weight:800; color:#1a365d; cursor:pointer; padding:4px 0; }
+        .week-card[open] summary { margin-bottom:10px; }
+        .week-card a.off { color:#a0aec0; font-weight:400; }
+        .week-card a.off small { font-size:14px; }
+        .week-card a.vid { background:#fff5f5; color:#9b2c2c; font-weight:700; border:1px solid #fed7d7; }
+        .vid-ic { display:inline-block; background:#e53e3e; color:#fff; border-radius:6px; font-size:13px; padding:1px 7px; margin-right:4px; vertical-align:middle; }
+
+        /* ===== 화면 크기 자동 맞춤 (휴대폰 · 태블릿 · PC) ===== */
+        html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+        img { max-width:100%; height:auto; }
+        .verse, .help-box p, .sheet-item, .closing-words, .intro-text, .help-title, .help-theme, .hymn-pick, .think { word-break:keep-all; overflow-wrap:break-word; }
+        .verse { text-align:left; padding-left:44px; text-indent:-44px; }
+        .verse-num { text-indent:0; }
+        /* 휴대폰 (세로) */
+        @media (max-width: 600px) {
+            body { padding:0; font-size:18px; }
+            .container { border-radius:0; box-shadow:none; padding:18px 14px 30px; }
+            .header-section { padding:26px 14px; border-radius:12px; }
+            .header-section h1 { font-size:23px; }
+            .chapter-title { font-size:22px; }
+            .verse { font-size:19px; line-height:1.85; }
+            .help-box { padding:18px 16px; margin:28px 0; border-left-width:6px; }
+            .help-title { font-size:21px; }
+            .help-box p { font-size:19px; }
+            .sheet-item, .think { font-size:19px; }
+            .sheet-head { font-size:20px; }
+            .home-btn { font-size:16px; padding:10px 16px; right:12px; bottom:14px; }
+        }
+        /* 작은 휴대폰 */
+        @media (max-width: 360px) {
+            .verse, .help-box p, .sheet-item { font-size:18px; }
+            .header-section h1 { font-size:21px; }
+        }
+        /* 태블릿 (갤럭시탭 · 아이패드) */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body { padding:20px 16px; }
+            .container { max-width:none; padding:36px 40px; }
+            .verse { font-size:23px; line-height:1.95; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+        /* PC · 태블릿 가로 */
+        @media (min-width: 1025px) {
+            .container { max-width:960px; padding:44px 56px; }
+            .verse { font-size:23px; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <p class="series">READING JESUS 152</p>
+        <h1>예수님을 읽다, 예수님을 살다</h1>
+        <p class="sub-title">찬송가 524장 갈 길을 밝히 보이시니</p>
+        <p class="sub-title">예레미야 36~40장</p>
+    </div>
+
+    <div class="confession-box">
+        <div class="confession-title">사도신경</div>
+        나는 전능하신 아버지 하나님, 천지의 창조주를 믿습니다.<br>
+        나는 그의 유일하신 아들, 우리 주 예수 그리스도를 믿습니다.<br>
+        그는 성령으로 잉태되어 동정녀 마리아에게서 나시고,<br>
+        본디오 빌라도에게 고난을 받아 십자가에 못 박혀 죽으시고,<br>
+        장사된 지 사흘만에 죽은 자 가운데서 다시 살아나셨으며,<br>
+        하늘에 오르시어 전능하신 아버지 하나님 우편에 앉아 계시다가,<br>
+        거기로 부터 살아있는 자와 죽은 자를 심판하러 오십니다.<br>
+        나는 성령을 믿으며, 거룩한 공교회와 성도의 교제와<br>
+        죄를 용서 받는 것과 몸의 부활과 영생을 믿습니다. 아멘.
+    </div>
+
+    <div class="hymn-section">
+        <div class="hymn-title">찬송가 524장 갈 길을 밝히 보이시니</div>
+        <img class="hymn-image" src="img/hymn/524.jpg" alt="찬송가 524장 악보" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.outerHTML='<div class=&quot;hymn-placeholder&quot;>🎼 악보 이미지 자리</div>'}">
+        <img class="hymn-image" src="img/hymn/524-2.jpg" alt="찬송가 524장 악보 2" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+        <img class="hymn-image" src="img/hymn/524-3.jpg" alt="찬송가 524장 악보 3" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+    </div>
+
+    <div class="help-box">
+        <div class="help-title">오늘의 말씀, 예레미야 36~40장을 읽기에 도움을 주는 말씀</div>
+        <div class="read-tags"><span class="rt basic"><b>기본읽기</b> 예레미야 36~40장</span><span class="rt core"><b>핵심읽기</b> 예레미야 36장, 38장</span></div>
+        <div class="help-theme">왕이 칼로 두루마리를 베어 화로 불에 던져서</div>
+
+        <p>하나님이 말씀하신 목적은 회개였습니다. <strong class="hl-key">각기 악한 길에서 돌이키리니 그리하면 내가 그 악과 죄를 용서하리라</strong> 그러나 여호야김 왕은 말씀을 정면으로 거절합니다. <strong class="hl-key">여후디가 서너 쪽을 낭독하면 왕이 칼로 그것을 연하여 베어 화로 불에 던져서 두루마리를 모두 태웠더라</strong> 하나님은 같은 말씀을 다시 기록하게 하십니다. 말씀은 불태워도 사라지지 않습니다.</p>
+        <p>고관들은 예레미야를 매국노로 몰아 가둡니다. <strong class="hl-key">그 구덩이에는 물이 없고 진창뿐이므로 예레미야가 진창 속에 빠졌더라</strong> 구스 사람 에벳멜렉이 그를 건져 냅니다. 시드기야는 몰래 예레미야를 찾아오지만 항복하라는 말씀을 끝내 거부합니다.</p>
+        <p><strong class="hl-key">시드기야의 제십일년 넷째 달 아홉째 날에 성이 함락되니라</strong> 시드기야는 아들들이 죽는 것을 보고 두 눈이 뽑힌 채 끌려갑니다. 말씀을 거절한 결과입니다.</p>
+        <p>그러나 예레미야를 건진 에벳멜렉에게 하나님은 약속하십니다. <strong class="hl-key">내가 반드시 너를 구원할 것인즉</strong> <strong class="hl-key">이는 네가 나를 믿었음이라</strong> 무너지는 나라 가운데서도 <strong class="hl">믿는 자를 기억하시는 하나님</strong>이십니다. 예레미야는 라마에서 풀려나 남은 백성과 함께 머뭅니다.</p>
+    </div>
+
+    <div class="bible-section">
+        <h2 class="bible-main-title">📖 성경 본문 읽기</h2>
+        <div class="chapter-title">예레미야 36장 (1~32절)<button class="listen-btn" onclick="listen(this,'ch36')">🔊 듣기</button></div>
+        <div id="ch36">
+        <div class="verse"><span class="verse-num">1</span> 유다의 요시야 왕의 아들 여호야김 제사년에 여호와께로부터 예레미야에게 말씀이 임하니라 이르시되</div>
+        <div class="verse"><span class="verse-num">2</span> 너는 두루마리 책을 가져다가 내가 네게 말하던 날 곧 요시야의 날부터 오늘까지 이스라엘과 유다와 모든 나라에 대하여 내가 네게 일러 준 모든 말을 거기에 기록하라</div>
+        <div class="verse"><span class="verse-num">3</span> 유다 가문이 내가 그들에게 내리려 한 모든 재난을 듣고 각기 악한 길에서 돌이키리니 그리하면 내가 그 악과 죄를 용서하리라 하시니라</div>
+        <div class="verse"><span class="verse-num">4</span> 이에 예레미야가 네리야의 아들 바룩을 부르매 바룩이 예레미야가 불러 주는 대로 여호와께서 그에게 이르신 모든 말씀을 두루마리 책에 기록하니라</div>
+        <div class="verse"><span class="verse-num">5</span> 예레미야가 바룩에게 명령하여 이르되 나는 붙잡혔으므로 여호와의 집에 들어갈 수 없으니</div>
+        <div class="verse"><span class="verse-num">6</span> 너는 들어가서 내가 말한 대로 두루마리에 기록한 여호와의 말씀을 금식일에 여호와의 성전에 있는 백성의 귀에 낭독하고 유다 모든 성읍에서 온 자들의 귀에도 낭독하라</div>
+        <div class="verse"><span class="verse-num">7</span> 그들이 여호와 앞에 기도를 드리며 각기 악한 길을 떠나리라 여호와께서 이 백성에 대하여 선포하신 노여움과 분이 크니라</div>
+        <div class="verse"><span class="verse-num">8</span> 네리야의 아들 바룩이 선지자 예레미야가 자기에게 명령한 대로 하여 여호와의 성전에서 책에 있는 여호와의 모든 말씀을 낭독하니라</div>
+        <div class="verse"><span class="verse-num">9</span> 유다의 요시야 왕의 아들 여호야김의 제오년 구월에 예루살렘 모든 백성과 유다 성읍들에서 예루살렘에 이른 모든 백성이 여호와 앞에서 금식을 선포한지라</div>
+        <div class="verse"><span class="verse-num">10</span> 바룩이 여호와의 성전 위뜰 곧 여호와의 성전에 있는 새 문 어귀 곁에 있는 사반의 아들 서기관 그마랴의 방에서 그 책에 기록된 예레미야의 말을 모든 백성에게 낭독하니라</div>
+        <div class="verse"><span class="verse-num">11</span> 사반의 손자요 그마랴의 아들인 미가야가 그 책에 기록된 여호와의 말씀을 다 듣고</div>
+        <div class="verse"><span class="verse-num">12</span> 왕궁에 내려가서 서기관의 방에 들어가니 모든 고관 곧 서기관 엘리사마와 스마야의 아들 들라야와 악볼의 아들 엘라단과 사반의 아들 그마랴와 하나냐의 아들 시드기야와 모든 고관이 거기에 앉아 있는지라</div>
+        <div class="verse"><span class="verse-num">13</span> 미가야가 바룩이 백성의 귀에 책을 낭독할 때에 들은 모든 말을 그들에게 전하매</div>
+        <div class="verse"><span class="verse-num">14</span> 이에 모든 고관이 구시의 증손 셀레먀의 손자 느다냐의 아들 여후디를 바룩에게 보내 이르되 너는 백성의 귀에 낭독한 두루마리를 손에 가지고 오라 네리야의 아들 바룩이 두루마리를 손에 가지고 그들에게로 오니</div>
+        <div class="verse"><span class="verse-num">15</span> 그들이 바룩에게 이르되 앉아서 이를 우리 귀에 낭독하라 바룩이 그들의 귀에 낭독하매</div>
+        <div class="verse"><span class="verse-num">16</span> 그들이 그 모든 말씀을 듣고 놀라 서로 보며 바룩에게 이르되 우리가 이 모든 말을 왕에게 아뢰리라</div>
+        <div class="verse"><span class="verse-num">17</span> 그들이 또 바룩에게 물어 이르되 너는 그가 불러 주는 이 모든 말을 어떻게 기록하였느냐 청하노니 우리에게 알리라</div>
+        <div class="verse"><span class="verse-num">18</span> 바룩이 대답하되 그가 그의 입으로 이 모든 말을 내게 불러 주기로 내가 먹으로 책에 기록하였노라</div>
+        <div class="verse"><span class="verse-num">19</span> 이에 고관들이 바룩에게 이르되 너는 가서 예레미야와 함께 숨고 너희가 있는 곳을 사람에게 알리지 말라 하니라</div>
+        <div class="verse"><span class="verse-num">20</span> 그들이 두루마리를 서기관 엘리사마의 방에 두고 뜰에 들어가 왕께 나아가서 이 모든 말을 왕의 귀에 아뢰니</div>
+        <div class="verse"><span class="verse-num">21</span> 왕이 여후디를 보내어 두루마리를 가져오게 하매 여후디가 서기관 엘리사마의 방에서 가져다가 왕과 왕의 곁에 선 모든 고관의 귀에 낭독하니</div>
+        <div class="verse"><span class="verse-num">22</span> 그 때는 아홉째 달이라 왕이 겨울 궁전에 앉았고 그 앞에는 불 피운 화로가 있더라</div>
+        <div class="verse"><span class="verse-num">23</span> 여후디가 서너 쪽을 낭독하면 왕이 칼로 그것을 연하여 베어 화로 불에 던져서 두루마리를 모두 태웠더라</div>
+        <div class="verse"><span class="verse-num">24</span> 왕과 그의 신하들이 이 모든 말을 듣고도 두려워하거나 자기들의 옷을 찢지 아니하였고</div>
+        <div class="verse"><span class="verse-num">25</span> 엘라단과 들라야와 그마랴가 왕께 두루마리를 불사르지 말도록 아뢰어도 왕이 듣지 아니하였으며</div>
+        <div class="verse"><span class="verse-num">26</span> 왕이 왕의 아들 여라므엘과 아스리엘의 아들 스라야와 압디엘의 아들 셀레먀에게 명령하여 서기관 바룩과 선지자 예레미야를 잡으라 하였으나 여호와께서 그들을 숨기셨더라</div>
+        <div class="verse"><span class="verse-num">27</span> 왕이 두루마리와 바룩이 예레미야의 입을 통해 기록한 말씀을 불사른 후에 여호와의 말씀이 예레미야에게 임하니라 이르시되</div>
+        <div class="verse"><span class="verse-num">28</span> 너는 다시 다른 두루마리를 가지고 유다의 여호야김 왕이 불사른 첫 두루마리의 모든 말을 기록하고</div>
+        <div class="verse"><span class="verse-num">29</span> 또 유다의 여호야김 왕에 대하여 이와 같이 말하기를 여호와의 말씀에 네가 이 두루마리를 불사르며 말하기를 네가 어찌하여 바벨론의 왕이 반드시 와서 이 땅을 멸하고 사람과 짐승을 이 땅에서 없어지게 하리라 하는 말을 이 두루마리에 기록하였느냐 하도다</div>
+        <div class="verse"><span class="verse-num">30</span> 그러므로 여호와께서 유다의 왕 여호야김에 대하여 이와 같이 말씀하시니라 그에게 다윗의 왕위에 앉을 자가 없게 될 것이요 그의 시체는 버림을 당하여 낮에는 더위, 밤에는 추위를 당하리라</div>
+        <div class="verse"><span class="verse-num">31</span> 또 내가 그와 그의 자손과 신하들을 그들의 죄악으로 말미암아 벌할 것이라 내가 일찍이 그들과 예루살렘 주민과 유다 사람에게 그 모든 재난을 내리리라 선포하였으나 그들이 듣지 아니하였느니라</div>
+        <div class="verse"><span class="verse-num">32</span> 이에 예레미야가 다른 두루마리를 가져다가 네리야의 아들 서기관 바룩에게 주매 그가 유다의 여호야김 왕이 불사른 책의 모든 말을 예레미야가 전하는 대로 기록하고 그 외에도 그 같은 말을 많이 더 하였더라</div>
+        </div>
+        <div class="chapter-title">예레미야 37장 (1~21절)<button class="listen-btn" onclick="listen(this,'ch37')">🔊 듣기</button></div>
+        <div id="ch37">
+        <div class="verse"><span class="verse-num">1</span> 요시야의 아들 시드기야가 여호야김의 아들 고니야의 뒤를 이어 왕이 되었으니 이는 바벨론의 느부갓네살 왕이 그를 유다 땅의 왕으로 삼음이었더라</div>
+        <div class="verse"><span class="verse-num">2</span> 그와 그의 신하와 그의 땅 백성이 여호와께서 선지자 예레미야에게 하신 말씀을 듣지 아니하니라</div>
+        <div class="verse"><span class="verse-num">3</span> 시드기야 왕이 셀레먀의 아들 여후갈과 마아세야의 아들 제사장 스바냐를 선지자 예레미야에게 보내 청하되 너는 우리를 위하여 우리 하나님 여호와께 기도하라 하였으니</div>
+        <div class="verse"><span class="verse-num">4</span> 그 때에 예레미야가 갇히지 아니하였으므로 백성 가운데 출입하는 중이었더라</div>
+        <div class="verse"><span class="verse-num">5</span> 바로의 군대가 애굽에서 나오매 예루살렘을 에워쌌던 갈대아인이 그 소문을 듣고 예루살렘에서 떠났더라</div>
+        <div class="verse"><span class="verse-num">6</span> 여호와의 말씀이 선지자 예레미야에게 임하여 이르시되</div>
+        <div class="verse"><span class="verse-num">7</span> 이스라엘의 하나님 여호와께서 이와 같이 말씀하시니라 너희를 보내어 내게 구하게 한 유다의 왕에게 아뢰라 너희를 도우려고 나왔던 바로의 군대는 자기 땅 애굽으로 돌아가겠고</div>
+        <div class="verse"><span class="verse-num">8</span> 갈대아인이 다시 와서 이 성을 쳐서 빼앗아 불사르리라</div>
+        <div class="verse"><span class="verse-num">9</span> 여호와께서 이와 같이 말씀하시니라 너희는 스스로 속여 말하기를 갈대아인이 반드시 우리를 떠나리라 하지 말라 그들이 떠나지 아니하리라</div>
+        <div class="verse"><span class="verse-num">10</span> 가령 너희가 너희를 치는 갈대아인의 온 군대를 쳐서 그 중에 부상자만 남긴다 할지라도 그들이 각기 장막에서 일어나 이 성을 불사르리라</div>
+        <div class="verse"><span class="verse-num">11</span> 갈대아인의 군대가 바로의 군대를 두려워하여 예루살렘에서 떠나매</div>
+        <div class="verse"><span class="verse-num">12</span> 예레미야가 베냐민 땅에서 백성 가운데 분깃을 받으려고 예루살렘을 떠나 그리로 가려 하여</div>
+        <div class="verse"><span class="verse-num">13</span> 베냐민 문에 이른즉 하나냐의 손자요 셀레먀의 아들인 이리야라 이름하는 문지기의 우두머리가 선지자 예레미야를 붙잡아 이르되 네가 갈대아인에게 항복하려 하는도다</div>
+        <div class="verse"><span class="verse-num">14</span> 예레미야가 이르되 거짓이다 나는 갈대아인에게 항복하려 하지 아니하노라 이리야가 듣지 아니하고 예레미야를 잡아 고관들에게로 끌어 가매</div>
+        <div class="verse"><span class="verse-num">15</span> 고관들이 노여워하여 예레미야를 때려서 서기관 요나단의 집에 가두었으니 이는 그들이 이 집을 옥으로 삼았음이더라</div>
+        <div class="verse"><span class="verse-num">16</span> 예레미야가 뚜껑 씌운 웅덩이에 들어간 지 여러 날 만에</div>
+        <div class="verse"><span class="verse-num">17</span> 시드기야 왕이 사람을 보내어 그를 이끌어내고 왕궁에서 그에게 비밀히 물어 이르되 여호와께로부터 받은 말씀이 있느냐 예레미야가 대답하되 있나이다 또 이르되 왕이 바벨론의 왕의 손에 넘겨지리이다</div>
+        <div class="verse"><span class="verse-num">18</span> 예레미야가 다시 시드기야 왕에게 이르되 내가 왕에게나 왕의 신하에게나 이 백성에게 무슨 죄를 범하였기에 나를 옥에 가두었나이까</div>
+        <div class="verse"><span class="verse-num">19</span> 바벨론의 왕이 와서 왕과 이 땅을 치지 아니하리라고 예언한 왕의 선지자들이 이제 어디 있나이까</div>
+        <div class="verse"><span class="verse-num">20</span> 내 주 왕이여 이제 청하건대 내게 들으시며 나의 탄원을 받으사 나를 서기관 요나단의 집으로 돌려보내지 마옵소서 내가 거기에서 죽을까 두려워하나이다</div>
+        <div class="verse"><span class="verse-num">21</span> 이에 시드기야 왕이 명령하여 예레미야를 감옥 뜰에 두고 떡 만드는 자의 거리에서 매일 떡 한 개씩 그에게 주게 하매 성중에 떡이 떨어질 때까지 이르니라 예레미야가 감옥 뜰에 머무니라</div>
+        </div>
+        <div class="chapter-title">예레미야 38장 (1~28절)<button class="listen-btn" onclick="listen(this,'ch38')">🔊 듣기</button></div>
+        <div id="ch38">
+        <div class="verse"><span class="verse-num">1</span> 맛단의 아들 스바댜와 바스훌의 아들 그다랴와 셀레먀의 아들 유갈과 말기야의 아들 바스훌이 예레미야가 모든 백성에게 이르는 말을 들은즉 이르기를</div>
+        <div class="verse"><span class="verse-num">2</span> 여호와께서 이와 같이 말씀하시되 이 성에 머무는 자는 칼과 기근과 전염병에 죽으리라 그러나 갈대아인에게 항복하는 자는 살리니 그는 노략물을 얻음 같이 자기의 목숨을 건지리라</div>
+        <div class="verse"><span class="verse-num">3</span> 여호와께서 이와 같이 말씀하시니라 이 성이 반드시 바벨론의 왕의 군대의 손에 넘어가리니 그가 차지하리라 하셨다 하는지라</div>
+        <div class="verse"><span class="verse-num">4</span> 이에 그 고관들이 왕께 아뢰되 이 사람이 백성의 평안을 구하지 아니하고 재난을 구하오니 청하건대 이 사람을 죽이소서 그가 이같이 말하여 이 성에 남은 군사의 손과 모든 백성의 손을 약하게 하나이다</div>
+        <div class="verse"><span class="verse-num">5</span> 시드기야 왕이 이르되 보라 그가 너희 손 안에 있느니라 왕은 조금도 너희를 거스를 수 없느니라 하는지라</div>
+        <div class="verse"><span class="verse-num">6</span> 그들이 예레미야를 끌어다가 감옥 뜰에 있는 왕의 아들 말기야의 구덩이에 던져 넣을 때에 예레미야를 줄로 달아내렸는데 그 구덩이에는 물이 없고 진창뿐이므로 예레미야가 진창 속에 빠졌더라</div>
+        <div class="verse"><span class="verse-num">7</span> 왕궁 내시 구스인 에벳멜렉이 그들이 예레미야를 구덩이에 던져 넣었음을 들으니라 그 때에 왕이 베냐민 문에 앉았더니</div>
+        <div class="verse"><span class="verse-num">8</span> 에벳멜렉이 왕궁에서 나와 왕께 아뢰어 이르되</div>
+        <div class="verse"><span class="verse-num">9</span> 내 주 왕이여 저 사람들이 선지자 예레미야에게 행한 모든 일은 악하니이다 성 중에 떡이 떨어졌거늘 그들이 그를 구덩이에 던져 넣었으니 그가 거기에서 굶어 죽으리이다 하니</div>
+        <div class="verse"><span class="verse-num">10</span> 왕이 구스 사람 에벳멜렉에게 명령하여 이르되 너는 여기서 삼십 명을 데리고 가서 선지자 예레미야가 죽기 전에 그를 구덩이에서 끌어내라</div>
+        <div class="verse"><span class="verse-num">11</span> 에벳멜렉이 사람들을 데리고 왕궁 곳간 밑 방에 들어가서 거기에서 헝겊과 낡은 옷을 가져다가 그것을 구덩이에 있는 예레미야에게 밧줄로 내리며</div>
+        <div class="verse"><span class="verse-num">12</span> 구스인 에벳멜렉이 예레미야에게 이르되 당신은 이 헝겊과 낡은 옷을 당신의 겨드랑이에 대고 줄을 그 아래에 대시오 예레미야가 그대로 하매</div>
+        <div class="verse"><span class="verse-num">13</span> 그들이 줄로 예레미야를 구덩이에서 끌어낸지라 예레미야가 시위대 뜰에 머무니라</div>
+        <div class="verse"><span class="verse-num">14</span> 시드기야 왕이 사람을 보내어 선지자 예레미야를 여호와의 성전 셋째 문으로 데려오게 하고 왕이 예레미야에게 이르되 내가 네게 한 가지 일을 물으리니 한 마디도 내게 숨기지 말라</div>
+        <div class="verse"><span class="verse-num">15</span> 예레미야가 시드기야에게 이르되 내가 이 일을 왕에게 아시게 하여도 왕이 결코 나를 죽이지 아니하시리이까 가령 내가 왕을 권한다 할지라도 왕이 듣지 아니하시리이다</div>
+        <div class="verse"><span class="verse-num">16</span> 시드기야 왕이 비밀히 예레미야에게 맹세하여 이르되 우리에게 이 영혼을 지으신 여호와께서 살아 계심을 두고 맹세하노니 내가 너를 죽이지도 아니하겠으며 네 생명을 찾는 그 사람들의 손에 넘기지도 아니하리라 하는지라</div>
+        <div class="verse"><span class="verse-num">17</span> 예레미야가 시드기야에게 이르되 만군의 하나님이신 이스라엘의 하나님 여호와께서 이와 같이 말씀하시되 네가 만일 바벨론의 왕의 고관들에게 항복하면 네 생명이 살겠고 이 성이 불사름을 당하지 아니하겠고 너와 네 가족이 살려니와</div>
+        <div class="verse"><span class="verse-num">18</span> 네가 만일 나가서 바벨론의 왕의 고관들에게 항복하지 아니하면 이 성이 갈대아인의 손에 넘어가리니 그들이 이 성을 불사를 것이며 너는 그들의 손을 벗어나지 못하리라 하셨나이다</div>
+        <div class="verse"><span class="verse-num">19</span> 시드기야 왕이 예레미야에게 이르되 나는 갈대아인에게 항복한 유다인을 두려워하노라 염려하건대 갈대아인이 나를 그들의 손에 넘기면 그들이 나를 조롱할까 하노라 하는지라</div>
+        <div class="verse"><span class="verse-num">20</span> 예레미야가 이르되 그 무리가 왕을 그들에게 넘기지 아니하리이다 원하옵나니 내가 왕에게 아뢴 바 여호와의 목소리에 순종하소서 그리하면 왕이 복을 받아 생명을 보전하시리이다</div>
+        <div class="verse"><span class="verse-num">21</span> 그러나 만일 항복하기를 거절하시면 여호와께서 내게 보이신 말씀대로 되리이다</div>
+        <div class="verse"><span class="verse-num">22</span> 보라 곧 유다 왕궁에 남아 있는 모든 여자가 바벨론 왕의 고관들에게로 끌려갈 것이요 그 여자들은 네게 말하기를 네 친구들이 너를 꾀어 이기고 네 발이 진흙에 빠짐을 보고 물러갔도다 하리라</div>
+        <div class="verse"><span class="verse-num">23</span> 네 아내들과 자녀는 갈대아인에게로 끌려가겠고 너는 그들의 손에서 벗어나지 못하고 바벨론 왕의 손에 잡히리라 또 네가 이 성읍으로 불사름을 당하게 하리라 하셨나이다</div>
+        <div class="verse"><span class="verse-num">24</span> 시드기야가 예레미야에게 이르되 너는 이 말을 어느 사람에게도 알리지 말라 그리하면 네가 죽지 아니하리라</div>
+        <div class="verse"><span class="verse-num">25</span> 만일 고관들이 내가 너와 말하였다 함을 듣고 와서 네게 말하기를 네가 왕에게 말씀한 것을 우리에게 전하라 우리에게 숨기지 말라 그리하면 우리가 너를 죽이지 아니하리라 또 왕이 네게 말씀한 것을 전하라 하거든</div>
+        <div class="verse"><span class="verse-num">26</span> 그들에게 대답하되 내가 왕 앞에 간구하기를 나를 요나단의 집으로 되돌려 보내지 마소서 그리하여 거기서 죽지 않게 하옵소서 하였다 하라 하니라</div>
+        <div class="verse"><span class="verse-num">27</span> 모든 고관이 예레미야에게 와서 물으매 그가 왕이 명령한 모든 말대로 대답하였으므로 일이 탄로되지 아니하였고 그들은 그와 더불어 말하기를 그쳤더라</div>
+        <div class="verse"><span class="verse-num">28</span> 예레미야가 예루살렘이 함락되는 날까지 감옥 뜰에 머물렀더라</div>
+        </div>
+        <div class="chapter-title">예레미야 39장 (1~18절)<button class="listen-btn" onclick="listen(this,'ch39')">🔊 듣기</button></div>
+        <div id="ch39">
+        <div class="verse"><span class="verse-num">1</span> 유다의 시드기야 왕의 제구년 열째 달에 바벨론의 느부갓네살 왕과 그의 모든 군대가 와서 예루살렘을 에워싸고 치더니</div>
+        <div class="verse"><span class="verse-num">2</span> 시드기야의 제십일년 넷째 달 아홉째 날에 성이 함락되니라 예루살렘이 함락되매</div>
+        <div class="verse"><span class="verse-num">3</span> 바벨론의 왕의 모든 고관이 나타나 중문에 앉으니 곧 네르갈사레셀과 삼갈네부와 내시장 살스김이니 네르갈사레셀은 궁중 장관이며 바벨론의 왕의 나머지 고관들도 있더라</div>
+        <div class="verse"><span class="verse-num">4</span> 유다의 시드기야 왕과 모든 군사가 그들을 보고 도망하되 밤에 왕의 동산 길을 따라 두 담 샛문을 통하여 성읍을 벗어나서 아라바로 갔더니</div>
+        <div class="verse"><span class="verse-num">5</span> 갈대아인의 군대가 그들을 따라 여리고 평원에서 시드기야에게 미쳐 그를 잡아서 데리고 하맛 땅 리블라에 있는 바벨론의 느부갓네살 왕에게로 올라가매 왕이 그를 심문하였더라</div>
+        <div class="verse"><span class="verse-num">6</span> 바벨론의 왕이 리블라에서 시드기야의 눈 앞에서 그의 아들들을 죽였고 왕이 또 유다의 모든 귀족을 죽였으며</div>
+        <div class="verse"><span class="verse-num">7</span> 왕이 또 시드기야의 눈을 빼게 하고 바벨론으로 옮기려고 사슬로 결박하였더라</div>
+        <div class="verse"><span class="verse-num">8</span> 갈대아인들이 왕궁과 백성의 집을 불사르며 예루살렘 성벽을 헐었고</div>
+        <div class="verse"><span class="verse-num">9</span> 사령관 느부사라단이 성중에 남아 있는 백성과 자기에게 항복한 자와 그 외의 남은 백성을 잡아 바벨론으로 옮겼으며</div>
+        <div class="verse"><span class="verse-num">10</span> 사령관 느부사라단이 아무 소유가 없는 빈민을 유다 땅에 남겨 두고 그 날에 포도원과 밭을 그들에게 주었더라</div>
+        <div class="verse"><span class="verse-num">11</span> 바벨론의 느부갓네살 왕이 예레미야에 대하여 사령관 느부사라단에게 명령하여 이르되</div>
+        <div class="verse"><span class="verse-num">12</span> 그를 데려다가 선대하고 해하지 말며 그가 네게 말하는 대로 행하라</div>
+        <div class="verse"><span class="verse-num">13</span> 이에 사령관 느부사라단과 내시장 느부사스반과 궁중 장관 네르갈사레셀과 바벨론 왕의 모든 장관이</div>
+        <div class="verse"><span class="verse-num">14</span> 사람을 보내어 예레미야를 감옥 뜰에서 데리고 사반의 손자 아히감의 아들 그다랴에게 넘겨서 그를 집으로 데려가게 하매 그가 백성 가운데에 사니라</div>
+        <div class="verse"><span class="verse-num">15</span> 예레미야가 감옥 뜰에 갇혔을 때에 여호와의 말씀이 그에게 임하니라 이르시되</div>
+        <div class="verse"><span class="verse-num">16</span> 너는 가서 구스인 에벳멜렉에게 말하기를 만군의 여호와 이스라엘의 하나님의 말씀에 내가 이 성에 재난을 내리고 복을 내리지 아니하리라 한 나의 말이 그 날에 네 눈 앞에 이루리라</div>
+        <div class="verse"><span class="verse-num">17</span> 여호와의 말씀이니라 내가 그 날에 너를 구원하리니 네가 그 두려워하는 사람들의 손에 넘겨지지 아니하리라</div>
+        <div class="verse"><span class="verse-num">18</span> 내가 반드시 너를 구원할 것인즉 네가 칼에 죽지 아니하고 네가 노략물 같이 네 목숨을 얻을 것이니 이는 네가 나를 믿었음이라 여호와의 말씀이니라 하시더라</div>
+        </div>
+        <div class="chapter-title">예레미야 40장 (1~16절)<button class="listen-btn" onclick="listen(this,'ch40')">🔊 듣기</button></div>
+        <div id="ch40">
+        <div class="verse"><span class="verse-num">1</span> 사령관 느부사라단이 예루살렘과 유다의 포로를 바벨론으로 옮기는 중에 예레미야도 잡혀 사슬로 결박되어 가다가 라마에서 풀려난 후에 말씀이 여호와께로부터 예레미야에게 임하니라</div>
+        <div class="verse"><span class="verse-num">2</span> 사령관이 예레미야를 불러다가 이르되 네 하나님 여호와께서 이 곳에 이 재난을 선포하시더니</div>
+        <div class="verse"><span class="verse-num">3</span> 여호와께서 그가 말씀하신 대로 행하셨으니 이는 너희가 여호와께 범죄하고 그의 목소리에 순종하지 아니하였으므로 이제 이루어졌도다 이 일이 너희에게 임한 것이니라</div>
+        <div class="verse"><span class="verse-num">4</span> 보라 내가 오늘 네 손의 사슬을 풀어 너를 풀어 주노니 만일 네가 나와 함께 바벨론으로 가는 것을 좋게 여기거든 가자 내가 너를 선대하리라 만일 나와 함께 바벨론으로 가는 것을 좋지 않게 여기거든 그만 두라 보라 온 땅이 네 앞에 있나니 네가 좋게 여기는 대로 옳게 여기는 곳으로 갈지니라 하니라</div>
+        <div class="verse"><span class="verse-num">5</span> 예레미야가 아직 돌이키기 전에 그가 다시 이르되 너는 바벨론의 왕이 유다 성읍들을 맡도록 세운 사반의 손자 아히감의 아들 그다랴에게로 돌아가서 그와 함께 백성 가운데 살거나 네가 옳게 여기는 곳으로 가거나 할지니라 하고 그 사령관이 그에게 양식과 선물을 주어 보내매</div>
+        <div class="verse"><span class="verse-num">6</span> 예레미야가 미스바로 가서 아히감의 아들 그다랴에게로 나아가서 그 땅에 남아 있는 백성 가운데서 그와 함께 사니라</div>
+        <div class="verse"><span class="verse-num">7</span> 들에 있는 모든 지휘관과 그 부하들이 바벨론의 왕이 아히감의 아들 그다랴에게 그 땅을 맡기고 남녀와 유아와 바벨론으로 잡혀가지 아니한 빈민을 그에게 위임하였다 함을 듣고</div>
+        <div class="verse"><span class="verse-num">8</span> 그들 곧 느다냐의 아들 이스마엘과 가레아의 두 아들 요하난과 요나단과 단후멧의 아들 스라야와 느도바 사람 에배의 아들들과 마아가 사람의 아들 여사냐와 그들의 사람들이 미스바로 가서 그다랴에게 이르니</div>
+        <div class="verse"><span class="verse-num">9</span> 사반의 손자 아히감의 아들 그다랴가 그들과 그들의 사람들에게 맹세하며 이르되 너희는 갈대아 사람을 섬기기를 두려워하지 말고 이 땅에 살면서 바벨론의 왕을 섬기라 그리하면 너희에게 유익하리라</div>
+        <div class="verse"><span class="verse-num">10</span> 보라 나는 미스바에 살면서 우리에게로 오는 갈대아 사람을 섬기리니 너희는 포도주와 여름 과일과 기름을 모아 그릇에 저장하고 너희가 얻은 성읍들에 살라 하니라</div>
+        <div class="verse"><span class="verse-num">11</span> 모압과 암몬 자손 중과 에돔과 모든 지방에 있는 유다 사람도 바벨론의 왕이 유다에 사람을 남겨 둔 것과 사반의 손자 아히감의 아들 그다랴를 그들을 위하여 세웠다 함을 듣고</div>
+        <div class="verse"><span class="verse-num">12</span> 그 모든 유다 사람이 쫓겨났던 각처에서 돌아와 유다 땅 미스바에 사는 그다랴에게 이르러 포도주와 여름 과일을 심히 많이 모으니라</div>
+        <div class="verse"><span class="verse-num">13</span> 가레아의 아들 요하난과 들에 있던 모든 군 지휘관들이 미스바에 사는 그다랴에게 이르러</div>
+        <div class="verse"><span class="verse-num">14</span> 그에게 이르되 암몬 자손의 왕 바알리스가 네 생명을 빼앗으려 하여 느다냐의 아들 이스마엘을 보낸 줄 네가 아느냐 하되 아히감의 아들 그다랴가 믿지 아니한지라</div>
+        <div class="verse"><span class="verse-num">15</span> 가레아의 아들 요하난이 미스바에서 그다랴에게 비밀히 말하여 이르되 청하노니 내가 가서 사람이 모르게 느다냐의 아들 이스마엘을 죽이게 하라 어찌하여 그가 네 생명을 빼앗게 하여 네게 모인 모든 유다 사람을 흩어지게 하며 유다의 남은 자로 멸망을 당하게 하랴 하니라</div>
+        <div class="verse"><span class="verse-num">16</span> 그러나 아히감의 아들 그다랴가 가레아의 아들 요하난에게 이르되 네가 이 일을 행하지 말 것이니라 네가 이스마엘에 대하여 한 말은 진정이 아니니라 하니라</div>
+        </div>
+        <p class="amen-text">
+            이 말씀은 살아계신 하나님의 말씀입니다. 아멘
+        </p>
+    </div>
+
+    <div class="confession-box lords-prayer-box">
+        <div class="confession-title">주기도문</div>
+        하늘에 계신 우리 아버지,<br>
+        아버지의 이름을 거룩하게 하시며 아버지의 나라가 오게 하시며,<br>
+        아버지의 뜻이 하늘에서와 같이 땅에서도 이루어지게 하소서.<br>
+        오늘 우리에게 일용할 양식을 주시고,<br>
+        우리가 우리에게 잘못한 사람을 용서하여 준 것같이 우리 죄를 용서하여 주시고,<br>
+        우리를 시험에 빠지지 않게 하시고 악에서 구하소서.<br>
+        나라와 권능과 영광이 영원히 아버지의 것입니다. 아멘.
+    </div>
+
+    <div class="closing-words">
+        모든 성경은 유익합니다.<br>
+        모든 성경을 모든 가정에서<br>
+        성경 말씀을 읽고 듣게 되면 성경말씀은 마음판에 새겨져 삶이 말씀을 증거할 것입니다.<br>
+        <span class="closing-highlight">성경 한 권이면 충분합니다.</span>
+    </div>
+
+    <div class="footer">
+        &copy; 예수님을 읽다, 예수님을 살다 · 정재학 목사
+    </div>
+
+</div>
+
+    <div class="nav-row"><a href="G151J3135.html">◀ 이전</a><a href="G153J4145.html">다음 ▶</a></div>
+
+
+</div>
+<a class="home-btn" href="index.html">☰ 목록</a>
+<div class="font-ctrl" aria-label="글자 크기">
+    <button type="button" onclick="fontStep(-1)" aria-label="글자 작게">가<small>−</small></button>
+    <span id="fontLv">100%</span>
+    <button type="button" onclick="fontStep(1)" aria-label="글자 크게">가<small>+</small></button>
+</div>
+<script>
+// 글자 크기: 이 기기에 저장되어 다음에 열어도 유지됩니다
+(function(){
+  var LV=[0.85,1,1.15,1.3,1.5], KEY='rj-font', c=document.querySelector('.container');
+  var i=parseInt(localStorage.getItem(KEY)||'1',10); if(!(i>=0&&i<LV.length)) i=1;
+  function apply(){ c.style.zoom=LV[i]; document.getElementById('fontLv').textContent=Math.round(LV[i]*100)+'%'; }
+  window.fontStep=function(d){ i=Math.max(0,Math.min(LV.length-1,i+d)); localStorage.setItem(KEY,i); apply(); };
+  apply();
+})();
+</script>
+
+<script>
+// 성경 듣기: 임시로 기기의 음성 읽기 기능을 사용합니다 (추후 리딩지저스 앱 음성으로 교체 예정)
+function listen(btn, id){
+  const s = window.speechSynthesis;
+  if(!s){ alert('이 기기에서는 음성 읽기를 지원하지 않습니다.'); return; }
+  const wasOn = btn.classList.contains('on');
+  s.cancel(); document.querySelectorAll('.listen-btn.on').forEach(b=>{b.classList.remove('on'); b.textContent='🔊 듣기';});
+  if(wasOn) return;
+  const el = document.getElementById(id);
+  const text = [...el.querySelectorAll('.verse')].map(v=>v.textContent.replace(/^\s*[\d\-]+\s*/,'')).join(' ');
+  const u = new SpeechSynthesisUtterance(text); u.lang='ko-KR'; u.rate=0.95;
+  u.onend = ()=>{btn.classList.remove('on'); btn.textContent='🔊 듣기';};
+  btn.classList.add('on'); btn.textContent='⏹ 멈춤'; s.speak(u);
+}
+</script>
+</body>
+</html>

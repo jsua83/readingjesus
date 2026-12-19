@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>예수님을 읽다, 예수님을 살다 · Reading Jesus 052 · 사무엘상 16~20장</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+            font-size: 20px; 
+            line-height: 1.9;
+            color: #222222;
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* --- 1. 상단 타이틀 섹션 --- */
+        .header-section {
+            text-align: center;
+            background-color: #1a365d;
+            color: #ffffff;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(26, 54, 93, 0.2);
+        }
+        .header-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 15px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 15px;
+        }
+        .header-section .sub-title {
+            font-size: 22px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin: 8px 0;
+        }
+
+        /* --- 공통 박스 디자인 --- */
+        .confession-box {
+            background-color: #fef8ec;
+            border: 2px solid #f6e0b5;
+            border-left: 8px solid #d69e2e;
+            padding: 20px 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .confession-title {
+            font-weight: 800;
+            color: #975a16;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-decoration: underline;
+            text-underline-position: under;
+        }
+        
+        .lords-prayer-box {
+            background-color: #ebf8ff;
+            border: 2px solid #bee3f8;
+            border-left: 8px solid #3182ce;
+        }
+        .lords-prayer-box .confession-title {
+            color: #2b6cb0;
+        }
+
+        /* --- 2. 찬송가 섹션 --- */
+        .hymn-section {
+            text-align: center;
+            margin: 50px 0;
+            background-color: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .hymn-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .hymn-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 3. 5가지 포인트 섹션 --- */
+        .points-wrapper {
+            background-color: #f0fdf4;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            border: 1px solid #bbf7d0;
+        }
+        .points-main-title {
+            color: #166534;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #86efac;
+            padding-bottom: 15px;
+        }
+        
+        .point-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 6px solid #22c55e;
+            font-size: 20px;
+        }
+        .point-title {
+            display: block;
+            font-weight: 800;
+            color: #15803d;
+            font-size: 22px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0fdf4;
+        }
+        .quote {
+            background-color: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 10px 15px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* --- 도입 문구 --- */
+        .intro-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #2b6cb0;
+            margin: 50px 0;
+            background-color: #ebf8ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* --- 4. 성경 본문 섹션 --- */
+        .bible-section {
+            margin-top: 60px;
+        }
+        .bible-main-title {
+            color: #2c5282;
+            font-size: 28px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chapter-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #c53030;
+            margin: 50px 0 20px 0;
+            background-color: #fff5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 6px solid #c53030;
+        }
+        .verse {
+            margin-bottom: 12px;
+            font-size: 22px; 
+            text-align: justify;
+        }
+        .verse-num {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-weight: bold;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .amen-text {
+            text-align: right;
+            font-weight: 800;
+            font-size: 24px;
+            color: #e53e3e;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #e2e8f0;
+        }
+
+        /* --- 5. 마무리 및 푸터 --- */
+        .closing-words {
+            text-align: center;
+            margin: 60px 0 40px 0;
+            padding: 40px 30px;
+            background-color: #2d3748;
+            color: #f7fafc;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .closing-highlight {
+            color: #ecc94b;
+            font-size: 26px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #718096;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; }
+            .header-section h1 { font-size: 24px; }
+            .header-section .sub-title { font-size: 18px; }
+            .points-main-title { font-size: 22px; }
+            .point-title { font-size: 20px; }
+            .verse { font-size: 20px; }
+        }
+    
+        .header-section .series { font-size: 18px; color: #fbd38d; letter-spacing: 2px; font-weight: 700; margin: 0 0 6px 0; }
+        .hymn-pick { text-align:left; background:#fff; border:1px dashed #a0aec0; border-radius:10px; padding:15px 20px; margin:15px auto 0; max-width:560px; font-size:18px; }
+        .hymn-pick b { color:#2b6cb0; }
+        .hymn-placeholder { margin:15px auto 0; max-width:560px; height:180px; border:2px dashed #cbd5e0; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#a0aec0; font-size:18px; background:#fff; }
+        .help-box { background:#fffaf0; border:2px solid #fbd38d; border-left:8px solid #dd6b20; border-radius:12px; padding:25px 25px; margin:40px 0; }
+        .help-title { font-size:24px; font-weight:800; color:#c05621; margin-bottom:15px; }
+        .help-box p { margin:0 0 16px 0; font-size:21px; text-align:justify; }
+        .help-box p { line-height:1.9; text-align:left; word-break:keep-all; }
+        .help-box .hl { font-weight:800; color:#1a202c; background:linear-gradient(transparent 58%, #fde68a 58%); padding:0 2px; }
+        .help-box .hl-key { font-weight:800; color:#c53030; background:linear-gradient(transparent 58%, #fed7d7 58%); padding:0 2px; }
+        .read-tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+        .rt { font-size:17px; padding:5px 12px; border-radius:20px; background:#fff; border:1px solid #fbd38d; color:#4a5568; }
+        .rt b { margin-right:4px; }
+        .rt.basic b { color:#2b6cb0; }
+        .rt.core { background:#fff5f5; border-color:#feb2b2; }
+        .rt.core b { color:#c53030; }
+        .help-theme { font-size:23px; font-weight:800; color:#1a202c; margin:4px 0 14px; padding-left:12px; border-left:5px solid #dd6b20; line-height:1.5; }
+        .src-note { font-size:15px; color:#718096; text-align:right; margin-top:5px; }
+        .listen-btn { display:inline-block; margin-left:10px; padding:2px 14px; font-size:16px; border-radius:20px; border:1px solid #3182ce; background:#ebf8ff; color:#2b6cb0; cursor:pointer; vertical-align:middle; }
+        .listen-btn.on { background:#3182ce; color:#fff; }
+        .nav-row { display:flex; justify-content:space-between; gap:10px; margin:30px 0 10px; flex-wrap:wrap; }
+        .nav-row a { flex:1; text-align:center; padding:12px; border-radius:10px; background:#edf2f7; color:#1a365d; text-decoration:none; font-weight:700; font-size:18px; }
+        .home-btn { position:fixed; right:16px; bottom:18px; z-index:50; background:#1a365d; color:#fff; text-decoration:none; font-weight:800; font-size:18px; padding:12px 20px; border-radius:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+        .font-ctrl { position:fixed; left:16px; bottom:18px; z-index:50; display:flex; align-items:center; gap:4px; background:#fff; border:1px solid #cbd5e0; border-radius:30px; padding:4px; box-shadow:0 4px 12px rgba(0,0,0,0.18); font-family:inherit; }
+        .font-ctrl button { border:none; background:#edf2f7; color:#1a365d; font-weight:800; font-size:18px; width:48px; height:40px; border-radius:22px; cursor:pointer; font-family:inherit; }
+        .font-ctrl button small { font-size:14px; margin-left:1px; }
+        .font-ctrl span { font-size:13px; color:#4a5568; min-width:40px; text-align:center; }
+        .home-btn:hover { background:#2b6cb0; }
+        body { padding-bottom:70px; }
+        .slides { display:grid; grid-template-columns:1fr; gap:18px; }
+        .slide { border-radius:10px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.12); background:#fff; position:relative; cursor:zoom-in; }
+        .slide img { width:100%; display:block; }
+        .slide .no { position:absolute; top:8px; right:10px; background:rgba(26,54,93,0.85); color:#fff; font-size:14px; padding:2px 10px; border-radius:12px; }
+        .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:99; align-items:center; justify-content:center; flex-direction:column; }
+        .lightbox.show { display:flex; }
+        .lightbox img { max-width:100vw; max-height:85vh; }
+        .lightbox .bar { color:#fff; margin-top:12px; font-size:18px; display:flex; gap:20px; align-items:center; }
+        .lightbox button { font-size:20px; padding:8px 18px; border-radius:8px; border:none; background:#e2e8f0; cursor:pointer; }
+        .sheet-head { background:#ea580c; color:#fff; font-weight:800; font-size:22px; padding:8px 15px; border-radius:6px; margin:35px 0 15px; }
+        .sheet-item { font-size:21px; margin:0 0 18px 0; line-height:2.1; }
+        .blank { display:inline-block; min-width:90px; border-bottom:2px solid #1a365d; text-align:center; color:transparent; cursor:pointer; padding:0 6px; border-radius:4px; background:#f7fafc; }
+        .blank.open { color:#c53030; font-weight:800; background:#fff5f5; }
+        .think { background:#ebf8ff; border-left:8px solid #2b6cb0; border-radius:10px; padding:18px 20px; color:#1e40af; font-weight:700; font-size:21px; margin:25px 0; }
+        .think .t { color:#c53030; font-size:22px; margin-bottom:8px; }
+        .memo { width:100%; box-sizing:border-box; min-height:90px; font-size:18px; padding:10px; border:1px solid #cbd5e0; border-radius:8px; font-family:inherit; margin:6px 0 4px; }
+        .memo-note { font-size:14px; color:#a0aec0; }
+        .week-card { border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin:20px 0; }
+        .week-card h3 { margin:0 0 12px; color:#1a365d; font-size:22px; }
+        .week-card a { display:block; padding:10px 14px; margin:6px 0; border-radius:8px; background:#f7fafc; color:#2d3748; text-decoration:none; font-size:19px; }
+        .week-card a.rj { background:#ebf8ff; font-weight:700; }
+        .week-card a.lj { background:#fff7ed; font-weight:700; }
+        .intro-card { background:#f7fafc; }
+        .intro-head { font-size:20px; font-weight:800; color:#1a365d; margin-bottom:10px; word-break:keep-all; line-height:1.5; }
+        .week-card summary { font-size:21px; font-weight:800; color:#1a365d; cursor:pointer; padding:4px 0; }
+        .week-card[open] summary { margin-bottom:10px; }
+        .week-card a.off { color:#a0aec0; font-weight:400; }
+        .week-card a.off small { font-size:14px; }
+        .week-card a.vid { background:#fff5f5; color:#9b2c2c; font-weight:700; border:1px solid #fed7d7; }
+        .vid-ic { display:inline-block; background:#e53e3e; color:#fff; border-radius:6px; font-size:13px; padding:1px 7px; margin-right:4px; vertical-align:middle; }
+
+        /* ===== 화면 크기 자동 맞춤 (휴대폰 · 태블릿 · PC) ===== */
+        html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+        img { max-width:100%; height:auto; }
+        .verse, .help-box p, .sheet-item, .closing-words, .intro-text, .help-title, .help-theme, .hymn-pick, .think { word-break:keep-all; overflow-wrap:break-word; }
+        .verse { text-align:left; padding-left:44px; text-indent:-44px; }
+        .verse-num { text-indent:0; }
+        /* 휴대폰 (세로) */
+        @media (max-width: 600px) {
+            body { padding:0; font-size:18px; }
+            .container { border-radius:0; box-shadow:none; padding:18px 14px 30px; }
+            .header-section { padding:26px 14px; border-radius:12px; }
+            .header-section h1 { font-size:23px; }
+            .chapter-title { font-size:22px; }
+            .verse { font-size:19px; line-height:1.85; }
+            .help-box { padding:18px 16px; margin:28px 0; border-left-width:6px; }
+            .help-title { font-size:21px; }
+            .help-box p { font-size:19px; }
+            .sheet-item, .think { font-size:19px; }
+            .sheet-head { font-size:20px; }
+            .home-btn { font-size:16px; padding:10px 16px; right:12px; bottom:14px; }
+        }
+        /* 작은 휴대폰 */
+        @media (max-width: 360px) {
+            .verse, .help-box p, .sheet-item { font-size:18px; }
+            .header-section h1 { font-size:21px; }
+        }
+        /* 태블릿 (갤럭시탭 · 아이패드) */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body { padding:20px 16px; }
+            .container { max-width:none; padding:36px 40px; }
+            .verse { font-size:23px; line-height:1.95; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+        /* PC · 태블릿 가로 */
+        @media (min-width: 1025px) {
+            .container { max-width:960px; padding:44px 56px; }
+            .verse { font-size:23px; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <p class="series">READING JESUS 052</p>
+        <h1>예수님을 읽다, 예수님을 살다</h1>
+        <p class="sub-title">찬송가 370장 주 안에 있는 나에게</p>
+        <p class="sub-title">사무엘상 16~20장</p>
+    </div>
+
+    <div class="confession-box">
+        <div class="confession-title">사도신경</div>
+        나는 전능하신 아버지 하나님, 천지의 창조주를 믿습니다.<br>
+        나는 그의 유일하신 아들, 우리 주 예수 그리스도를 믿습니다.<br>
+        그는 성령으로 잉태되어 동정녀 마리아에게서 나시고,<br>
+        본디오 빌라도에게 고난을 받아 십자가에 못 박혀 죽으시고,<br>
+        장사된 지 사흘만에 죽은 자 가운데서 다시 살아나셨으며,<br>
+        하늘에 오르시어 전능하신 아버지 하나님 우편에 앉아 계시다가,<br>
+        거기로 부터 살아있는 자와 죽은 자를 심판하러 오십니다.<br>
+        나는 성령을 믿으며, 거룩한 공교회와 성도의 교제와<br>
+        죄를 용서 받는 것과 몸의 부활과 영생을 믿습니다. 아멘.
+    </div>
+
+    <div class="hymn-section">
+        <div class="hymn-title">찬송가 370장 주 안에 있는 나에게</div>
+        <img class="hymn-image" src="img/hymn/370.jpg" alt="찬송가 370장 악보" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.outerHTML='<div class=&quot;hymn-placeholder&quot;>🎼 악보 이미지 자리</div>'}">
+        <img class="hymn-image" src="img/hymn/370-2.jpg" alt="찬송가 370장 악보 2" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+        <img class="hymn-image" src="img/hymn/370-3.jpg" alt="찬송가 370장 악보 3" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+    </div>
+
+    <div class="help-box">
+        <div class="help-title">오늘의 말씀, 사무엘상 16~20장을 읽기에 도움을 주는 말씀</div>
+        <div class="read-tags"><span class="rt basic"><b>기본읽기</b> 사무엘상 16~20장</span><span class="rt core"><b>핵심읽기</b> 사무엘상 17장</span></div>
+        <div class="help-theme">중심을 보시는 하나님, 다윗과 골리앗</div>
+
+        <p>하나님은 사무엘을 베들레헴 <strong class="hl">이새의 집</strong>으로 보내십니다. 형들의 외모에 끌린 사무엘에게 <strong class="hl-key">사람은 외모를 보거니와 나 여호와는 중심을 보느니라</strong> 하시고, 들에서 양을 치던 막내 <strong class="hl">다윗</strong>에게 기름을 붓게 하십니다. <strong class="hl-key">이 날 이후로 다윗이 여호와의 영에게 크게 감동되니라</strong></p>
+        <p>블레셋 장수 <strong class="hl">골리앗</strong>이 이스라엘을 조롱할 때 모두가 두려워 떱니다. 소년 다윗은 <strong class="hl-key">나는 만군의 여호와의 이름 곧 네가 모욕하는 이스라엘 군대의 하나님의 이름으로 네게 나아가노라</strong> 외치고 <strong class="hl">물맷돌 하나</strong>로 골리앗을 쓰러뜨립니다.</p>
+        <p><strong class="hl-key">전쟁은 여호와께 속한 것인즉</strong> 다윗은 대신 싸워 백성을 구원한 목자입니다. 다윗의 자손으로 오신 <strong class="hl">예수 그리스도</strong>는 우리가 이길 수 없는 죄와 죽음과 싸워 <strong class="hl">대신 승리</strong>하셨습니다.</p>
+        <p><strong class="hl-key">사울이 죽인 자는 천천이요 다윗은 만만이로다</strong> 이 노래에 사울은 <strong class="hl">시기심</strong>에 사로잡혀 다윗을 죽이려 합니다. 반면 왕자 <strong class="hl">요나단</strong>은 <strong class="hl-key">요나단의 마음이 다윗의 마음과 하나가 되어</strong> 언약을 맺고 다윗을 지킵니다. 다윗은 결국 <strong class="hl">도망자의 삶</strong>을 시작합니다.</p>
+    </div>
+
+    <div class="bible-section">
+        <h2 class="bible-main-title">📖 성경 본문 읽기</h2>
+        <div class="chapter-title">사무엘상 16장 (1~23절)<button class="listen-btn" onclick="listen(this,'ch16')">🔊 듣기</button></div>
+        <div id="ch16">
+        <div class="verse"><span class="verse-num">1</span> 여호와께서 사무엘에게 이르시되 내가 이미 사울을 버려 이스라엘 왕이 되지 못하게 하였거늘 네가 그를 위하여 언제까지 슬퍼하겠느냐 너는 뿔에 기름을 채워 가지고 가라 내가 너를 베들레헴 사람 이새에게로 보내리니 이는 내가 그의 아들 중에서 한 왕을 보았느니라 하시는지라</div>
+        <div class="verse"><span class="verse-num">2</span> 사무엘이 이르되 내가 어찌 갈 수 있으리이까 사울이 들으면 나를 죽이리이다 하니 여호와께서 이르시되 너는 암송아지를 끌고 가서 말하기를 내가 여호와께 제사를 드리러 왔다 하고</div>
+        <div class="verse"><span class="verse-num">3</span> 이새를 제사에 청하라 내가 네게 행할 일을 가르치리니 내가 네게 알게 하는 자에게 나를 위하여 기름을 부을지니라</div>
+        <div class="verse"><span class="verse-num">4</span> 사무엘이 여호와의 말씀대로 행하여 베들레헴에 이르매 성읍 장로들이 떨며 그를 영접하여 이르되 평강을 위하여 오시나이까</div>
+        <div class="verse"><span class="verse-num">5</span> 이르되 평강을 위함이니라 내가 여호와께 제사하러 왔으니 스스로 성결하게 하고 와서 나와 함께 제사하자 하고 이새와 그의 아들들을 성결하게 하고 제사에 청하니라</div>
+        <div class="verse"><span class="verse-num">6</span> 그들이 오매 사무엘이 엘리압을 보고 마음에 이르기를 여호와의 기름 부으실 자가 과연 주님 앞에 있도다 하였더니</div>
+        <div class="verse"><span class="verse-num">7</span> 여호와께서 사무엘에게 이르시되 그의 용모와 키를 보지 말라 내가 이미 그를 버렸노라 내가 보는 것은 사람과 같지 아니하니 사람은 외모를 보거니와 나 여호와는 중심을 보느니라 하시더라</div>
+        <div class="verse"><span class="verse-num">8</span> 이새가 아비나답을 불러 사무엘 앞을 지나가게 하매 사무엘이 이르되 이도 여호와께서 택하지 아니하셨느니라 하니</div>
+        <div class="verse"><span class="verse-num">9</span> 이새가 삼마로 지나게 하매 사무엘이 이르되 이도 여호와께서 택하지 아니하셨느니라 하니라</div>
+        <div class="verse"><span class="verse-num">10</span> 이새가 그의 아들 일곱을 다 사무엘 앞으로 지나가게 하나 사무엘이 이새에게 이르되 여호와께서 이들을 택하지 아니하셨느니라 하고</div>
+        <div class="verse"><span class="verse-num">11</span> 또 사무엘이 이새에게 이르되 네 아들들이 다 여기 있느냐 이새가 이르되 아직 막내가 남았는데 그는 양을 지키나이다 사무엘이 이새에게 이르되 사람을 보내어 그를 데려오라 그가 여기 오기까지는 우리가 식사 자리에 앉지 아니하겠노라</div>
+        <div class="verse"><span class="verse-num">12</span> 이에 사람을 보내어 그를 데려오매 그의 빛이 붉고 눈이 빼어나고 얼굴이 아름답더라 여호와께서 이르시되 이가 그니 일어나 기름을 부으라 하시는지라</div>
+        <div class="verse"><span class="verse-num">13</span> 사무엘이 기름 뿔병을 가져다가 그의 형제 중에서 그에게 부었더니 이 날 이후로 다윗이 여호와의 영에게 크게 감동되니라 사무엘이 떠서 라마로 가니라</div>
+        <div class="verse"><span class="verse-num">14</span> 여호와의 영이 사울에게서 떠나고 여호와께서 부리시는 악령이 그를 번뇌하게 한지라</div>
+        <div class="verse"><span class="verse-num">15</span> 사울의 신하들이 그에게 이르되 보소서 하나님께서 부리시는 악령이 왕을 번뇌하게 하온즉</div>
+        <div class="verse"><span class="verse-num">16</span> 원하건대 우리 주께서는 당신 앞에서 모시는 신하들에게 명령하여 수금을 잘 타는 사람을 구하게 하소서 하나님께서 부리시는 악령이 왕에게 이를 때에 그가 손으로 타면 왕이 나으시리이다 하는지라</div>
+        <div class="verse"><span class="verse-num">17</span> 사울이 신하에게 이르되 나를 위하여 잘 타는 사람을 구하여 내게로 데려오라 하니</div>
+        <div class="verse"><span class="verse-num">18</span> 소년 중 한 사람이 대답하여 이르되 내가 베들레헴 사람 이새의 아들을 본즉 수금을 탈 줄 알고 용기와 무용과 구변이 있는 준수한 자라 여호와께서 그와 함께 계시더이다 하더라</div>
+        <div class="verse"><span class="verse-num">19</span> 사울이 이에 전령들을 이새에게 보내어 이르되 양 치는 네 아들 다윗을 내게로 보내라 하매</div>
+        <div class="verse"><span class="verse-num">20</span> 이새가 떡과 한 가죽부대의 포도주와 염소 새끼를 나귀에 실리고 그의 아들 다윗을 시켜 사울에게 보내니</div>
+        <div class="verse"><span class="verse-num">21</span> 다윗이 사울에게 이르러 그 앞에 모셔 서매 사울이 그를 크게 사랑하여 자기의 무기를 드는 자로 삼고</div>
+        <div class="verse"><span class="verse-num">22</span> 또 사울이 이새에게 사람을 보내어 이르되 원하건대 다윗을 내 앞에 모셔 서게 하라 그가 내게 은총을 얻었느니라 하니라</div>
+        <div class="verse"><span class="verse-num">23</span> 하나님께서 부리시는 악령이 사울에게 이를 때에 다윗이 수금을 들고 와서 손으로 탄즉 사울이 상쾌하여 낫고 악령이 그에게서 떠나더라</div>
+        </div>
+        <div class="chapter-title">사무엘상 17장 (1~58절)<button class="listen-btn" onclick="listen(this,'ch17')">🔊 듣기</button></div>
+        <div id="ch17">
+        <div class="verse"><span class="verse-num">1</span> 블레셋 사람들이 그들의 군대를 모으고 싸우고자 하여 유다에 속한 소고에 모여 소고와 아세가 사이의 에베스담밈에 진 치매</div>
+        <div class="verse"><span class="verse-num">2</span> 사울과 이스라엘 사람들이 모여서 엘라 골짜기에 진 치고 블레셋 사람들을 대하여 전열을 벌였으니</div>
+        <div class="verse"><span class="verse-num">3</span> 블레셋 사람들은 이쪽 산에 섰고 이스라엘은 저쪽 산에 섰고 그 사이에는 골짜기가 있었더라</div>
+        <div class="verse"><span class="verse-num">4</span> 블레셋 사람들의 진영에서 싸움을 돋우는 자가 왔는데 그의 이름은 골리앗이요 가드 사람이라 그의 키는 여섯 규빗 한 뼘이요</div>
+        <div class="verse"><span class="verse-num">5</span> 머리에는 놋 투구를 썼고 몸에는 비늘 갑옷을 입었으니 그 갑옷의 무게가 놋 오천 세겔이며</div>
+        <div class="verse"><span class="verse-num">6</span> 그의 다리에는 놋 각반을 쳤고 어깨 사이에는 놋 단창을 메었으니</div>
+        <div class="verse"><span class="verse-num">7</span> 그 창 자루는 베틀 채 같고 창 날은 철 육백 세겔이며 방패 든 자가 앞서 행하더라</div>
+        <div class="verse"><span class="verse-num">8</span> 그가 서서 이스라엘 군대를 향하여 외쳐 이르되 너희가 어찌하여 나와서 전열을 벌였느냐 나는 블레셋 사람이 아니며 너희는 사울의 신복이 아니냐 너희는 한 사람을 택하여 내게로 내려보내라</div>
+        <div class="verse"><span class="verse-num">9</span> 그가 나와 싸워서 나를 죽이면 우리가 너희의 종이 되겠고 만일 내가 이겨 그를 죽이면 너희가 우리의 종이 되어 우리를 섬길 것이니라</div>
+        <div class="verse"><span class="verse-num">10</span> 그 블레셋 사람이 또 이르되 내가 오늘 이스라엘의 군대를 모욕하였으니 사람을 보내어 나와 더불어 싸우게 하라 한지라</div>
+        <div class="verse"><span class="verse-num">11</span> 사울과 온 이스라엘이 블레셋 사람의 이 말을 듣고 놀라 크게 두려워하니라</div>
+        <div class="verse"><span class="verse-num">12</span> 다윗은 유다 베들레헴 에브랏 사람 이새라 하는 사람의 아들이었는데 이새는 사울 당시 사람 중에 나이가 많아 늙은 사람으로서 여덟 아들이 있는 중</div>
+        <div class="verse"><span class="verse-num">13</span> 그 장성한 세 아들은 사울을 따라 싸움에 나갔으니 싸움에 나간 세 아들의 이름은 장자 엘리압이요 그 다음은 아비나답이요 셋째는 삼마며</div>
+        <div class="verse"><span class="verse-num">14</span> 다윗은 막내라 장성한 세 사람은 사울을 따랐고</div>
+        <div class="verse"><span class="verse-num">15</span> 다윗은 사울에게로 왕래하며 베들레헴에서 그의 아버지의 양을 칠 때에</div>
+        <div class="verse"><span class="verse-num">16</span> 그 블레셋 사람이 사십 일을 조석으로 나와서 몸을 나타내었더라</div>
+        <div class="verse"><span class="verse-num">17</span> 이새가 그의 아들 다윗에게 이르되 지금 네 형들을 위하여 이 볶은 곡식 한 에바와 이 떡 열 덩이를 가지고 진영으로 속히 가서 네 형들에게 주고</div>
+        <div class="verse"><span class="verse-num">18</span> 이 치즈 열 덩이를 가져다가 그들의 천부장에게 주고 네 형들의 안부를 살피고 증표를 가져오라</div>
+        <div class="verse"><span class="verse-num">19</span> 그 때에 사울과 그들과 이스라엘 모든 사람들은 엘라 골짜기에서 블레셋 사람들과 싸우는 중이더라</div>
+        <div class="verse"><span class="verse-num">20</span> 다윗이 아침에 일찍이 일어나서 양을 양 지키는 자에게 맡기고 이새가 명령한 대로 가지고 가서 진영에 이른즉 마침 군대가 전장에 나와서 싸우려고 고함치며,</div>
+        <div class="verse"><span class="verse-num">21</span> 이스라엘과 블레셋 사람들이 전열을 벌이고 양군이 서로 대치하였더라</div>
+        <div class="verse"><span class="verse-num">22</span> 다윗이 자기의 짐을 짐 지키는 자의 손에 맡기고 군대로 달려가서 형들에게 문안하고</div>
+        <div class="verse"><span class="verse-num">23</span> 그들과 함께 말할 때에 마침 블레셋 사람의 싸움 돋우는 가드 사람 골리앗이라 하는 자가 그 전열에서 나와서 전과 같은 말을 하매 다윗이 들으니라</div>
+        <div class="verse"><span class="verse-num">24</span> 이스라엘 모든 사람이 그 사람을 보고 심히 두려워하여 그 앞에서 도망하며</div>
+        <div class="verse"><span class="verse-num">25</span> 이스라엘 사람들이 이르되 너희가 이 올라 온 사람을 보았느냐 참으로 이스라엘을 모욕하러 왔도다 그를 죽이는 사람은 왕이 많은 재물로 부하게 하고 그의 딸을 그에게 주고 그 아버지의 집을 이스라엘 중에서 세금을 면제하게 하시리라</div>
+        <div class="verse"><span class="verse-num">26</span> 다윗이 곁에 서 있는 사람들에게 말하여 이르되 이 블레셋 사람을 죽여 이스라엘의 치욕을 제거하는 사람에게는 어떠한 대우를 하겠느냐 이 할례 받지 않은 블레셋 사람이 누구이기에 살아 계시는 하나님의 군대를 모욕하겠느냐</div>
+        <div class="verse"><span class="verse-num">27</span> 백성이 전과 같이 말하여 이르되 그를 죽이는 사람에게는 이러이러하게 하시리라 하니라</div>
+        <div class="verse"><span class="verse-num">28</span> 큰형 엘리압이 다윗이 사람들에게 하는 말을 들은지라 그가 다윗에게 노를 발하여 이르되 네가 어찌하여 이리로 내려왔느냐 들에 있는 양들을 누구에게 맡겼느냐 나는 네 교만과 네 마음의 완악함을 아노니 네가 전쟁을 구경하러 왔도다</div>
+        <div class="verse"><span class="verse-num">29</span> 다윗이 이르되 내가 무엇을 하였나이까 어찌 이유가 없으리이까 하고</div>
+        <div class="verse"><span class="verse-num">30</span> 돌아서서 다른 사람을 향하여 전과 같이 말하매 백성이 전과 같이 대답하니라</div>
+        <div class="verse"><span class="verse-num">31</span> 어떤 사람이 다윗이 한 말을 듣고 그것을 사울에게 전하였으므로 사울이 다윗을 부른지라</div>
+        <div class="verse"><span class="verse-num">32</span> 다윗이 사울에게 말하되 그로 말미암아 사람이 낙담하지 말 것이라 주의 종이 가서 저 블레셋 사람과 싸우리이다 하니</div>
+        <div class="verse"><span class="verse-num">33</span> 사울이 다윗에게 이르되 네가 가서 저 블레셋 사람과 싸울 수 없으리니 너는 소년이요 그는 어려서부터 용사임이니라</div>
+        <div class="verse"><span class="verse-num">34</span> 다윗이 사울에게 말하되 주의 종이 아버지의 양을 지킬 때에 사자나 곰이 와서 양 떼에서 새끼를 물어가면</div>
+        <div class="verse"><span class="verse-num">35</span> 내가 따라가서 그것을 치고 그 입에서 새끼를 건져내었고 그것이 일어나 나를 해하고자 하면 내가 그 수염을 잡고 그것을 쳐죽였나이다</div>
+        <div class="verse"><span class="verse-num">36</span> 주의 종이 사자와 곰도 쳤은즉 살아 계시는 하나님의 군대를 모욕한 이 할례 받지 않은 블레셋 사람이리이까 그가 그 짐승의 하나와 같이 되리이다</div>
+        <div class="verse"><span class="verse-num">37</span> 또 다윗이 이르되 여호와께서 나를 사자의 발톱과 곰의 발톱에서 건져내셨은즉 나를 이 블레셋 사람의 손에서도 건져내시리이다 사울이 다윗에게 이르되 가라 여호와께서 너와 함께 계시기를 원하노라</div>
+        <div class="verse"><span class="verse-num">38</span> 이에 사울이 자기 군복을 다윗에게 입히고 놋 투구를 그의 머리에 씌우고 또 그에게 갑옷을 입히매</div>
+        <div class="verse"><span class="verse-num">39</span> 다윗이 칼을 군복 위에 차고는 익숙하지 못하므로 시험적으로 걸어 보다가 사울에게 말하되 익숙하지 못하니 이것을 입고 가지 못하겠나이다 하고 곧 벗고</div>
+        <div class="verse"><span class="verse-num">40</span> 손에 막대기를 가지고 시내에서 매끄러운 돌 다섯을 골라서 자기 목자의 제구 곧 주머니에 넣고 손에 물매를 가지고 블레셋 사람에게로 나아가니라</div>
+        <div class="verse"><span class="verse-num">41</span> 블레셋 사람이 방패 든 사람을 앞세우고 다윗에게로 점점 가까이 나아가니라</div>
+        <div class="verse"><span class="verse-num">42</span> 그 블레셋 사람이 둘러보다가 다윗을 보고 업신여기니 이는 그가 젊고 붉고 용모가 아름다움이라</div>
+        <div class="verse"><span class="verse-num">43</span> 블레셋 사람이 다윗에게 이르되 네가 나를 개로 여기고 막대기를 가지고 내게 나아왔느냐 하고 그의 신들의 이름으로 다윗을 저주하고</div>
+        <div class="verse"><span class="verse-num">44</span> 그 블레셋 사람이 또 다윗에게 이르되 내게로 오라 내가 네 살을 공중의 새들과 들짐승들에게 주리라 하는지라</div>
+        <div class="verse"><span class="verse-num">45</span> 다윗이 블레셋 사람에게 이르되 너는 칼과 창과 단창으로 내게 나아 오거니와 나는 만군의 여호와의 이름 곧 네가 모욕하는 이스라엘 군대의 하나님의 이름으로 네게 나아가노라</div>
+        <div class="verse"><span class="verse-num">46</span> 오늘 여호와께서 너를 내 손에 넘기시리니 내가 너를 쳐서 네 목을 베고 블레셋 군대의 시체를 오늘 공중의 새와 땅의 들짐승에게 주어 온 땅으로 이스라엘에 하나님이 계신 줄 알게 하겠고</div>
+        <div class="verse"><span class="verse-num">47</span> 또 여호와의 구원하심이 칼과 창에 있지 아니함을 이 무리에게 알게 하리라 전쟁은 여호와께 속한 것인즉 그가 너희를 우리 손에 넘기시리라</div>
+        <div class="verse"><span class="verse-num">48</span> 블레셋 사람이 일어나 다윗에게로 마주 가까이 올 때에 다윗이 블레셋 사람을 향하여 빨리 달리며</div>
+        <div class="verse"><span class="verse-num">49</span> 손을 주머니에 넣어 돌을 가지고 물매로 던져 블레셋 사람의 이마를 치매 돌이 그의 이마에 박히니 땅에 엎드러지니라</div>
+        <div class="verse"><span class="verse-num">50</span> 다윗이 이같이 물매와 돌로 블레셋 사람을 이기고 그를 쳐죽였으나 자기 손에는 칼이 없었더라</div>
+        <div class="verse"><span class="verse-num">51</span> 다윗이 달려가서 블레셋 사람을 밟고 그의 칼을 그 칼 집에서 빼내어 그 칼로 그를 죽이고 그의 머리를 베니 블레셋 사람들이 자기 용사의 죽음을 보고 도망하는지라</div>
+        <div class="verse"><span class="verse-num">52</span> 이스라엘과 유다 사람들이 일어나서 소리 지르며 블레셋 사람들을 쫓아 가이와 에그론 성문까지 이르렀고 블레셋 사람들의 부상자들은 사아라임 가는 길에서부터 가드와 에그론까지 엎드러졌더라</div>
+        <div class="verse"><span class="verse-num">53</span> 이스라엘 자손이 블레셋 사람들을 쫓다가 돌아와서 그들의 진영을 노략하였고</div>
+        <div class="verse"><span class="verse-num">54</span> 다윗은 그 블레셋 사람의 머리를 예루살렘으로 가져가고 갑주는 자기 장막에 두니라</div>
+        <div class="verse"><span class="verse-num">55</span> 사울은 다윗이 블레셋 사람을 향하여 나아감을 보고 군사령관 아브넬에게 묻되 아브넬아 이 소년이 누구의 아들이냐 아브넬이 이르되 왕이여 왕의 사심으로 맹세하옵나니 내가 알지 못하나이다 하매</div>
+        <div class="verse"><span class="verse-num">56</span> 왕이 이르되 너는 이 청년이 누구의 아들인가 물어보라 하였더니</div>
+        <div class="verse"><span class="verse-num">57</span> 다윗이 그 블레셋 사람을 죽이고 돌아올 때에 그 블레셋 사람의 머리가 그의 손에 있는 채 아브넬이 그를 사울 앞으로 인도하니</div>
+        <div class="verse"><span class="verse-num">58</span> 사울이 그에게 묻되 소년이여 누구의 아들이냐 하니 다윗이 대답하되 나는 주의 종 베들레헴 사람 이새의 아들이니이다 하니라</div>
+        </div>
+        <div class="chapter-title">사무엘상 18장 (1~30절)<button class="listen-btn" onclick="listen(this,'ch18')">🔊 듣기</button></div>
+        <div id="ch18">
+        <div class="verse"><span class="verse-num">1</span> 다윗이 사울에게 말하기를 마치매 요나단의 마음이 다윗의 마음과 하나가 되어 요나단이 그를 자기 생명 같이 사랑하니라</div>
+        <div class="verse"><span class="verse-num">2</span> 그 날에 사울은 다윗을 머무르게 하고 그의 아버지의 집으로 다시 돌아가기를 허락하지 아니하였고</div>
+        <div class="verse"><span class="verse-num">3</span> 요나단은 다윗을 자기 생명 같이 사랑하여 더불어 언약을 맺었으며</div>
+        <div class="verse"><span class="verse-num">4</span> 요나단이 자기가 입었던 겉옷을 벗어 다윗에게 주었고 자기의 군복과 칼과 활과 띠도 그리하였더라</div>
+        <div class="verse"><span class="verse-num">5</span> 다윗은 사울이 보내는 곳마다 가서 지혜롭게 행하매 사울이 그를 군대의 장으로 삼았더니 온 백성이 합당히 여겼고 사울의 신하들도 합당히 여겼더라</div>
+        <div class="verse"><span class="verse-num">6</span> 무리가 돌아올 때 곧 다윗이 블레셋 사람을 죽이고 돌아올 때에 여인들이 이스라엘 모든 성읍에서 나와서 노래하며 춤추며 소고와 경쇠를 가지고 왕 사울을 환영하는데</div>
+        <div class="verse"><span class="verse-num">7</span> 여인들이 뛰놀며 노래하여 이르되 사울이 죽인 자는 천천이요 다윗은 만만이로다 한지라</div>
+        <div class="verse"><span class="verse-num">8</span> 사울이 그 말에 불쾌하여 심히 노하여 이르되 다윗에게는 만만을 돌리고 내게는 천천만 돌리니 그가 더 얻을 것이 나라 말고 무엇이냐 하고</div>
+        <div class="verse"><span class="verse-num">9</span> 그 날 후로 사울이 다윗을 주목하였더라</div>
+        <div class="verse"><span class="verse-num">10</span> 그 이튿날 하나님께서 부리시는 악령이 사울에게 힘 있게 내리매 그가 집 안에서 정신 없이 떠들어대므로 다윗이 평일과 같이 손으로 수금을 타는데 그 때에 사울의 손에 창이 있는지라</div>
+        <div class="verse"><span class="verse-num">11</span> 그가 스스로 이르기를 내가 다윗을 벽에 박으리라 하고 사울이 그 창을 던졌으나 다윗이 그의 앞에서 두 번 피하였더라</div>
+        <div class="verse"><span class="verse-num">12</span> 여호와께서 사울을 떠나 다윗과 함께 계시므로 사울이 그를 두려워한지라</div>
+        <div class="verse"><span class="verse-num">13</span> 그러므로 사울이 그를 자기 곁에서 떠나게 하고 그를 천부장으로 삼으매 그가 백성 앞에 출입하며</div>
+        <div class="verse"><span class="verse-num">14</span> 다윗이 그의 모든 일을 지혜롭게 행하니라 여호와께서 그와 함께 계시니라</div>
+        <div class="verse"><span class="verse-num">15</span> 사울은 다윗이 크게 지혜롭게 행함을 보고 그를 두려워하였으나</div>
+        <div class="verse"><span class="verse-num">16</span> 온 이스라엘과 유다는 다윗을 사랑하였으니 그가 자기들 앞에 출입하기 때문이었더라</div>
+        <div class="verse"><span class="verse-num">17</span> 사울이 다윗에게 이르되 내 맏딸 메랍을 네게 아내로 주리니 오직 너는 나를 위하여 용기를 내어 여호와의 싸움을 싸우라 하니 이는 그가 생각하기를 내 손을 그에게 대지 않고 블레셋 사람들의 손을 그에게 대게 하리라 함이라</div>
+        <div class="verse"><span class="verse-num">18</span> 다윗이 사울에게 이르되 내가 누구며 이스라엘 중에 내 친속이나 내 아버지의 집이 무엇이기에 내가 왕의 사위가 되리이까 하였더니</div>
+        <div class="verse"><span class="verse-num">19</span> 사울의 딸 메랍을 다윗에게 줄 시기에 므홀랏 사람 아드리엘에게 아내로 주었더라</div>
+        <div class="verse"><span class="verse-num">20</span> 사울의 딸 미갈이 다윗을 사랑하매 어떤 사람이 사울에게 알린지라 사울이 그 일을 좋게 여겨</div>
+        <div class="verse"><span class="verse-num">21</span> 스스로 이르되 내가 딸을 그에게 주어서 그에게 올무가 되게 하고 블레셋 사람들의 손으로 그를 치게 하리라 하고 이에 사울이 다윗에게 이르되 네가 오늘 다시 내 사위가 되리라 하니라</div>
+        <div class="verse"><span class="verse-num">22</span> 사울이 그의 신하들에게 명령하되 너희는 다윗에게 비밀히 말하여 이르기를 보라 왕이 너를 기뻐하시고 모든 신하도 너를 사랑하나니 그런즉 네가 왕의 사위가 되는 것이 가하니라 하라</div>
+        <div class="verse"><span class="verse-num">23</span> 사울의 신하들이 이 말을 다윗의 귀에 전하매 다윗이 이르되 왕의 사위 되는 것을 너희는 작은 일로 보느냐 나는 가난하고 천한 사람이라 한지라</div>
+        <div class="verse"><span class="verse-num">24</span> 사울의 신하들이 사울에게 말하여 이르되 다윗이 이러이러하게 말하더이다 하니</div>
+        <div class="verse"><span class="verse-num">25</span> 사울이 이르되 너희는 다윗에게 이같이 말하기를 왕이 아무 것도 원하지 아니하고 다만 왕의 원수의 보복으로 블레셋 사람들의 포피 백 개를 원하신다 하라 하였으니 이는 사울의 생각에 다윗을 블레셋 사람들의 손에 죽게 하리라 함이라</div>
+        <div class="verse"><span class="verse-num">26</span> 사울의 신하들이 이 말을 다윗에게 아뢰매 다윗이 왕의 사위 되는 것을 좋게 여기므로 결혼할 날이 차기 전에</div>
+        <div class="verse"><span class="verse-num">27</span> 다윗이 일어나서 그의 부하들과 함께 가서 블레셋 사람 이백 명을 죽이고 그들의 포피를 가져다가 수대로 왕께 드려 왕의 사위가 되고자 하니 사울이 그의 딸 미갈을 다윗에게 아내로 주었더라</div>
+        <div class="verse"><span class="verse-num">28</span> 여호와께서 다윗과 함께 계심을 사울이 보고 알았고 사울의 딸 미갈도 그를 사랑하므로</div>
+        <div class="verse"><span class="verse-num">29</span> 사울이 다윗을 더욱더욱 두려워하여 평생에 다윗의 대적이 되니라</div>
+        <div class="verse"><span class="verse-num">30</span> 블레셋 사람들의 방백들이 싸우러 나오면 그들이 나올 때마다 다윗이 사울의 모든 신하보다 더 지혜롭게 행하매 이에 그의 이름이 심히 귀하게 되니라</div>
+        </div>
+        <div class="chapter-title">사무엘상 19장 (1~24절)<button class="listen-btn" onclick="listen(this,'ch19')">🔊 듣기</button></div>
+        <div id="ch19">
+        <div class="verse"><span class="verse-num">1</span> 사울이 그의 아들 요나단과 그의 모든 신하에게 다윗을 죽이라 말하였더니 사울의 아들 요나단이 다윗을 심히 좋아하므로</div>
+        <div class="verse"><span class="verse-num">2</span> 그가 다윗에게 말하여 이르되 내 아버지 사울이 너를 죽이기를 꾀하시느니라 그러므로 이제 청하노니 아침에 조심하여 은밀한 곳에 숨어 있으라</div>
+        <div class="verse"><span class="verse-num">3</span> 내가 나가서 네가 있는 들에서 내 아버지 곁에 서서 네 일을 내 아버지와 말하다가 무엇을 보면 네게 알려 주리라 하고</div>
+        <div class="verse"><span class="verse-num">4</span> 요나단이 그의 아버지 사울에게 다윗을 칭찬하여 이르되 원하건대 왕은 신하 다윗에게 범죄하지 마옵소서 그는 왕께 득죄하지 아니하였고 그가 왕께 행한 일은 심히 선함이니이다</div>
+        <div class="verse"><span class="verse-num">5</span> 그가 자기 생명을 아끼지 아니하고 블레셋 사람을 죽였고 여호와께서는 온 이스라엘을 위하여 큰 구원을 이루셨으므로 왕이 이를 보고 기뻐하셨거늘 어찌 까닭 없이 다윗을 죽여 무죄한 피를 흘려 범죄하려 하시나이까</div>
+        <div class="verse"><span class="verse-num">6</span> 사울이 요나단의 말을 듣고 맹세하되 여호와께서 살아 계심을 두고 맹세하거니와 그가 죽임을 당하지 아니하리라</div>
+        <div class="verse"><span class="verse-num">7</span> 요나단이 다윗을 불러 그 모든 일을 그에게 알리고 요나단이 그를 사울에게로 인도하니 그가 사울 앞에 전과 같이 있었더라</div>
+        <div class="verse"><span class="verse-num">8</span> 전쟁이 다시 있으므로 다윗이 나가서 블레셋 사람들과 싸워 그들을 크게 쳐죽이매 그들이 그 앞에서 도망하니라</div>
+        <div class="verse"><span class="verse-num">9</span> 사울이 손에 단창을 가지고 그의 집에 앉았을 때에 여호와께서 부리시는 악령이 사울에게 접하였으므로 다윗이 손으로 수금을 탈 때에</div>
+        <div class="verse"><span class="verse-num">10</span> 사울이 단창으로 다윗을 벽에 박으려 하였으나 그는 사울의 앞을 피하고 사울의 창은 벽에 박힌지라 다윗이 그 밤에 도피하매</div>
+        <div class="verse"><span class="verse-num">11</span> 사울이 전령들을 다윗의 집에 보내어 그를 지키다가 아침에 그를 죽이게 하려 한지라 다윗의 아내 미갈이 다윗에게 말하여 이르되 당신이 이 밤에 당신의 생명을 구하지 아니하면 내일에는 죽임을 당하리라 하고</div>
+        <div class="verse"><span class="verse-num">12</span> 미갈이 다윗을 창에서 달아 내리매 그가 피하여 도망하니라</div>
+        <div class="verse"><span class="verse-num">13</span> 미갈이 우상을 가져다가 침상에 누이고 염소 털로 엮은 것을 그 머리에 씌우고 의복으로 그것을 덮었더니</div>
+        <div class="verse"><span class="verse-num">14</span> 사울이 전령들을 보내어 다윗을 잡으려 하매 미갈이 이르되 그가 병들었느니라</div>
+        <div class="verse"><span class="verse-num">15</span> 사울이 또 전령들을 보내어 다윗을 보라 하며 이르되 그를 침상째 내게로 들고 오라 내가 그를 죽이리라</div>
+        <div class="verse"><span class="verse-num">16</span> 전령들이 들어가 본즉 침상에는 우상이 있고 염소 털로 엮은 것이 그 머리에 있었더라</div>
+        <div class="verse"><span class="verse-num">17</span> 사울이 미갈에게 이르되 너는 어찌하여 이처럼 나를 속여 내 대적을 놓아 피하게 하였느냐 미갈이 사울에게 대답하되 그가 내게 이르기를 나를 놓아 가게 하라 어찌하여 나로 너를 죽이게 하겠느냐 하더이다 하니라</div>
+        <div class="verse"><span class="verse-num">18</span> 다윗이 도피하여 라마로 가서 사무엘에게로 나아가서 사울이 자기에게 행한 일을 다 전하였고 다윗과 사무엘이 나욧으로 가서 살았더라</div>
+        <div class="verse"><span class="verse-num">19</span> 어떤 사람이 사울에게 전하여 이르되 다윗이 라마 나욧에 있더이다 하매</div>
+        <div class="verse"><span class="verse-num">20</span> 사울이 다윗을 잡으러 전령들을 보냈더니 그들이 선지자 무리가 예언하는 것과 사무엘이 그들의 수령으로 선 것을 볼 때에 하나님의 영이 사울의 전령들에게 임하매 그들도 예언을 한지라</div>
+        <div class="verse"><span class="verse-num">21</span> 어떤 사람이 그것을 사울에게 알리매 사울이 다른 전령들을 보냈더니 그들도 예언을 했으므로 사울이 세 번째 다시 전령들을 보냈더니 그들도 예언을 한지라</div>
+        <div class="verse"><span class="verse-num">22</span> 이에 사울도 라마로 가서 세구에 있는 큰 우물에 도착하여 물어 이르되 사무엘과 다윗이 어디 있느냐 어떤 사람이 이르되 라마 나욧에 있나이다</div>
+        <div class="verse"><span class="verse-num">23</span> 사울이 라마 나욧으로 가니라 하나님의 영이 그에게도 임하시니 그가 라마 나욧에 이르기까지 걸어가며 예언을 하였으며</div>
+        <div class="verse"><span class="verse-num">24</span> 그가 또 그의 옷을 벗고 사무엘 앞에서 예언을 하며 하루 밤낮을 벗은 몸으로 누웠더라 그러므로 속담에 이르기를 사울도 선지자 중에 있느냐 하니라</div>
+        </div>
+        <div class="chapter-title">사무엘상 20장 (1~42절)<button class="listen-btn" onclick="listen(this,'ch20')">🔊 듣기</button></div>
+        <div id="ch20">
+        <div class="verse"><span class="verse-num">1</span> 다윗이 라마 나욧에서 도망하여 요나단에게 이르되 내가 무엇을 하였으며 내 죄악이 무엇이며 네 아버지 앞에서 내 죄가 무엇이기에 그가 내 생명을 찾느냐</div>
+        <div class="verse"><span class="verse-num">2</span> 요나단이 그에게 이르되 결단코 아니라 네가 죽지 아니하리라 내 아버지께서 크고 작은 일을 내게 알리지 아니하고는 행하지 아니하나니 내 아버지께서 어찌하여 이 일은 내게 숨기리요 그렇지 아니하니라</div>
+        <div class="verse"><span class="verse-num">3</span> 다윗이 또 맹세하여 이르되 내가 네게 은혜 받은 줄을 네 아버지께서 밝히 알고 스스로 이르기를 요나단이 슬퍼할까 두려운즉 그에게 이것을 알리지 아니하리라 함이니라 그러나 진실로 여호와의 살아 계심과 네 생명을 두고 맹세하노니 나와 죽음의 사이는 한 걸음 뿐이니라</div>
+        <div class="verse"><span class="verse-num">4</span> 요나단이 다윗에게 이르되 네 마음의 소원이 무엇이든지 내가 너를 위하여 그것을 이루리라</div>
+        <div class="verse"><span class="verse-num">5</span> 다윗이 요나단에게 이르되 내일은 초하루인즉 내가 마땅히 왕을 모시고 앉아 식사를 하여야 할 것이나 나를 보내어 셋째 날 저녁까지 들에 숨게 하고</div>
+        <div class="verse"><span class="verse-num">6</span> 네 아버지께서 만일 나에 대하여 자세히 묻거든 그 때에 너는 말하기를 다윗이 자기 성읍 베들레헴으로 급히 가기를 내게 허락하라 간청하였사오니 이는 온 가족을 위하여 거기서 매년제를 드릴 때가 됨이니이다 하라</div>
+        <div class="verse"><span class="verse-num">7</span> 그의 말이 좋다 하면 네 종이 평안하려니와 그가 만일 노하면 나를 해하려고 결심한 줄을 알지니</div>
+        <div class="verse"><span class="verse-num">8</span> 그런즉 바라건대 네 종에게 인자하게 행하라 네가 네 종에게 여호와 앞에서 너와 맹약하게 하였음이니라 그러나 내게 죄악이 있으면 네가 친히 나를 죽이라 나를 네 아버지에게로 데려갈 이유가 무엇이냐 하니라</div>
+        <div class="verse"><span class="verse-num">9</span> 요나단이 이르되 이 일이 결코 네게 일어나지 아니하리라 내 아버지께서 너를 해치려 확실히 결심한 줄 알면 내가 네게 와서 그것을 네게 이르지 아니하겠느냐 하니</div>
+        <div class="verse"><span class="verse-num">10</span> 다윗이 요나단에게 이르되 네 아버지께서 혹 엄하게 네게 대답하면 누가 그것을 내게 알리겠느냐 하더라</div>
+        <div class="verse"><span class="verse-num">11</span> 요나단이 다윗에게 이르되 오라 우리가 들로 가자 하고 두 사람이 들로 가니라</div>
+        <div class="verse"><span class="verse-num">12</span> 요나단이 다윗에게 이르되 이스라엘의 하나님 여호와께서 증언하시거니와 내가 내일이나 모레 이맘때에 내 아버지를 살펴서 너 다윗에게 대한 의향이 선하면 내가 사람을 보내어 네게 알리지 않겠느냐</div>
+        <div class="verse"><span class="verse-num">13</span> 그러나 만일 내 아버지께서 너를 해치려 하는데도 내가 이 일을 네게 알려 주어 너를 보내어 평안히 가게 하지 아니하면 여호와께서 나 요나단에게 벌을 내리시고 또 내리시기를 원하노라 여호와께서 내 아버지와 함께 하신 것 같이 너와 함께 하시기를 원하노니</div>
+        <div class="verse"><span class="verse-num">14</span> 너는 내가 사는 날 동안에 여호와의 인자하심을 내게 베풀어서 나를 죽지 않게 할 뿐 아니라</div>
+        <div class="verse"><span class="verse-num">15</span> 여호와께서 너 다윗의 대적들을 지면에서 다 끊어 버리신 때에도 너는 네 인자함을 내 집에서 영원히 끊어 버리지 말라 하고</div>
+        <div class="verse"><span class="verse-num">16</span> 이에 요나단이 다윗의 집과 언약하기를 여호와께서는 다윗의 대적들을 치실지어다 하니라</div>
+        <div class="verse"><span class="verse-num">17</span> 다윗에 대한 요나단의 사랑이 그를 다시 맹세하게 하였으니 이는 자기 생명을 사랑함 같이 그를 사랑함이었더라</div>
+        <div class="verse"><span class="verse-num">18</span> 요나단이 다윗에게 이르되 내일은 초하루인즉 네 자리가 비므로 네가 없음을 자세히 물으실 것이라</div>
+        <div class="verse"><span class="verse-num">19</span> 너는 사흘 동안 있다가 빨리 내려가서 그 일이 있던 날에 숨었던 곳에 이르러 에셀 바위 곁에 있으라</div>
+        <div class="verse"><span class="verse-num">20</span> 내가 과녁을 쏘려 함 같이 화살 셋을 그 바위 곁에 쏘고</div>
+        <div class="verse"><span class="verse-num">21</span> 아이를 보내어 가서 화살을 찾으라 하며 내가 짐짓 아이에게 이르기를 보라 화살이 네 이쪽에 있으니 가져오라 하거든 너는 돌아올지니 여호와께서 살아 계심을 두고 맹세하노니 네가 평안 무사할 것이요</div>
+        <div class="verse"><span class="verse-num">22</span> 만일 아이에게 이르기를 보라 화살이 네 앞쪽에 있다 하거든 네 길을 가라 여호와께서 너를 보내셨음이니라</div>
+        <div class="verse"><span class="verse-num">23</span> 너와 내가 말한 일에 대하여는 여호와께서 너와 나 사이에 영원토록 계시느니라 하니라</div>
+        <div class="verse"><span class="verse-num">24</span> 다윗이 들에 숨으니라 초하루가 되매 왕이 앉아 음식을 먹을 때에</div>
+        <div class="verse"><span class="verse-num">25</span> 왕은 평시와 같이 벽 곁 자기 자리에 앉아 있고 요나단은 서 있고 아브넬은 사울 곁에 앉아 있고 다윗의 자리는 비었더라</div>
+        <div class="verse"><span class="verse-num">26</span> 그러나 그 날에는 사울이 아무 말도 하지 아니하였으니 이는 생각하기를 그에게 무슨 사고가 있어서 부정한가보다 정녕히 부정한가보다 하였음이더니</div>
+        <div class="verse"><span class="verse-num">27</span> 이튿날 곧 그 달의 둘째 날에도 다윗의 자리가 여전히 비었으므로 사울이 그의 아들 요나단에게 묻되 이새의 아들이 어찌하여 어제와 오늘 식사에 나오지 아니하느냐 하니</div>
+        <div class="verse"><span class="verse-num">28</span> 요나단이 사울에게 대답하되 다윗이 내게 베들레헴으로 가기를 간청하여</div>
+        <div class="verse"><span class="verse-num">29</span> 이르되 원하건대 나에게 가게 하라 우리 가족이 그 성읍에서 제사할 일이 있으므로 나의 형이 내게 오기를 명령하였으니 내가 네게 사랑을 받거든 내가 가서 내 형들을 보게 하라 하였으므로 그가 왕의 식사 자리에 오지 아니하였나이다 하니</div>
+        <div class="verse"><span class="verse-num">30</span> 사울이 요나단에게 화를 내며 그에게 이르되 패역무도한 계집의 소생아 네가 이새의 아들을 택한 것이 네 수치와 네 어미의 벌거벗은 수치 됨을 내가 어찌 알지 못하랴</div>
+        <div class="verse"><span class="verse-num">31</span> 이새의 아들이 땅에 사는 동안은 너와 네 나라가 든든히 서지 못하리라 그런즉 이제 사람을 보내어 그를 내게로 끌어 오라 그는 죽어야 할 자이니라 한지라</div>
+        <div class="verse"><span class="verse-num">32</span> 요나단이 그의 아버지 사울에게 대답하여 이르되 그가 죽을 일이 무엇이니이까 무엇을 행하였나이까</div>
+        <div class="verse"><span class="verse-num">33</span> 사울이 요나단에게 단창을 던져 죽이려 한지라 요나단이 그의 아버지가 다윗을 죽이기로 결심한 줄 알고</div>
+        <div class="verse"><span class="verse-num">34</span> 심히 노하여 식탁에서 떠나고 그 달의 둘째 날에는 먹지 아니하였으니 이는 그의 아버지가 다윗을 욕되게 하였으므로 다윗을 위하여 슬퍼함이었더라</div>
+        <div class="verse"><span class="verse-num">35</span> 아침에 요나단이 작은 아이를 데리고 다윗과 정한 시간에 들로 나가서</div>
+        <div class="verse"><span class="verse-num">36</span> 아이에게 이르되 달려가서 내가 쏘는 화살을 찾으라 하고 아이가 달려갈 때에 요나단이 화살을 그의 위로 지나치게 쏘니라</div>
+        <div class="verse"><span class="verse-num">37</span> 아이가 요나단이 쏜 화살 있는 곳에 이를 즈음에 요나단이 아이 뒤에서 외쳐 이르되 화살이 네 앞쪽에 있지 아니하냐 하고</div>
+        <div class="verse"><span class="verse-num">38</span> 요나단이 아이 뒤에서 또 외치되 지체 말고 빨리 달음질하라 하매 요나단의 아이가 화살을 주워 가지고 주인에게로 돌아왔으나</div>
+        <div class="verse"><span class="verse-num">39</span> 그 아이는 아무것도 알지 못하고 요나단과 다윗만 그 일을 알았더라</div>
+        <div class="verse"><span class="verse-num">40</span> 요나단이 그의 무기를 아이에게 주며 이르되 이것을 가지고 성읍으로 가라 하니</div>
+        <div class="verse"><span class="verse-num">41</span> 아이가 가매 다윗이 곧 바위 남쪽에서 일어나서 땅에 엎드려 세 번 절한 후에 서로 입 맞추고 같이 울되 다윗이 더욱 심하더니</div>
+        <div class="verse"><span class="verse-num">42</span> 요나단이 다윗에게 이르되 평안히 가라 우리 두 사람이 여호와의 이름으로 맹세하여 이르기를 여호와께서 영원히 나와 너 사이에 계시고 내 자손과 네 자손 사이에 계시리라 하였느니라 하니 다윗은 일어나 떠나고 요나단은 성읍으로 들어가니라</div>
+        </div>
+        <p class="amen-text">
+            이 말씀은 살아계신 하나님의 말씀입니다. 아멘
+        </p>
+    </div>
+
+    <div class="confession-box lords-prayer-box">
+        <div class="confession-title">주기도문</div>
+        하늘에 계신 우리 아버지,<br>
+        아버지의 이름을 거룩하게 하시며 아버지의 나라가 오게 하시며,<br>
+        아버지의 뜻이 하늘에서와 같이 땅에서도 이루어지게 하소서.<br>
+        오늘 우리에게 일용할 양식을 주시고,<br>
+        우리가 우리에게 잘못한 사람을 용서하여 준 것같이 우리 죄를 용서하여 주시고,<br>
+        우리를 시험에 빠지지 않게 하시고 악에서 구하소서.<br>
+        나라와 권능과 영광이 영원히 아버지의 것입니다. 아멘.
+    </div>
+
+    <div class="closing-words">
+        모든 성경은 유익합니다.<br>
+        모든 성경을 모든 가정에서<br>
+        성경 말씀을 읽고 듣게 되면 성경말씀은 마음판에 새겨져 삶이 말씀을 증거할 것입니다.<br>
+        <span class="closing-highlight">성경 한 권이면 충분합니다.</span>
+    </div>
+
+    <div class="footer">
+        &copy; 예수님을 읽다, 예수님을 살다 · 정재학 목사
+    </div>
+
+</div>
+
+    <div class="nav-row"><a href="G051S1115.html">◀ 이전</a><a href="G053S2125.html">다음 ▶</a></div>
+
+
+</div>
+<a class="home-btn" href="index.html">☰ 목록</a>
+<div class="font-ctrl" aria-label="글자 크기">
+    <button type="button" onclick="fontStep(-1)" aria-label="글자 작게">가<small>−</small></button>
+    <span id="fontLv">100%</span>
+    <button type="button" onclick="fontStep(1)" aria-label="글자 크게">가<small>+</small></button>
+</div>
+<script>
+// 글자 크기: 이 기기에 저장되어 다음에 열어도 유지됩니다
+(function(){
+  var LV=[0.85,1,1.15,1.3,1.5], KEY='rj-font', c=document.querySelector('.container');
+  var i=parseInt(localStorage.getItem(KEY)||'1',10); if(!(i>=0&&i<LV.length)) i=1;
+  function apply(){ c.style.zoom=LV[i]; document.getElementById('fontLv').textContent=Math.round(LV[i]*100)+'%'; }
+  window.fontStep=function(d){ i=Math.max(0,Math.min(LV.length-1,i+d)); localStorage.setItem(KEY,i); apply(); };
+  apply();
+})();
+</script>
+
+<script>
+// 성경 듣기: 임시로 기기의 음성 읽기 기능을 사용합니다 (추후 리딩지저스 앱 음성으로 교체 예정)
+function listen(btn, id){
+  const s = window.speechSynthesis;
+  if(!s){ alert('이 기기에서는 음성 읽기를 지원하지 않습니다.'); return; }
+  const wasOn = btn.classList.contains('on');
+  s.cancel(); document.querySelectorAll('.listen-btn.on').forEach(b=>{b.classList.remove('on'); b.textContent='🔊 듣기';});
+  if(wasOn) return;
+  const el = document.getElementById(id);
+  const text = [...el.querySelectorAll('.verse')].map(v=>v.textContent.replace(/^\s*[\d\-]+\s*/,'')).join(' ');
+  const u = new SpeechSynthesisUtterance(text); u.lang='ko-KR'; u.rate=0.95;
+  u.onend = ()=>{btn.classList.remove('on'); btn.textContent='🔊 듣기';};
+  btn.classList.add('on'); btn.textContent='⏹ 멈춤'; s.speak(u);
+}
+</script>
+</body>
+</html>

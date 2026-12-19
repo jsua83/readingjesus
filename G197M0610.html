@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>예수님을 읽다, 예수님을 살다 · Reading Jesus 197 · 마가복음 6~10장</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+            font-size: 20px; 
+            line-height: 1.9;
+            color: #222222;
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* --- 1. 상단 타이틀 섹션 --- */
+        .header-section {
+            text-align: center;
+            background-color: #1a365d;
+            color: #ffffff;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(26, 54, 93, 0.2);
+        }
+        .header-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 15px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 15px;
+        }
+        .header-section .sub-title {
+            font-size: 22px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin: 8px 0;
+        }
+
+        /* --- 공통 박스 디자인 --- */
+        .confession-box {
+            background-color: #fef8ec;
+            border: 2px solid #f6e0b5;
+            border-left: 8px solid #d69e2e;
+            padding: 20px 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .confession-title {
+            font-weight: 800;
+            color: #975a16;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-decoration: underline;
+            text-underline-position: under;
+        }
+        
+        .lords-prayer-box {
+            background-color: #ebf8ff;
+            border: 2px solid #bee3f8;
+            border-left: 8px solid #3182ce;
+        }
+        .lords-prayer-box .confession-title {
+            color: #2b6cb0;
+        }
+
+        /* --- 2. 찬송가 섹션 --- */
+        .hymn-section {
+            text-align: center;
+            margin: 50px 0;
+            background-color: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .hymn-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .hymn-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 3. 5가지 포인트 섹션 --- */
+        .points-wrapper {
+            background-color: #f0fdf4;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            border: 1px solid #bbf7d0;
+        }
+        .points-main-title {
+            color: #166534;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #86efac;
+            padding-bottom: 15px;
+        }
+        
+        .point-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 6px solid #22c55e;
+            font-size: 20px;
+        }
+        .point-title {
+            display: block;
+            font-weight: 800;
+            color: #15803d;
+            font-size: 22px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0fdf4;
+        }
+        .quote {
+            background-color: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 10px 15px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* --- 도입 문구 --- */
+        .intro-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #2b6cb0;
+            margin: 50px 0;
+            background-color: #ebf8ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* --- 4. 성경 본문 섹션 --- */
+        .bible-section {
+            margin-top: 60px;
+        }
+        .bible-main-title {
+            color: #2c5282;
+            font-size: 28px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chapter-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #c53030;
+            margin: 50px 0 20px 0;
+            background-color: #fff5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 6px solid #c53030;
+        }
+        .verse {
+            margin-bottom: 12px;
+            font-size: 22px; 
+            text-align: justify;
+        }
+        .verse-num {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-weight: bold;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .amen-text {
+            text-align: right;
+            font-weight: 800;
+            font-size: 24px;
+            color: #e53e3e;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #e2e8f0;
+        }
+
+        /* --- 5. 마무리 및 푸터 --- */
+        .closing-words {
+            text-align: center;
+            margin: 60px 0 40px 0;
+            padding: 40px 30px;
+            background-color: #2d3748;
+            color: #f7fafc;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .closing-highlight {
+            color: #ecc94b;
+            font-size: 26px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #718096;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; }
+            .header-section h1 { font-size: 24px; }
+            .header-section .sub-title { font-size: 18px; }
+            .points-main-title { font-size: 22px; }
+            .point-title { font-size: 20px; }
+            .verse { font-size: 20px; }
+        }
+    
+        .header-section .series { font-size: 18px; color: #fbd38d; letter-spacing: 2px; font-weight: 700; margin: 0 0 6px 0; }
+        .hymn-pick { text-align:left; background:#fff; border:1px dashed #a0aec0; border-radius:10px; padding:15px 20px; margin:15px auto 0; max-width:560px; font-size:18px; }
+        .hymn-pick b { color:#2b6cb0; }
+        .hymn-placeholder { margin:15px auto 0; max-width:560px; height:180px; border:2px dashed #cbd5e0; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#a0aec0; font-size:18px; background:#fff; }
+        .help-box { background:#fffaf0; border:2px solid #fbd38d; border-left:8px solid #dd6b20; border-radius:12px; padding:25px 25px; margin:40px 0; }
+        .help-title { font-size:24px; font-weight:800; color:#c05621; margin-bottom:15px; }
+        .help-box p { margin:0 0 16px 0; font-size:21px; text-align:justify; }
+        .help-box p { line-height:1.9; text-align:left; word-break:keep-all; }
+        .help-box .hl { font-weight:800; color:#1a202c; background:linear-gradient(transparent 58%, #fde68a 58%); padding:0 2px; }
+        .help-box .hl-key { font-weight:800; color:#c53030; background:linear-gradient(transparent 58%, #fed7d7 58%); padding:0 2px; }
+        .read-tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+        .rt { font-size:17px; padding:5px 12px; border-radius:20px; background:#fff; border:1px solid #fbd38d; color:#4a5568; }
+        .rt b { margin-right:4px; }
+        .rt.basic b { color:#2b6cb0; }
+        .rt.core { background:#fff5f5; border-color:#feb2b2; }
+        .rt.core b { color:#c53030; }
+        .help-theme { font-size:23px; font-weight:800; color:#1a202c; margin:4px 0 14px; padding-left:12px; border-left:5px solid #dd6b20; line-height:1.5; }
+        .src-note { font-size:15px; color:#718096; text-align:right; margin-top:5px; }
+        .listen-btn { display:inline-block; margin-left:10px; padding:2px 14px; font-size:16px; border-radius:20px; border:1px solid #3182ce; background:#ebf8ff; color:#2b6cb0; cursor:pointer; vertical-align:middle; }
+        .listen-btn.on { background:#3182ce; color:#fff; }
+        .nav-row { display:flex; justify-content:space-between; gap:10px; margin:30px 0 10px; flex-wrap:wrap; }
+        .nav-row a { flex:1; text-align:center; padding:12px; border-radius:10px; background:#edf2f7; color:#1a365d; text-decoration:none; font-weight:700; font-size:18px; }
+        .home-btn { position:fixed; right:16px; bottom:18px; z-index:50; background:#1a365d; color:#fff; text-decoration:none; font-weight:800; font-size:18px; padding:12px 20px; border-radius:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+        .font-ctrl { position:fixed; left:16px; bottom:18px; z-index:50; display:flex; align-items:center; gap:4px; background:#fff; border:1px solid #cbd5e0; border-radius:30px; padding:4px; box-shadow:0 4px 12px rgba(0,0,0,0.18); font-family:inherit; }
+        .font-ctrl button { border:none; background:#edf2f7; color:#1a365d; font-weight:800; font-size:18px; width:48px; height:40px; border-radius:22px; cursor:pointer; font-family:inherit; }
+        .font-ctrl button small { font-size:14px; margin-left:1px; }
+        .font-ctrl span { font-size:13px; color:#4a5568; min-width:40px; text-align:center; }
+        .home-btn:hover { background:#2b6cb0; }
+        body { padding-bottom:70px; }
+        .slides { display:grid; grid-template-columns:1fr; gap:18px; }
+        .slide { border-radius:10px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.12); background:#fff; position:relative; cursor:zoom-in; }
+        .slide img { width:100%; display:block; }
+        .slide .no { position:absolute; top:8px; right:10px; background:rgba(26,54,93,0.85); color:#fff; font-size:14px; padding:2px 10px; border-radius:12px; }
+        .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:99; align-items:center; justify-content:center; flex-direction:column; }
+        .lightbox.show { display:flex; }
+        .lightbox img { max-width:100vw; max-height:85vh; }
+        .lightbox .bar { color:#fff; margin-top:12px; font-size:18px; display:flex; gap:20px; align-items:center; }
+        .lightbox button { font-size:20px; padding:8px 18px; border-radius:8px; border:none; background:#e2e8f0; cursor:pointer; }
+        .sheet-head { background:#ea580c; color:#fff; font-weight:800; font-size:22px; padding:8px 15px; border-radius:6px; margin:35px 0 15px; }
+        .sheet-item { font-size:21px; margin:0 0 18px 0; line-height:2.1; }
+        .blank { display:inline-block; min-width:90px; border-bottom:2px solid #1a365d; text-align:center; color:transparent; cursor:pointer; padding:0 6px; border-radius:4px; background:#f7fafc; }
+        .blank.open { color:#c53030; font-weight:800; background:#fff5f5; }
+        .think { background:#ebf8ff; border-left:8px solid #2b6cb0; border-radius:10px; padding:18px 20px; color:#1e40af; font-weight:700; font-size:21px; margin:25px 0; }
+        .think .t { color:#c53030; font-size:22px; margin-bottom:8px; }
+        .memo { width:100%; box-sizing:border-box; min-height:90px; font-size:18px; padding:10px; border:1px solid #cbd5e0; border-radius:8px; font-family:inherit; margin:6px 0 4px; }
+        .memo-note { font-size:14px; color:#a0aec0; }
+        .week-card { border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin:20px 0; }
+        .week-card h3 { margin:0 0 12px; color:#1a365d; font-size:22px; }
+        .week-card a { display:block; padding:10px 14px; margin:6px 0; border-radius:8px; background:#f7fafc; color:#2d3748; text-decoration:none; font-size:19px; }
+        .week-card a.rj { background:#ebf8ff; font-weight:700; }
+        .week-card a.lj { background:#fff7ed; font-weight:700; }
+        .intro-card { background:#f7fafc; }
+        .intro-head { font-size:20px; font-weight:800; color:#1a365d; margin-bottom:10px; word-break:keep-all; line-height:1.5; }
+        .week-card summary { font-size:21px; font-weight:800; color:#1a365d; cursor:pointer; padding:4px 0; }
+        .week-card[open] summary { margin-bottom:10px; }
+        .week-card a.off { color:#a0aec0; font-weight:400; }
+        .week-card a.off small { font-size:14px; }
+        .week-card a.vid { background:#fff5f5; color:#9b2c2c; font-weight:700; border:1px solid #fed7d7; }
+        .vid-ic { display:inline-block; background:#e53e3e; color:#fff; border-radius:6px; font-size:13px; padding:1px 7px; margin-right:4px; vertical-align:middle; }
+
+        /* ===== 화면 크기 자동 맞춤 (휴대폰 · 태블릿 · PC) ===== */
+        html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+        img { max-width:100%; height:auto; }
+        .verse, .help-box p, .sheet-item, .closing-words, .intro-text, .help-title, .help-theme, .hymn-pick, .think { word-break:keep-all; overflow-wrap:break-word; }
+        .verse { text-align:left; padding-left:44px; text-indent:-44px; }
+        .verse-num { text-indent:0; }
+        /* 휴대폰 (세로) */
+        @media (max-width: 600px) {
+            body { padding:0; font-size:18px; }
+            .container { border-radius:0; box-shadow:none; padding:18px 14px 30px; }
+            .header-section { padding:26px 14px; border-radius:12px; }
+            .header-section h1 { font-size:23px; }
+            .chapter-title { font-size:22px; }
+            .verse { font-size:19px; line-height:1.85; }
+            .help-box { padding:18px 16px; margin:28px 0; border-left-width:6px; }
+            .help-title { font-size:21px; }
+            .help-box p { font-size:19px; }
+            .sheet-item, .think { font-size:19px; }
+            .sheet-head { font-size:20px; }
+            .home-btn { font-size:16px; padding:10px 16px; right:12px; bottom:14px; }
+        }
+        /* 작은 휴대폰 */
+        @media (max-width: 360px) {
+            .verse, .help-box p, .sheet-item { font-size:18px; }
+            .header-section h1 { font-size:21px; }
+        }
+        /* 태블릿 (갤럭시탭 · 아이패드) */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body { padding:20px 16px; }
+            .container { max-width:none; padding:36px 40px; }
+            .verse { font-size:23px; line-height:1.95; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+        /* PC · 태블릿 가로 */
+        @media (min-width: 1025px) {
+            .container { max-width:960px; padding:44px 56px; }
+            .verse { font-size:23px; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <p class="series">READING JESUS 197</p>
+        <h1>예수님을 읽다, 예수님을 살다</h1>
+        <p class="sub-title">찬송가 491장 저 높은 곳을 향하여</p>
+        <p class="sub-title">마가복음 6~10장</p>
+    </div>
+
+    <div class="confession-box">
+        <div class="confession-title">사도신경</div>
+        나는 전능하신 아버지 하나님, 천지의 창조주를 믿습니다.<br>
+        나는 그의 유일하신 아들, 우리 주 예수 그리스도를 믿습니다.<br>
+        그는 성령으로 잉태되어 동정녀 마리아에게서 나시고,<br>
+        본디오 빌라도에게 고난을 받아 십자가에 못 박혀 죽으시고,<br>
+        장사된 지 사흘만에 죽은 자 가운데서 다시 살아나셨으며,<br>
+        하늘에 오르시어 전능하신 아버지 하나님 우편에 앉아 계시다가,<br>
+        거기로 부터 살아있는 자와 죽은 자를 심판하러 오십니다.<br>
+        나는 성령을 믿으며, 거룩한 공교회와 성도의 교제와<br>
+        죄를 용서 받는 것과 몸의 부활과 영생을 믿습니다. 아멘.
+    </div>
+
+    <div class="hymn-section">
+        <div class="hymn-title">찬송가 491장 저 높은 곳을 향하여</div>
+        <img class="hymn-image" src="img/hymn/491.jpg" alt="찬송가 491장 악보" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.outerHTML='<div class=&quot;hymn-placeholder&quot;>🎼 악보 이미지 자리</div>'}">
+        <img class="hymn-image" src="img/hymn/491-2.jpg" alt="찬송가 491장 악보 2" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+        <img class="hymn-image" src="img/hymn/491-3.jpg" alt="찬송가 491장 악보 3" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+    </div>
+
+    <div class="help-box">
+        <div class="help-title">오늘의 말씀, 마가복음 6~10장을 읽기에 도움을 주는 말씀</div>
+        <div class="read-tags"><span class="rt basic"><b>기본읽기</b> 마가복음 6~10장</span><span class="rt core"><b>핵심읽기</b> 마가복음 8장, 10장</span></div>
+        <div class="help-theme">주는 그리스도시니이다</div>
+
+        <p>예수님은 목자 없는 양 같은 무리를 불쌍히 여기셨습니다. <strong class="hl-key">그 목자 없는 양 같음으로 인하여 불쌍히 여기사</strong> 오병이어로 그들을 먹이시고, 풍랑 속 제자들에게 오십니다. <strong class="hl-key">안심하라 내니 두려워하지 말라 하시고</strong></p>
+        <p>예수님은 이방 지역에서도 은혜를 베푸십니다. 못 듣고 말 못하는 사람을 고치시자 사람들이 놀랍니다. <strong class="hl-key">그가 모든 것을 잘하였도다 못 듣는 사람도 듣게 하고 말 못하는 사람도 말하게 한다 하니라</strong> 하나님의 구원은 <strong class="hl">모든 민족</strong>에게 열려 있습니다.</p>
+        <p>예수님이 물으십니다. <strong class="hl-key">너희는 나를 누구라 하느냐 베드로가 대답하여 이르되 주는 그리스도시니이다 하매</strong> 이때부터 예수님은 십자가를 가르치십니다. <strong class="hl-key">인자가 많은 고난을 받고</strong> <strong class="hl-key">죽임을 당하고 사흘 만에 살아나야 할 것을 비로소 그들에게 가르치시되</strong> <strong class="hl-key">누구든지 나를 따라오려거든 자기를 부인하고 자기 십자가를 지고 나를 따를 것이니라</strong></p>
+        <p>변화산에서 영광을 보이신 예수님은 다시 섬김의 길을 말씀하십니다. <strong class="hl-key">인자가 온 것은 섬김을 받으려 함이 아니라 도리어 섬기려 하고 자기 목숨을 많은 사람의 대속물로 주려 함이니라</strong> 여리고의 맹인 바디매오는 외칩니다. <strong class="hl-key">다윗의 자손 예수여 나를 불쌍히 여기소서</strong> <strong class="hl-key">가라 네 믿음이 너를 구원하였느니라</strong></p>
+    </div>
+
+    <div class="bible-section">
+        <h2 class="bible-main-title">📖 성경 본문 읽기</h2>
+        <div class="chapter-title">마가복음 6장 (1~56절)<button class="listen-btn" onclick="listen(this,'ch6')">🔊 듣기</button></div>
+        <div id="ch6">
+        <div class="verse"><span class="verse-num">1</span> 예수께서 거기를 떠나사 고향으로 가시니 제자들도 따르니라</div>
+        <div class="verse"><span class="verse-num">2</span> 안식일이 되어 회당에서 가르치시니 많은 사람이 듣고 놀라 이르되 이 사람이 어디서 이런 것을 얻었느냐 이 사람이 받은 지혜와 그 손으로 이루어지는 이런 권능이 어찌됨이냐</div>
+        <div class="verse"><span class="verse-num">3</span> 이 사람이 마리아의 아들 목수가 아니냐 야고보와 요셉과 유다와 시몬의 형제가 아니냐 그 누이들이 우리와 함께 여기 있지 아니하냐 하고 예수를 배척한지라</div>
+        <div class="verse"><span class="verse-num">4</span> 예수께서 그들에게 이르시되 선지자가 자기 고향과 자기 친척과 자기 집 외에서는 존경을 받지 못함이 없느니라 하시며</div>
+        <div class="verse"><span class="verse-num">5</span> 거기서는 아무 권능도 행하실 수 없어 다만 소수의 병자에게 안수하여 고치실 뿐이었고</div>
+        <div class="verse"><span class="verse-num">6</span> 그들이 믿지 않음을 이상히 여기셨더라 이에 모든 촌에 두루 다니시며 가르치시더라</div>
+        <div class="verse"><span class="verse-num">7</span> 열두 제자를 부르사 둘씩 둘씩 보내시며 더러운 귀신을 제어하는 권능을 주시고</div>
+        <div class="verse"><span class="verse-num">8</span> 명하시되 여행을 위하여 지팡이 외에는 양식이나 배낭이나 전대의 돈이나 아무 것도 가지지 말며</div>
+        <div class="verse"><span class="verse-num">9</span> 신만 신고 두 벌 옷도 입지 말라 하시고</div>
+        <div class="verse"><span class="verse-num">10</span> 또 이르시되 어디서든지 누구의 집에 들어가거든 그 곳을 떠나기까지 거기 유하라</div>
+        <div class="verse"><span class="verse-num">11</span> 어느 곳에서든지 너희를 영접하지 아니하고 너희 말을 듣지도 아니하거든 거기서 나갈 때에 발 아래 먼지를 떨어버려 그들에게 증거를 삼으라 하시니</div>
+        <div class="verse"><span class="verse-num">12</span> 제자들이 나가서 회개하라 전파하고</div>
+        <div class="verse"><span class="verse-num">13</span> 많은 귀신을 쫓아내며 많은 병자에게 기름을 발라 고치더라</div>
+        <div class="verse"><span class="verse-num">14</span> 이에 예수의 이름이 드러난지라 헤롯 왕이 듣고 이르되 이는 세례 요한이 죽은 자 가운데서 살아났도다 그러므로 이런 능력이 그 속에서 일어나느니라 하고</div>
+        <div class="verse"><span class="verse-num">15</span> 어떤 이는 그가 엘리야라 하고 또 어떤 이는 그가 선지자니 옛 선지자 중의 하나와 같다 하되</div>
+        <div class="verse"><span class="verse-num">16</span> 헤롯은 듣고 이르되 내가 목 벤 요한 그가 살아났다 하더라</div>
+        <div class="verse"><span class="verse-num">17</span> 전에 헤롯이 자기가 동생 빌립의 아내 헤로디아에게 장가 든 고로 이 여자를 위하여 사람을 보내어 요한을 잡아 옥에 가두었으니</div>
+        <div class="verse"><span class="verse-num">18</span> 이는 요한이 헤롯에게 말하되 동생의 아내를 취한 것이 옳지 않다 하였음이라</div>
+        <div class="verse"><span class="verse-num">19</span> 헤로디아가 요한을 원수로 여겨 죽이고자 하였으되 하지 못한 것은</div>
+        <div class="verse"><span class="verse-num">20</span> 헤롯이 요한을 의롭고 거룩한 사람으로 알고 두려워하여 보호하며 또 그의 말을 들을 때에 크게 번민을 하면서도 달갑게 들음이러라</div>
+        <div class="verse"><span class="verse-num">21</span> 마침 기회가 좋은 날이 왔으니 곧 헤롯이 자기 생일에 대신들과 천부장들과 갈릴리의 귀인들로 더불어 잔치할새</div>
+        <div class="verse"><span class="verse-num">22</span> 헤로디아의 딸이 친히 들어와 춤을 추어 헤롯과 그와 함께 앉은 자들을 기쁘게 한지라 왕이 그 소녀에게 이르되 무엇이든지 네가 원하는 것을 내게 구하라 내가 주리라 하고</div>
+        <div class="verse"><span class="verse-num">23</span> 또 맹세하기를 무엇이든지 네가 내게 구하면 내 나라의 절반까지라도 주리라 하거늘</div>
+        <div class="verse"><span class="verse-num">24</span> 그가 나가서 그 어머니에게 말하되 내가 무엇을 구하리이까 그 어머니가 이르되 세례 요한의 머리를 구하라 하니</div>
+        <div class="verse"><span class="verse-num">25</span> 그가 곧 왕에게 급히 들어가 구하여 이르되 세례 요한의 머리를 소반에 얹어 곧 내게 주기를 원하옵나이다 하니</div>
+        <div class="verse"><span class="verse-num">26</span> 왕이 심히 근심하나 자기가 맹세한 것과 그 앉은 자들로 인하여 그를 거절할 수 없는지라</div>
+        <div class="verse"><span class="verse-num">27</span> 왕이 곧 시위병 하나를 보내어 요한의 머리를 가져오라 명하니 그 사람이 나가 옥에서 요한을 목 베어</div>
+        <div class="verse"><span class="verse-num">28</span> 그 머리를 소반에 얹어다가 소녀에게 주니 소녀가 이것을 그 어머니에게 주니라</div>
+        <div class="verse"><span class="verse-num">29</span> 요한의 제자들이 듣고 와서 시체를 가져다가 장사하니라</div>
+        <div class="verse"><span class="verse-num">30</span> 사도들이 예수께 모여 자기들이 행한 것과 가르친 것을 낱낱이 고하니</div>
+        <div class="verse"><span class="verse-num">31</span> 이르시되 너희는 따로 한적한 곳에 가서 잠깐 쉬어라 하시니 이는 오고 가는 사람이 많아 음식 먹을 겨를도 없음이라</div>
+        <div class="verse"><span class="verse-num">32</span> 이에 배를 타고 따로 한적한 곳에 갈새</div>
+        <div class="verse"><span class="verse-num">33</span> 그들이 가는 것을 보고 많은 사람이 그들인 줄 안지라 모든 고을로부터 도보로 그 곳에 달려와 그들보다 먼저 갔더라</div>
+        <div class="verse"><span class="verse-num">34</span> 예수께서 나오사 큰 무리를 보시고 그 목자 없는 양 같음으로 인하여 불쌍히 여기사 이에 여러 가지로 가르치시더라</div>
+        <div class="verse"><span class="verse-num">35</span> 때가 저물어가매 제자들이 예수께 나아와 여짜오되 이 곳은 빈 들이요 날도 저물어가니</div>
+        <div class="verse"><span class="verse-num">36</span> 무리를 보내어 두루 촌과 마을로 가서 무엇을 사 먹게 하옵소서</div>
+        <div class="verse"><span class="verse-num">37</span> 대답하여 이르시되 너희가 먹을 것을 주라 하시니 여짜오되 우리가 가서 이백 데나리온의 떡을 사다 먹이리이까</div>
+        <div class="verse"><span class="verse-num">38</span> 이르시되 너희에게 떡 몇 개나 있는지 가서 보라 하시니 알아보고 이르되 떡 다섯 개와 물고기 두 마리가 있더이다 하거늘</div>
+        <div class="verse"><span class="verse-num">39</span> 제자들에게 명하사 그 모든 사람으로 떼를 지어 푸른 잔디 위에 앉게 하시니</div>
+        <div class="verse"><span class="verse-num">40</span> 떼로 백 명씩 또는 오십 명씩 앉은지라</div>
+        <div class="verse"><span class="verse-num">41</span> 예수께서 떡 다섯 개와 물고기 두 마리를 가지사 하늘을 우러러 축사하시고 떡을 떼어 제자들에게 주어 사람들에게 나누어 주게 하시고 또 물고기 두 마리도 모든 사람에게 나누시매</div>
+        <div class="verse"><span class="verse-num">42</span> 다 배불리 먹고</div>
+        <div class="verse"><span class="verse-num">43</span> 남은 떡 조각과 물고기를 열두 바구니에 차게 거두었으며</div>
+        <div class="verse"><span class="verse-num">44</span> 떡을 먹은 남자는 오천 명이었더라</div>
+        <div class="verse"><span class="verse-num">45</span> 예수께서 즉시 제자들을 재촉하사 자기가 무리를 보내는 동안에 배 타고 앞서 건너편 벳새다로 가게 하시고</div>
+        <div class="verse"><span class="verse-num">46</span> 무리를 작별하신 후에 기도하러 산으로 가시니라</div>
+        <div class="verse"><span class="verse-num">47</span> 저물매 배는 바다 가운데 있고 예수께서는 홀로 뭍에 계시다가</div>
+        <div class="verse"><span class="verse-num">48</span> 바람이 거스르므로 제자들이 힘겹게 노 젓는 것을 보시고 밤 사경쯤에 바다 위로 걸어서 그들에게 오사 지나가려고 하시매</div>
+        <div class="verse"><span class="verse-num">49</span> 제자들이 그가 바다 위로 걸어 오심을 보고 유령인가 하여 소리 지르니</div>
+        <div class="verse"><span class="verse-num">50</span> 그들이 다 예수를 보고 놀람이라 이에 예수께서 곧 그들에게 말씀하여 이르시되 안심하라 내니 두려워하지 말라 하시고</div>
+        <div class="verse"><span class="verse-num">51</span> 배에 올라 그들에게 가시니 바람이 그치는지라 제자들이 마음에 심히 놀라니</div>
+        <div class="verse"><span class="verse-num">52</span> 이는 그들이 그 떡 떼시던 일을 깨닫지 못하고 도리어 그 마음이 둔하여졌음이러라</div>
+        <div class="verse"><span class="verse-num">53</span> 건너가 게네사렛 땅에 이르러 대고</div>
+        <div class="verse"><span class="verse-num">54</span> 배에서 내리니 사람들이 곧 예수신 줄을 알고</div>
+        <div class="verse"><span class="verse-num">55</span> 그 온 지방으로 달려 돌아 다니며 예수께서 어디 계시다는 말을 듣는 대로 병든 자를 침상째로 메고 나아오니</div>
+        <div class="verse"><span class="verse-num">56</span> 아무 데나 예수께서 들어가시는 지방이나 도시나 마을에서 병자를 시장에 두고 예수께 그의 옷 가에라도 손을 대게 하시기를 간구하니 손을 대는 자는 다 성함을 얻으니라</div>
+        </div>
+        <div class="chapter-title">마가복음 7장 (1~37절)<button class="listen-btn" onclick="listen(this,'ch7')">🔊 듣기</button></div>
+        <div id="ch7">
+        <div class="verse"><span class="verse-num">1</span> 바리새인들과 또 서기관 중 몇이 예루살렘에서 와서 예수께 모여들었다가</div>
+        <div class="verse"><span class="verse-num">2</span> 그의 제자 중 몇 사람이 부정한 손 곧 씻지 아니한 손으로 떡 먹는 것을 보았더라</div>
+        <div class="verse"><span class="verse-num">3</span> (바리새인들과 모든 유대인들은 장로들의 전통을 지키어 손을 잘 씻지 않고서는 음식을 먹지 아니하며</div>
+        <div class="verse"><span class="verse-num">4</span> 또 시장에서 돌아와서도 물을 뿌리지 않고서는 먹지 아니하며 그 외에도 여러 가지를 지키어 오는 것이 있으니 잔과 주발과 놋그릇을 씻음이러라)</div>
+        <div class="verse"><span class="verse-num">5</span> 이에 바리새인들과 서기관들이 예수께 묻되 어찌하여 당신의 제자들은 장로들의 전통을 준행하지 아니하고 부정한 손으로 떡을 먹나이까</div>
+        <div class="verse"><span class="verse-num">6</span> 이르시되 이사야가 너희 외식하는 자에 대하여 잘 예언하였도다 기록하였으되 이 백성이 입술로는 나를 공경하되 마음은 내게서 멀도다</div>
+        <div class="verse"><span class="verse-num">7</span> 사람의 계명으로 교훈을 삼아 가르치니 나를 헛되이 경배하는도다 하였느니라</div>
+        <div class="verse"><span class="verse-num">8</span> 너희가 하나님의 계명은 버리고 사람의 전통을 지키느니라</div>
+        <div class="verse"><span class="verse-num">9</span> 또 이르시되 너희가 너희 전통을 지키려고 하나님의 계명을 잘 저버리는도다</div>
+        <div class="verse"><span class="verse-num">10</span> 모세는 네 부모를 공경하라 하고 또 아버지나 어머니를 모욕하는 자는 죽임을 당하리라 하였거늘</div>
+        <div class="verse"><span class="verse-num">11</span> 너희는 이르되 사람이 아버지에게나 어머니에게나 말하기를 내가 드려 유익하게 할 것이 고르반 곧 하나님께 드림이 되었다고 하기만 하면 그만이라 하고</div>
+        <div class="verse"><span class="verse-num">12</span> 자기 아버지나 어머니에게 다시 아무 것도 하여 드리기를 허락하지 아니하여</div>
+        <div class="verse"><span class="verse-num">13</span> 너희가 전한 전통으로 하나님의 말씀을 폐하며 또 이같은 일을 많이 행하느니라 하시고</div>
+        <div class="verse"><span class="verse-num">14</span> 무리를 다시 불러 이르시되 너희는 다 내 말을 듣고 깨달으라</div>
+        <div class="verse"><span class="verse-num">15</span> 무엇이든지 밖에서 사람에게로 들어가는 것은 능히 사람을 더럽게 하지 못하되</div>
+        <div class="verse"><span class="verse-num">16</span> 사람 안에서 나오는 것이 사람을 더럽게 하는 것이니라 하시고</div>
+        <div class="verse"><span class="verse-num">17</span> 무리를 떠나 집으로 들어가시니 제자들이 그 비유를 묻자온대</div>
+        <div class="verse"><span class="verse-num">18</span> 예수께서 이르시되 너희도 이렇게 깨달음이 없느냐 무엇이든지 밖에서 들어가는 것이 능히 사람을 더럽게 하지 못함을 알지 못하느냐</div>
+        <div class="verse"><span class="verse-num">19</span> 이는 마음으로 들어가지 아니하고 배로 들어가 뒤로 나감이라 이러므로 모든 음식물을 깨끗하다 하시니라</div>
+        <div class="verse"><span class="verse-num">20</span> 또 이르시되 사람에게서 나오는 그것이 사람을 더럽게 하느니라</div>
+        <div class="verse"><span class="verse-num">21</span> 속에서 곧 사람의 마음에서 나오는 것은 악한 생각 곧 음란과 도둑질과 살인과</div>
+        <div class="verse"><span class="verse-num">22</span> 간음과 탐욕과 악독과 속임과 음탕과 질투와 비방과 교만과 우매함이니</div>
+        <div class="verse"><span class="verse-num">23</span> 이 모든 악한 것이 다 속에서 나와서 사람을 더럽게 하느니라</div>
+        <div class="verse"><span class="verse-num">24</span> 예수께서 일어나사 거기를 떠나 두로 지방으로 가서 한 집에 들어가 아무도 모르게 하시려 하나 숨길 수 없더라</div>
+        <div class="verse"><span class="verse-num">25</span> 이에 더러운 귀신 들린 어린 딸을 둔 한 여자가 예수의 소문을 듣고 곧 와서 그 발 아래에 엎드리니</div>
+        <div class="verse"><span class="verse-num">26</span> 그 여자는 헬라인이요 수로보니게 족속이라 자기 딸에게서 귀신 쫓아내 주시기를 간구하거늘</div>
+        <div class="verse"><span class="verse-num">27</span> 예수께서 이르시되 자녀로 먼저 배불리 먹게 할지니 자녀의 떡을 취하여 개들에게 던짐이 마땅치 아니하니라</div>
+        <div class="verse"><span class="verse-num">28</span> 여자가 대답하여 이르되 주여 옳소이다마는 상 아래 개들도 아이들이 먹던 부스러기를 먹나이다</div>
+        <div class="verse"><span class="verse-num">29</span> 예수께서 이르시되 이 말을 하였으니 돌아가라 귀신이 네 딸에게서 나갔느니라 하시매</div>
+        <div class="verse"><span class="verse-num">30</span> 여자가 집에 돌아가 본즉 아이가 침상에 누웠고 귀신이 나갔더라</div>
+        <div class="verse"><span class="verse-num">31</span> 예수께서 다시 두로 지방에서 나와 시돈을 지나고 데가볼리 지방을 통과하여 갈릴리 호수에 이르시매</div>
+        <div class="verse"><span class="verse-num">32</span> 사람들이 귀 먹고 말 더듬는 자를 데리고 예수께 나아와 안수하여 주시기를 간구하거늘</div>
+        <div class="verse"><span class="verse-num">33</span> 예수께서 그 사람을 따로 데리고 무리를 떠나사 손가락을 그의 양 귀에 넣고 침을 뱉어 그의 혀에 손을 대시며</div>
+        <div class="verse"><span class="verse-num">34</span> 하늘을 우러러 탄식하시며 그에게 이르시되 에바다 하시니 이는 열리라는 뜻이라</div>
+        <div class="verse"><span class="verse-num">35</span> 그의 귀가 열리고 혀가 맺힌 것이 곧 풀려 말이 분명하여졌더라</div>
+        <div class="verse"><span class="verse-num">36</span> 예수께서 그들에게 경고하사 아무에게도 이르지 말라 하시되 경고하실수록 그들이 더욱 널리 전파하니</div>
+        <div class="verse"><span class="verse-num">37</span> 사람들이 심히 놀라 이르되 그가 모든 것을 잘하였도다 못 듣는 사람도 듣게 하고 말 못하는 사람도 말하게 한다 하니라</div>
+        </div>
+        <div class="chapter-title">마가복음 8장 (1~38절)<button class="listen-btn" onclick="listen(this,'ch8')">🔊 듣기</button></div>
+        <div id="ch8">
+        <div class="verse"><span class="verse-num">1</span> 그 무렵에 또 큰 무리가 있어 먹을 것이 없는지라 예수께서 제자들을 불러 이르시되</div>
+        <div class="verse"><span class="verse-num">2</span> 내가 무리를 불쌍히 여기노라 그들이 나와 함께 있은 지 이미 사흘이 지났으나 먹을 것이 없도다</div>
+        <div class="verse"><span class="verse-num">3</span> 만일 내가 그들을 굶겨 집으로 보내면 길에서 기진하리라 그 중에는 멀리서 온 사람들도 있느니라</div>
+        <div class="verse"><span class="verse-num">4</span> 제자들이 대답하되 이 광야 어디서 떡을 얻어 이 사람들로 배부르게 할 수 있으리이까</div>
+        <div class="verse"><span class="verse-num">5</span> 예수께서 물으시되 너희에게 떡 몇 개나 있느냐 이르되 일곱이로소이다 하거늘</div>
+        <div class="verse"><span class="verse-num">6</span> 예수께서 무리를 명하여 땅에 앉게 하시고 떡 일곱 개를 가지사 축사하시고 떼어 제자들에게 주어 나누어 주게 하시니 제자들이 무리에게 나누어 주더라</div>
+        <div class="verse"><span class="verse-num">7</span> 또 작은 생선 두어 마리가 있는지라 이에 축복하시고 명하사 이것도 나누어 주게 하시니</div>
+        <div class="verse"><span class="verse-num">8</span> 배불리 먹고 남은 조각 일곱 광주리를 거두었으며</div>
+        <div class="verse"><span class="verse-num">9</span> 사람은 약 사천 명이었더라 예수께서 그들을 흩어 보내시고</div>
+        <div class="verse"><span class="verse-num">10</span> 곧 제자들과 함께 배에 오르사 달마누다 지방으로 가시니라</div>
+        <div class="verse"><span class="verse-num">11</span> 바리새인들이 나와서 예수를 힐난하며 그를 시험하여 하늘로부터 오는 표적을 구하거늘</div>
+        <div class="verse"><span class="verse-num">12</span> 예수께서 마음속으로 깊이 탄식하시며 이르시되 어찌하여 이 세대가 표적을 구하느냐 내가 진실로 너희에게 이르노니 이 세대에 표적을 주지 아니하리라 하시고</div>
+        <div class="verse"><span class="verse-num">13</span> 그들을 떠나 다시 배에 올라 건너편으로 가시니라</div>
+        <div class="verse"><span class="verse-num">14</span> 제자들이 떡 가져오기를 잊었으매 배에 떡 한 개밖에 그들에게 없더라</div>
+        <div class="verse"><span class="verse-num">15</span> 예수께서 경고하여 이르시되 삼가 바리새인들의 누룩과 헤롯의 누룩을 주의하라 하시니</div>
+        <div class="verse"><span class="verse-num">16</span> 제자들이 서로 수군거리기를 이는 우리에게 떡이 없음이로다 하거늘</div>
+        <div class="verse"><span class="verse-num">17</span> 예수께서 아시고 이르시되 너희가 어찌 떡이 없음으로 수군거리느냐 아직도 알지 못하며 깨닫지 못하느냐 너희 마음이 둔하냐</div>
+        <div class="verse"><span class="verse-num">18</span> 너희가 눈이 있어도 보지 못하며 귀가 있어도 듣지 못하느냐 또 기억하지 못하느냐</div>
+        <div class="verse"><span class="verse-num">19</span> 내가 떡 다섯 개를 오천 명에게 떼어 줄 때에 조각 몇 바구니를 거두었더냐 이르되 열둘이니이다</div>
+        <div class="verse"><span class="verse-num">20</span> 또 일곱 개를 사천 명에게 떼어 줄 때에 조각 몇 광주리를 거두었더냐 이르되 일곱이니이다</div>
+        <div class="verse"><span class="verse-num">21</span> 이르시되 아직도 깨닫지 못하느냐 하시니라</div>
+        <div class="verse"><span class="verse-num">22</span> 벳새다에 이르매 사람들이 맹인 한 사람을 데리고 예수께 나아와 손 대시기를 구하거늘</div>
+        <div class="verse"><span class="verse-num">23</span> 예수께서 맹인의 손을 붙잡으시고 마을 밖으로 데리고 나가사 눈에 침을 뱉으시며 그에게 안수하시고 무엇이 보이느냐 물으시니</div>
+        <div class="verse"><span class="verse-num">24</span> 쳐다보며 이르되 사람들이 보이나이다 나무 같은 것들이 걸어 가는 것을 보나이다 하거늘</div>
+        <div class="verse"><span class="verse-num">25</span> 이에 그 눈에 다시 안수하시매 그가 주목하여 보더니 나아서 모든 것을 밝히 보는지라</div>
+        <div class="verse"><span class="verse-num">26</span> 예수께서 그 사람을 집으로 보내시며 이르시되 마을에는 들어가지 말라 하시니라</div>
+        <div class="verse"><span class="verse-num">27</span> 예수와 제자들이 빌립보 가이사랴 여러 마을로 나가실새 길에서 제자들에게 물어 이르시되 사람들이 나를 누구라고 하느냐</div>
+        <div class="verse"><span class="verse-num">28</span> 제자들이 여짜와 이르되 세례 요한이라 하고 더러는 엘리야, 더러는 선지자 중의 하나라 하나이다</div>
+        <div class="verse"><span class="verse-num">29</span> 또 물으시되 너희는 나를 누구라 하느냐 베드로가 대답하여 이르되 주는 그리스도시니이다 하매</div>
+        <div class="verse"><span class="verse-num">30</span> 이에 자기의 일을 아무에게도 말하지 말라 경고하시고</div>
+        <div class="verse"><span class="verse-num">31</span> 인자가 많은 고난을 받고 장로들과 대제사장들과 서기관들에게 버린 바 되어 죽임을 당하고 사흘 만에 살아나야 할 것을 비로소 그들에게 가르치시되</div>
+        <div class="verse"><span class="verse-num">32</span> 드러내 놓고 이 말씀을 하시니 베드로가 예수를 붙들고 항변하매</div>
+        <div class="verse"><span class="verse-num">33</span> 예수께서 돌이키사 제자들을 보시며 베드로를 꾸짖어 이르시되 사탄아 내 뒤로 물러가라 네가 하나님의 일을 생각하지 아니하고 도리어 사람의 일을 생각하는도다 하시고</div>
+        <div class="verse"><span class="verse-num">34</span> 무리와 제자들을 불러 이르시되 누구든지 나를 따라오려거든 자기를 부인하고 자기 십자가를 지고 나를 따를 것이니라</div>
+        <div class="verse"><span class="verse-num">35</span> 누구든지 자기 목숨을 구원하고자 하면 잃을 것이요 누구든지 나와 복음을 위하여 자기 목숨을 잃으면 구원하리라</div>
+        <div class="verse"><span class="verse-num">36</span> 사람이 만일 온 천하를 얻고도 자기 목숨을 잃으면 무엇이 유익하리요</div>
+        <div class="verse"><span class="verse-num">37</span> 사람이 무엇을 주고 자기 목숨과 바꾸겠느냐</div>
+        <div class="verse"><span class="verse-num">38</span> 누구든지 이 음란하고 죄 많은 세대에서 나와 내 말을 부끄러워하면 인자도 아버지의 영광으로 거룩한 천사들과 함께 올 때에 그 사람을 부끄러워하리라</div>
+        </div>
+        <div class="chapter-title">마가복음 9장 (1~50절)<button class="listen-btn" onclick="listen(this,'ch9')">🔊 듣기</button></div>
+        <div id="ch9">
+        <div class="verse"><span class="verse-num">1</span> 또 그들에게 이르시되 내가 진실로 너희에게 이르노니 여기 서 있는 사람 중에는 죽기 전에 하나님의 나라가 권능으로 임하는 것을 볼 자들도 있느니라 하시니라</div>
+        <div class="verse"><span class="verse-num">2</span> 엿새 후에 예수께서 베드로와 야고보와 요한을 데리시고 따로 높은 산에 올라가셨더니 그들 앞에서 변형되사</div>
+        <div class="verse"><span class="verse-num">3</span> 그 옷이 광채가 나며 세상에서 빨래하는 자가 그렇게 희게 할 수 없을 만큼 매우 희어졌더라</div>
+        <div class="verse"><span class="verse-num">4</span> 이에 엘리야가 모세와 함께 그들에게 나타나 예수와 더불어 말하거늘</div>
+        <div class="verse"><span class="verse-num">5</span> 베드로가 예수께 고하되 랍비여 우리가 여기 있는 것이 좋사오니 우리가 초막 셋을 짓되 하나는 주를 위하여, 하나는 모세를 위하여, 하나는 엘리야를 위하여 하사이다 하니</div>
+        <div class="verse"><span class="verse-num">6</span> 이는 그들이 몹시 무서워하므로 그가 무슨 말을 할지 알지 못함이더라</div>
+        <div class="verse"><span class="verse-num">7</span> 마침 구름이 와서 그들을 덮으며 구름 속에서 소리가 나되 이는 내 사랑하는 아들이니 너희는 그의 말을 들으라 하는지라</div>
+        <div class="verse"><span class="verse-num">8</span> 문득 둘러보니 아무도 보이지 아니하고 오직 예수와 자기들뿐이었더라</div>
+        <div class="verse"><span class="verse-num">9</span> 그들이 산에서 내려올 때에 예수께서 경고하시되 인자가 죽은 자 가운데서 살아날 때까지는 본 것을 아무에게도 이르지 말라 하시니</div>
+        <div class="verse"><span class="verse-num">10</span> 그들이 이 말씀을 마음에 두며 서로 문의하되 죽은 자 가운데서 살아나는 것이 무엇일까 하고</div>
+        <div class="verse"><span class="verse-num">11</span> 이에 예수께 묻자와 이르되 어찌하여 서기관들이 엘리야가 먼저 와야 하리라 하나이까</div>
+        <div class="verse"><span class="verse-num">12</span> 이르시되 엘리야가 과연 먼저 와서 모든 것을 회복하거니와 어찌 인자에 대하여 기록하기를 많은 고난을 받고 멸시를 당하리라 하였느냐</div>
+        <div class="verse"><span class="verse-num">13</span> 그러나 내가 너희에게 이르노니 엘리야가 왔으되 기록된 바와 같이 사람들이 함부로 대우하였느니라 하시니라</div>
+        <div class="verse"><span class="verse-num">14</span> 이에 그들이 제자들에게 와서 보니 큰 무리가 그들을 둘러싸고 서기관들이 그들과 더불어 변론하고 있더라</div>
+        <div class="verse"><span class="verse-num">15</span> 온 무리가 곧 예수를 보고 매우 놀라며 달려와 문안하거늘</div>
+        <div class="verse"><span class="verse-num">16</span> 예수께서 물으시되 너희가 무엇을 그들과 변론하느냐</div>
+        <div class="verse"><span class="verse-num">17</span> 무리 중의 하나가 대답하되 선생님 말 못하게 귀신 들린 내 아들을 선생님께 데려왔나이다</div>
+        <div class="verse"><span class="verse-num">18</span> 귀신이 어디서든지 그를 잡으면 거꾸러져 거품을 흘리며 이를 갈며 그리고 파리해지는지라 내가 선생님의 제자들에게 내쫓아 달라 하였으나 그들이 능히 하지 못하더이다</div>
+        <div class="verse"><span class="verse-num">19</span> 대답하여 이르시되 믿음이 없는 세대여 내가 얼마나 너희와 함께 있으며 얼마나 너희에게 참으리요 그를 내게로 데려오라 하시매</div>
+        <div class="verse"><span class="verse-num">20</span> 이에 데리고 오니 귀신이 예수를 보고 곧 그 아이로 심히 경련을 일으키게 하는지라 그가 땅에 엎드러져 구르며 거품을 흘리더라</div>
+        <div class="verse"><span class="verse-num">21</span> 예수께서 그 아버지에게 물으시되 언제부터 이렇게 되었느냐 하시니 이르되 어릴 때부터니이다</div>
+        <div class="verse"><span class="verse-num">22</span> 귀신이 그를 죽이려고 불과 물에 자주 던졌나이다 그러나 무엇을 하실 수 있거든 우리를 불쌍히 여기사 도와 주옵소서</div>
+        <div class="verse"><span class="verse-num">23</span> 예수께서 이르시되 할 수 있거든이 무슨 말이냐 믿는 자에게는 능히 하지 못할 일이 없느니라 하시니</div>
+        <div class="verse"><span class="verse-num">24</span> 곧 그 아이의 아버지가 소리를 질러 이르되 내가 믿나이다 나의 믿음 없는 것을 도와 주소서 하더라</div>
+        <div class="verse"><span class="verse-num">25</span> 예수께서 무리가 달려와 모이는 것을 보시고 그 더러운 귀신을 꾸짖어 이르시되 말 못하고 못 듣는 귀신아 내가 네게 명하노니 그 아이에게서 나오고 다시 들어가지 말라 하시매</div>
+        <div class="verse"><span class="verse-num">26</span> 귀신이 소리 지르며 아이로 심히 경련을 일으키게 하고 나가니 그 아이가 죽은 것 같이 되어 많은 사람이 말하기를 죽었다 하나</div>
+        <div class="verse"><span class="verse-num">27</span> 예수께서 그 손을 잡아 일으키시니 이에 일어서니라</div>
+        <div class="verse"><span class="verse-num">28</span> 집에 들어가시매 제자들이 조용히 묻자오되 우리는 어찌하여 능히 그 귀신을 쫓아내지 못하였나이까</div>
+        <div class="verse"><span class="verse-num">29</span> 이르시되 기도 외에 다른 것으로는 이런 종류가 나갈 수 없느니라 하시니라</div>
+        <div class="verse"><span class="verse-num">30</span> 그 곳을 떠나 갈릴리 가운데로 지날새 예수께서 아무에게도 알리고자 아니하시니</div>
+        <div class="verse"><span class="verse-num">31</span> 이는 제자들을 가르치시며 또 인자가 사람들의 손에 넘겨져 죽임을 당하고 죽은 지 삼 일만에 살아나리라는 것을 말씀하셨기 때문이더라</div>
+        <div class="verse"><span class="verse-num">32</span> 그러나 제자들은 이 말씀을 깨닫지 못하고 묻기도 두려워하더라</div>
+        <div class="verse"><span class="verse-num">33</span> 가버나움에 이르러 집에 계실새 제자들에게 물으시되 너희가 길에서 서로 토론한 것이 무엇이냐 하시되</div>
+        <div class="verse"><span class="verse-num">34</span> 그들이 잠잠하니 이는 길에서 서로 누가 크냐 하고 쟁론하였음이라</div>
+        <div class="verse"><span class="verse-num">35</span> 예수께서 앉으사 열두 제자를 불러서 이르시되 누구든지 첫째가 되고자 하면 뭇 사람의 끝이 되며 뭇 사람을 섬기는 자가 되어야 하리라 하시고</div>
+        <div class="verse"><span class="verse-num">36</span> 어린 아이 하나를 데려다가 그들 가운데 세우시고 안으시며 제자들에게 이르시되</div>
+        <div class="verse"><span class="verse-num">37</span> 누구든지 내 이름으로 이런 어린 아이 하나를 영접하면 곧 나를 영접함이요 누구든지 나를 영접하면 나를 영접함이 아니요 나를 보내신 이를 영접함이니라</div>
+        <div class="verse"><span class="verse-num">38</span> 요한이 예수께 여짜오되 선생님 우리를 따르지 않는 어떤 자가 주의 이름으로 귀신을 내쫓는 것을 우리가 보고 우리를 따르지 아니하므로 금하였나이다</div>
+        <div class="verse"><span class="verse-num">39</span> 예수께서 이르시되 금하지 말라 내 이름을 의탁하여 능한 일을 행하고 즉시로 나를 비방할 자가 없느니라</div>
+        <div class="verse"><span class="verse-num">40</span> 우리를 반대하지 않는 자는 우리를 위하는 자니라</div>
+        <div class="verse"><span class="verse-num">41</span> 누구든지 너희가 그리스도에게 속한 자라 하여 물 한 그릇이라도 주면 내가 진실로 너희에게 이르노니 그가 결코 상을 잃지 않으리라</div>
+        <div class="verse"><span class="verse-num">42</span> 또 누구든지 나를 믿는 이 작은 자들 중 하나라도 실족하게 하면 차라리 연자맷돌이 그 목에 매여 바다에 던져지는 것이 나으리라</div>
+        <div class="verse"><span class="verse-num">43</span> 만일 네 손이 너를 범죄하게 하거든 찍어버리라 장애인으로 영생에 들어가는 것이 두 손을 가지고 지옥 곧 꺼지지 않는 불에 들어가는 것보다 나으니라</div>
+        <div class="verse"><span class="verse-num">44</span> (없음)</div>
+        <div class="verse"><span class="verse-num">45</span> 만일 네 발이 너를 범죄하게 하거든 찍어버리라 다리 저는 자로 영생에 들어가는 것이 두 발을 가지고 지옥에 던져지는 것보다 나으니라</div>
+        <div class="verse"><span class="verse-num">46</span> (없음)</div>
+        <div class="verse"><span class="verse-num">47</span> 만일 네 눈이 너를 범죄하게 하거든 빼버리라 한 눈으로 하나님의 나라에 들어가는 것이 두 눈을 가지고 지옥에 던져지는 것보다 나으니라</div>
+        <div class="verse"><span class="verse-num">48</span> 거기에서는 구더기도 죽지 않고 불도 꺼지지 아니하느니라</div>
+        <div class="verse"><span class="verse-num">49</span> 사람마다 불로써 소금 치듯 함을 받으리라</div>
+        <div class="verse"><span class="verse-num">50</span> 소금은 좋은 것이로되 만일 소금이 그 맛을 잃으면 무엇으로 이를 짜게 하리요 너희 속에 소금을 두고 서로 화목하라 하시니라</div>
+        </div>
+        <div class="chapter-title">마가복음 10장 (1~52절)<button class="listen-btn" onclick="listen(this,'ch10')">🔊 듣기</button></div>
+        <div id="ch10">
+        <div class="verse"><span class="verse-num">1</span> 예수께서 거기서 떠나 유대 지경과 요단 강 건너편으로 가시니 무리가 다시 모여들거늘 예수께서 다시 전례대로 가르치시더니</div>
+        <div class="verse"><span class="verse-num">2</span> 바리새인들이 예수께 나아와 그를 시험하여 묻되 사람이 아내를 버리는 것이 옳으니이까</div>
+        <div class="verse"><span class="verse-num">3</span> 대답하여 이르시되 모세가 어떻게 너희에게 명하였느냐</div>
+        <div class="verse"><span class="verse-num">4</span> 이르되 모세는 이혼 증서를 써주어 버리기를 허락하였나이다</div>
+        <div class="verse"><span class="verse-num">5</span> 예수께서 그들에게 이르시되 너희 마음이 완악함으로 말미암아 이 명령을 기록하였거니와</div>
+        <div class="verse"><span class="verse-num">6</span> 창조 때로부터 사람을 남자와 여자로 지으셨으니</div>
+        <div class="verse"><span class="verse-num">7</span> 이러므로 사람이 그 부모를 떠나서</div>
+        <div class="verse"><span class="verse-num">8</span> 그 둘이 한 몸이 될지니라 이러한즉 이제 둘이 아니요 한 몸이니</div>
+        <div class="verse"><span class="verse-num">9</span> 그러므로 하나님이 짝지어 주신 것을 사람이 나누지 못할지니라 하시더라</div>
+        <div class="verse"><span class="verse-num">10</span> 집에서 제자들이 다시 이 일을 물으니</div>
+        <div class="verse"><span class="verse-num">11</span> 이르시되 누구든지 그 아내를 버리고 다른 데에 장가 드는 자는 본처에게 간음을 행함이요</div>
+        <div class="verse"><span class="verse-num">12</span> 또 아내가 남편을 버리고 다른 데로 시집 가면 간음을 행함이니라</div>
+        <div class="verse"><span class="verse-num">13</span> 사람들이 예수께서 만져 주심을 바라고 어린 아이들을 데리고 오매 제자들이 꾸짖거늘</div>
+        <div class="verse"><span class="verse-num">14</span> 예수께서 보시고 노하시어 이르시되 어린 아이들이 내게 오는 것을 용납하고 금하지 말라 하나님의 나라가 이런 자의 것이니라</div>
+        <div class="verse"><span class="verse-num">15</span> 내가 진실로 너희에게 이르노니 누구든지 하나님의 나라를 어린 아이와 같이 받들지 않는 자는 결단코 그 곳에 들어가지 못하리라 하시고</div>
+        <div class="verse"><span class="verse-num">16</span> 그 어린 아이들을 안고 그들 위에 안수하시고 축복하시니라</div>
+        <div class="verse"><span class="verse-num">17</span> 예수께서 길에 나가실새 한 사람이 달려와서 꿇어 앉아 묻자오되 선한 선생님이여 내가 무엇을 하여야 영생을 얻으리이까</div>
+        <div class="verse"><span class="verse-num">18</span> 예수께서 이르시되 네가 어찌하여 나를 선하다 일컫느냐 하나님 한 분 외에는 선한 이가 없느니라</div>
+        <div class="verse"><span class="verse-num">19</span> 네가 계명을 아나니 살인하지 말라, 간음하지 말라, 도둑질하지 말라, 거짓 증언 하지 말라, 속여 빼앗지 말라, 네 부모를 공경하라 하였느니라</div>
+        <div class="verse"><span class="verse-num">20</span> 그가 여짜오되 선생님이여 이것은 내가 어려서부터 다 지켰나이다</div>
+        <div class="verse"><span class="verse-num">21</span> 예수께서 그를 보시고 사랑하사 이르시되 네게 아직도 한 가지 부족한 외에 있으니 가서 네게 있는 것을 다 팔아 가난한 자들에게 주라 그리하면 하늘에서 보화가 네게 있으리라 그리고 와서 나를 따르라 하시니</div>
+        <div class="verse"><span class="verse-num">22</span> 그 사람은 재물이 많은 고로 이 말씀으로 인하여 슬픈 기색을 띠고 근심하며 가니라</div>
+        <div class="verse"><span class="verse-num">23</span> 예수께서 둘러 보시고 제자들에게 이르시되 재물이 있는 자는 하나님의 나라에 들어가기가 심히 어렵도다 하시니</div>
+        <div class="verse"><span class="verse-num">24</span> 제자들이 그 말씀에 놀라는지라 예수께서 다시 대답하여 이르시되 얘들아 하나님의 나라에 들어가기가 얼마나 어려운지</div>
+        <div class="verse"><span class="verse-num">25</span> 낙타가 바늘귀로 나가는 것이 부자가 하나님의 나라에 들어가는 것보다 쉬우니라 하시니</div>
+        <div class="verse"><span class="verse-num">26</span> 제자들이 매우 놀라 서로 말하되 그런즉 누가 구원을 얻을 수 있는가 하니</div>
+        <div class="verse"><span class="verse-num">27</span> 예수께서 그들을 보시며 이르시되 사람으로는 할 수 없으되 하나님으로는 그렇지 아니하니 하나님으로서는 다 하실 수 있느니라</div>
+        <div class="verse"><span class="verse-num">28</span> 베드로가 여짜와 이르되 보소서 우리가 모든 것을 버리고 주를 따랐나이다</div>
+        <div class="verse"><span class="verse-num">29</span> 예수께서 이르시되 내가 진실로 너희에게 이르노니 나와 복음을 위하여 집이나 형제나 자매나 어머니나 아버지나 자식이나 전토를 버린 자는</div>
+        <div class="verse"><span class="verse-num">30</span> 현세에 있어 집과 형제와 자매와 어머니와 자식과 전토를 백 배나 받되 박해를 겸하여 받고 내세에 영생을 받지 못할 자가 없느니라</div>
+        <div class="verse"><span class="verse-num">31</span> 그러나 먼저 된 자로서 나중 되고 나중 된 자로서 먼저 될 자가 많으니라</div>
+        <div class="verse"><span class="verse-num">32</span> 예루살렘으로 올라가는 길에 예수께서 그들 앞에 서서 가시는데 그들이 놀라고 따르는 자들은 두려워하더라 이에 다시 열두 제자를 데리시고 자기가 당할 일을 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">33</span> 보라 우리가 예루살렘에 올라가노니 인자가 대제사장들과 서기관들에게 넘겨지매 그들이 죽이기로 결의하고 이방인들에게 넘겨 주겠고</div>
+        <div class="verse"><span class="verse-num">34</span> 그들은 능욕하며 침 뱉으며 채찍질하고 죽일 것이나 그는 삼 일 만에 살아나리라 하시니라</div>
+        <div class="verse"><span class="verse-num">35</span> 세베대의 아들 야고보와 요한이 주께 나아와 여짜오되 선생님이여 무엇이든지 우리가 구하는 바를 우리에게 하여 주시기를 원하옵나이다</div>
+        <div class="verse"><span class="verse-num">36</span> 이르시되 너희에게 무엇을 하여 주기를 원하느냐</div>
+        <div class="verse"><span class="verse-num">37</span> 여짜오되 주의 영광중에서 우리를 하나는 주의 우편에, 하나는 좌편에 앉게 하여 주옵소서</div>
+        <div class="verse"><span class="verse-num">38</span> 예수께서 이르시되 너희는 너희가 구하는 것을 알지 못하는도다 내가 마시는 잔을 너희가 마실 수 있으며 내가 받는 세례를 너희가 받을 수 있느냐</div>
+        <div class="verse"><span class="verse-num">39</span> 그들이 말하되 할 수 있나이다 예수께서 이르시되 너희는 내가 마시는 잔을 마시며 내가 받는 세례를 받으려니와</div>
+        <div class="verse"><span class="verse-num">40</span> 내 좌우편에 앉는 것은 내가 줄 것이 아니라 누구를 위하여 준비되었든지 그들이 얻을 것이니라</div>
+        <div class="verse"><span class="verse-num">41</span> 열 제자가 듣고 야고보와 요한에 대하여 화를 내거늘</div>
+        <div class="verse"><span class="verse-num">42</span> 예수께서 불러다가 이르시되 이방인의 집권자들이 그들을 임의로 주관하고 그 고관들이 그들에게 권세를 부리는 줄을 너희가 알거니와</div>
+        <div class="verse"><span class="verse-num">43</span> 너희 중에는 그렇지 않을지니 너희 중에 누구든지 크고자 하는 자는 너희를 섬기는 자가 되고</div>
+        <div class="verse"><span class="verse-num">44</span> 너희 중에 누구든지 으뜸이 되고자 하는 자는 모든 사람의 종이 되어야 하리라</div>
+        <div class="verse"><span class="verse-num">45</span> 인자가 온 것은 섬김을 받으려 함이 아니라 도리어 섬기려 하고 자기 목숨을 많은 사람의 대속물로 주려 함이니라</div>
+        <div class="verse"><span class="verse-num">46</span> 그들이 여리고에 이르렀더니 예수께서 제자들과 허다한 무리와 함께 여리고에서 나가실 때에 디매오의 아들인 맹인 거지 바디매오가 길 가에 앉았다가</div>
+        <div class="verse"><span class="verse-num">47</span> 나사렛 예수시란 말을 듣고 소리 질러 이르되 다윗의 자손 예수여 나를 불쌍히 여기소서 하거늘</div>
+        <div class="verse"><span class="verse-num">48</span> 많은 사람이 꾸짖어 잠잠하라 하되 그가 더욱 크게 소리 질러 이르되 다윗의 자손이여 나를 불쌍히 여기소서 하는지라</div>
+        <div class="verse"><span class="verse-num">49</span> 예수께서 머물러 서서 그를 부르라 하시니 그들이 그 맹인을 부르며 이르되 안심하고 일어나라 그가 너를 부르신다 하매</div>
+        <div class="verse"><span class="verse-num">50</span> 맹인이 겉옷을 내버리고 뛰어 일어나 예수께 나아오거늘</div>
+        <div class="verse"><span class="verse-num">51</span> 예수께서 말씀하여 이르시되 네게 무엇을 하여 주기를 원하느냐 맹인이 이르되 선생님이여 보기를 원하나이다</div>
+        <div class="verse"><span class="verse-num">52</span> 예수께서 이르시되 가라 네 믿음이 너를 구원하였느니라 하시니 그가 곧 보게 되어 예수를 길에서 따르니라</div>
+        </div>
+        <p class="amen-text">
+            이 말씀은 살아계신 하나님의 말씀입니다. 아멘
+        </p>
+    </div>
+
+    <div class="confession-box lords-prayer-box">
+        <div class="confession-title">주기도문</div>
+        하늘에 계신 우리 아버지,<br>
+        아버지의 이름을 거룩하게 하시며 아버지의 나라가 오게 하시며,<br>
+        아버지의 뜻이 하늘에서와 같이 땅에서도 이루어지게 하소서.<br>
+        오늘 우리에게 일용할 양식을 주시고,<br>
+        우리가 우리에게 잘못한 사람을 용서하여 준 것같이 우리 죄를 용서하여 주시고,<br>
+        우리를 시험에 빠지지 않게 하시고 악에서 구하소서.<br>
+        나라와 권능과 영광이 영원히 아버지의 것입니다. 아멘.
+    </div>
+
+    <div class="closing-words">
+        모든 성경은 유익합니다.<br>
+        모든 성경을 모든 가정에서<br>
+        성경 말씀을 읽고 듣게 되면 성경말씀은 마음판에 새겨져 삶이 말씀을 증거할 것입니다.<br>
+        <span class="closing-highlight">성경 한 권이면 충분합니다.</span>
+    </div>
+
+    <div class="footer">
+        &copy; 예수님을 읽다, 예수님을 살다 · 정재학 목사
+    </div>
+
+</div>
+
+    <div class="nav-row"><a href="G196M0105.html">◀ 이전</a><a href="G198M1116.html">다음 ▶</a></div>
+
+
+</div>
+<a class="home-btn" href="index.html">☰ 목록</a>
+<div class="font-ctrl" aria-label="글자 크기">
+    <button type="button" onclick="fontStep(-1)" aria-label="글자 작게">가<small>−</small></button>
+    <span id="fontLv">100%</span>
+    <button type="button" onclick="fontStep(1)" aria-label="글자 크게">가<small>+</small></button>
+</div>
+<script>
+// 글자 크기: 이 기기에 저장되어 다음에 열어도 유지됩니다
+(function(){
+  var LV=[0.85,1,1.15,1.3,1.5], KEY='rj-font', c=document.querySelector('.container');
+  var i=parseInt(localStorage.getItem(KEY)||'1',10); if(!(i>=0&&i<LV.length)) i=1;
+  function apply(){ c.style.zoom=LV[i]; document.getElementById('fontLv').textContent=Math.round(LV[i]*100)+'%'; }
+  window.fontStep=function(d){ i=Math.max(0,Math.min(LV.length-1,i+d)); localStorage.setItem(KEY,i); apply(); };
+  apply();
+})();
+</script>
+
+<script>
+// 성경 듣기: 임시로 기기의 음성 읽기 기능을 사용합니다 (추후 리딩지저스 앱 음성으로 교체 예정)
+function listen(btn, id){
+  const s = window.speechSynthesis;
+  if(!s){ alert('이 기기에서는 음성 읽기를 지원하지 않습니다.'); return; }
+  const wasOn = btn.classList.contains('on');
+  s.cancel(); document.querySelectorAll('.listen-btn.on').forEach(b=>{b.classList.remove('on'); b.textContent='🔊 듣기';});
+  if(wasOn) return;
+  const el = document.getElementById(id);
+  const text = [...el.querySelectorAll('.verse')].map(v=>v.textContent.replace(/^\s*[\d\-]+\s*/,'')).join(' ');
+  const u = new SpeechSynthesisUtterance(text); u.lang='ko-KR'; u.rate=0.95;
+  u.onend = ()=>{btn.classList.remove('on'); btn.textContent='🔊 듣기';};
+  btn.classList.add('on'); btn.textContent='⏹ 멈춤'; s.speak(u);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>예수님을 읽다, 예수님을 살다 · Reading Jesus 089 · 에스더 1~5장</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+            font-size: 20px; 
+            line-height: 1.9;
+            color: #222222;
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* --- 1. 상단 타이틀 섹션 --- */
+        .header-section {
+            text-align: center;
+            background-color: #1a365d;
+            color: #ffffff;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(26, 54, 93, 0.2);
+        }
+        .header-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 15px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 15px;
+        }
+        .header-section .sub-title {
+            font-size: 22px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin: 8px 0;
+        }
+
+        /* --- 공통 박스 디자인 --- */
+        .confession-box {
+            background-color: #fef8ec;
+            border: 2px solid #f6e0b5;
+            border-left: 8px solid #d69e2e;
+            padding: 20px 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .confession-title {
+            font-weight: 800;
+            color: #975a16;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-decoration: underline;
+            text-underline-position: under;
+        }
+        
+        .lords-prayer-box {
+            background-color: #ebf8ff;
+            border: 2px solid #bee3f8;
+            border-left: 8px solid #3182ce;
+        }
+        .lords-prayer-box .confession-title {
+            color: #2b6cb0;
+        }
+
+        /* --- 2. 찬송가 섹션 --- */
+        .hymn-section {
+            text-align: center;
+            margin: 50px 0;
+            background-color: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .hymn-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .hymn-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 3. 5가지 포인트 섹션 --- */
+        .points-wrapper {
+            background-color: #f0fdf4;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            border: 1px solid #bbf7d0;
+        }
+        .points-main-title {
+            color: #166534;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #86efac;
+            padding-bottom: 15px;
+        }
+        
+        .point-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 6px solid #22c55e;
+            font-size: 20px;
+        }
+        .point-title {
+            display: block;
+            font-weight: 800;
+            color: #15803d;
+            font-size: 22px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0fdf4;
+        }
+        .quote {
+            background-color: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 10px 15px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* --- 도입 문구 --- */
+        .intro-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #2b6cb0;
+            margin: 50px 0;
+            background-color: #ebf8ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* --- 4. 성경 본문 섹션 --- */
+        .bible-section {
+            margin-top: 60px;
+        }
+        .bible-main-title {
+            color: #2c5282;
+            font-size: 28px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chapter-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #c53030;
+            margin: 50px 0 20px 0;
+            background-color: #fff5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 6px solid #c53030;
+        }
+        .verse {
+            margin-bottom: 12px;
+            font-size: 22px; 
+            text-align: justify;
+        }
+        .verse-num {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-weight: bold;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .amen-text {
+            text-align: right;
+            font-weight: 800;
+            font-size: 24px;
+            color: #e53e3e;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #e2e8f0;
+        }
+
+        /* --- 5. 마무리 및 푸터 --- */
+        .closing-words {
+            text-align: center;
+            margin: 60px 0 40px 0;
+            padding: 40px 30px;
+            background-color: #2d3748;
+            color: #f7fafc;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .closing-highlight {
+            color: #ecc94b;
+            font-size: 26px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #718096;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; }
+            .header-section h1 { font-size: 24px; }
+            .header-section .sub-title { font-size: 18px; }
+            .points-main-title { font-size: 22px; }
+            .point-title { font-size: 20px; }
+            .verse { font-size: 20px; }
+        }
+    
+        .header-section .series { font-size: 18px; color: #fbd38d; letter-spacing: 2px; font-weight: 700; margin: 0 0 6px 0; }
+        .hymn-pick { text-align:left; background:#fff; border:1px dashed #a0aec0; border-radius:10px; padding:15px 20px; margin:15px auto 0; max-width:560px; font-size:18px; }
+        .hymn-pick b { color:#2b6cb0; }
+        .hymn-placeholder { margin:15px auto 0; max-width:560px; height:180px; border:2px dashed #cbd5e0; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#a0aec0; font-size:18px; background:#fff; }
+        .help-box { background:#fffaf0; border:2px solid #fbd38d; border-left:8px solid #dd6b20; border-radius:12px; padding:25px 25px; margin:40px 0; }
+        .help-title { font-size:24px; font-weight:800; color:#c05621; margin-bottom:15px; }
+        .help-box p { margin:0 0 16px 0; font-size:21px; text-align:justify; }
+        .help-box p { line-height:1.9; text-align:left; word-break:keep-all; }
+        .help-box .hl { font-weight:800; color:#1a202c; background:linear-gradient(transparent 58%, #fde68a 58%); padding:0 2px; }
+        .help-box .hl-key { font-weight:800; color:#c53030; background:linear-gradient(transparent 58%, #fed7d7 58%); padding:0 2px; }
+        .read-tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+        .rt { font-size:17px; padding:5px 12px; border-radius:20px; background:#fff; border:1px solid #fbd38d; color:#4a5568; }
+        .rt b { margin-right:4px; }
+        .rt.basic b { color:#2b6cb0; }
+        .rt.core { background:#fff5f5; border-color:#feb2b2; }
+        .rt.core b { color:#c53030; }
+        .help-theme { font-size:23px; font-weight:800; color:#1a202c; margin:4px 0 14px; padding-left:12px; border-left:5px solid #dd6b20; line-height:1.5; }
+        .src-note { font-size:15px; color:#718096; text-align:right; margin-top:5px; }
+        .listen-btn { display:inline-block; margin-left:10px; padding:2px 14px; font-size:16px; border-radius:20px; border:1px solid #3182ce; background:#ebf8ff; color:#2b6cb0; cursor:pointer; vertical-align:middle; }
+        .listen-btn.on { background:#3182ce; color:#fff; }
+        .nav-row { display:flex; justify-content:space-between; gap:10px; margin:30px 0 10px; flex-wrap:wrap; }
+        .nav-row a { flex:1; text-align:center; padding:12px; border-radius:10px; background:#edf2f7; color:#1a365d; text-decoration:none; font-weight:700; font-size:18px; }
+        .home-btn { position:fixed; right:16px; bottom:18px; z-index:50; background:#1a365d; color:#fff; text-decoration:none; font-weight:800; font-size:18px; padding:12px 20px; border-radius:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+        .font-ctrl { position:fixed; left:16px; bottom:18px; z-index:50; display:flex; align-items:center; gap:4px; background:#fff; border:1px solid #cbd5e0; border-radius:30px; padding:4px; box-shadow:0 4px 12px rgba(0,0,0,0.18); font-family:inherit; }
+        .font-ctrl button { border:none; background:#edf2f7; color:#1a365d; font-weight:800; font-size:18px; width:48px; height:40px; border-radius:22px; cursor:pointer; font-family:inherit; }
+        .font-ctrl button small { font-size:14px; margin-left:1px; }
+        .font-ctrl span { font-size:13px; color:#4a5568; min-width:40px; text-align:center; }
+        .home-btn:hover { background:#2b6cb0; }
+        body { padding-bottom:70px; }
+        .slides { display:grid; grid-template-columns:1fr; gap:18px; }
+        .slide { border-radius:10px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.12); background:#fff; position:relative; cursor:zoom-in; }
+        .slide img { width:100%; display:block; }
+        .slide .no { position:absolute; top:8px; right:10px; background:rgba(26,54,93,0.85); color:#fff; font-size:14px; padding:2px 10px; border-radius:12px; }
+        .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:99; align-items:center; justify-content:center; flex-direction:column; }
+        .lightbox.show { display:flex; }
+        .lightbox img { max-width:100vw; max-height:85vh; }
+        .lightbox .bar { color:#fff; margin-top:12px; font-size:18px; display:flex; gap:20px; align-items:center; }
+        .lightbox button { font-size:20px; padding:8px 18px; border-radius:8px; border:none; background:#e2e8f0; cursor:pointer; }
+        .sheet-head { background:#ea580c; color:#fff; font-weight:800; font-size:22px; padding:8px 15px; border-radius:6px; margin:35px 0 15px; }
+        .sheet-item { font-size:21px; margin:0 0 18px 0; line-height:2.1; }
+        .blank { display:inline-block; min-width:90px; border-bottom:2px solid #1a365d; text-align:center; color:transparent; cursor:pointer; padding:0 6px; border-radius:4px; background:#f7fafc; }
+        .blank.open { color:#c53030; font-weight:800; background:#fff5f5; }
+        .think { background:#ebf8ff; border-left:8px solid #2b6cb0; border-radius:10px; padding:18px 20px; color:#1e40af; font-weight:700; font-size:21px; margin:25px 0; }
+        .think .t { color:#c53030; font-size:22px; margin-bottom:8px; }
+        .memo { width:100%; box-sizing:border-box; min-height:90px; font-size:18px; padding:10px; border:1px solid #cbd5e0; border-radius:8px; font-family:inherit; margin:6px 0 4px; }
+        .memo-note { font-size:14px; color:#a0aec0; }
+        .week-card { border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin:20px 0; }
+        .week-card h3 { margin:0 0 12px; color:#1a365d; font-size:22px; }
+        .week-card a { display:block; padding:10px 14px; margin:6px 0; border-radius:8px; background:#f7fafc; color:#2d3748; text-decoration:none; font-size:19px; }
+        .week-card a.rj { background:#ebf8ff; font-weight:700; }
+        .week-card a.lj { background:#fff7ed; font-weight:700; }
+        .intro-card { background:#f7fafc; }
+        .intro-head { font-size:20px; font-weight:800; color:#1a365d; margin-bottom:10px; word-break:keep-all; line-height:1.5; }
+        .week-card summary { font-size:21px; font-weight:800; color:#1a365d; cursor:pointer; padding:4px 0; }
+        .week-card[open] summary { margin-bottom:10px; }
+        .week-card a.off { color:#a0aec0; font-weight:400; }
+        .week-card a.off small { font-size:14px; }
+        .week-card a.vid { background:#fff5f5; color:#9b2c2c; font-weight:700; border:1px solid #fed7d7; }
+        .vid-ic { display:inline-block; background:#e53e3e; color:#fff; border-radius:6px; font-size:13px; padding:1px 7px; margin-right:4px; vertical-align:middle; }
+
+        /* ===== 화면 크기 자동 맞춤 (휴대폰 · 태블릿 · PC) ===== */
+        html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+        img { max-width:100%; height:auto; }
+        .verse, .help-box p, .sheet-item, .closing-words, .intro-text, .help-title, .help-theme, .hymn-pick, .think { word-break:keep-all; overflow-wrap:break-word; }
+        .verse { text-align:left; padding-left:44px; text-indent:-44px; }
+        .verse-num { text-indent:0; }
+        /* 휴대폰 (세로) */
+        @media (max-width: 600px) {
+            body { padding:0; font-size:18px; }
+            .container { border-radius:0; box-shadow:none; padding:18px 14px 30px; }
+            .header-section { padding:26px 14px; border-radius:12px; }
+            .header-section h1 { font-size:23px; }
+            .chapter-title { font-size:22px; }
+            .verse { font-size:19px; line-height:1.85; }
+            .help-box { padding:18px 16px; margin:28px 0; border-left-width:6px; }
+            .help-title { font-size:21px; }
+            .help-box p { font-size:19px; }
+            .sheet-item, .think { font-size:19px; }
+            .sheet-head { font-size:20px; }
+            .home-btn { font-size:16px; padding:10px 16px; right:12px; bottom:14px; }
+        }
+        /* 작은 휴대폰 */
+        @media (max-width: 360px) {
+            .verse, .help-box p, .sheet-item { font-size:18px; }
+            .header-section h1 { font-size:21px; }
+        }
+        /* 태블릿 (갤럭시탭 · 아이패드) */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body { padding:20px 16px; }
+            .container { max-width:none; padding:36px 40px; }
+            .verse { font-size:23px; line-height:1.95; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+        /* PC · 태블릿 가로 */
+        @media (min-width: 1025px) {
+            .container { max-width:960px; padding:44px 56px; }
+            .verse { font-size:23px; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <p class="series">READING JESUS 089</p>
+        <h1>예수님을 읽다, 예수님을 살다</h1>
+        <p class="sub-title">찬송가 369장 죄짐 맡은 우리 구주</p>
+        <p class="sub-title">에스더 1~5장</p>
+    </div>
+
+    <div class="confession-box">
+        <div class="confession-title">사도신경</div>
+        나는 전능하신 아버지 하나님, 천지의 창조주를 믿습니다.<br>
+        나는 그의 유일하신 아들, 우리 주 예수 그리스도를 믿습니다.<br>
+        그는 성령으로 잉태되어 동정녀 마리아에게서 나시고,<br>
+        본디오 빌라도에게 고난을 받아 십자가에 못 박혀 죽으시고,<br>
+        장사된 지 사흘만에 죽은 자 가운데서 다시 살아나셨으며,<br>
+        하늘에 오르시어 전능하신 아버지 하나님 우편에 앉아 계시다가,<br>
+        거기로 부터 살아있는 자와 죽은 자를 심판하러 오십니다.<br>
+        나는 성령을 믿으며, 거룩한 공교회와 성도의 교제와<br>
+        죄를 용서 받는 것과 몸의 부활과 영생을 믿습니다. 아멘.
+    </div>
+
+    <div class="hymn-section">
+        <div class="hymn-title">찬송가 369장 죄짐 맡은 우리 구주</div>
+        <img class="hymn-image" src="img/hymn/369.jpg" alt="찬송가 369장 악보" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.outerHTML='<div class=&quot;hymn-placeholder&quot;>🎼 악보 이미지 자리</div>'}">
+        <img class="hymn-image" src="img/hymn/369-2.jpg" alt="찬송가 369장 악보 2" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+        <img class="hymn-image" src="img/hymn/369-3.jpg" alt="찬송가 369장 악보 3" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+    </div>
+
+    <div class="help-box">
+        <div class="help-title">오늘의 말씀, 에스더 1~5장을 읽기에 도움을 주는 말씀</div>
+        <div class="read-tags"><span class="rt basic"><b>기본읽기</b> 에스더 1~5장</span><span class="rt core"><b>핵심읽기</b> 에스더 4장</span></div>
+        <div class="help-theme">이 때를 위함이 아닌지 누가 알겠느냐</div>
+
+        <p>에스더서에는 <strong class="hl">하나님의 이름이 한 번도 나오지 않습니다.</strong> 그러나 모든 장면 뒤에서 하나님은 조용히 일하고 계십니다. 바사 왕 아하수에로가 왕후 와스디를 폐위하고, 유다인 고아 <strong class="hl">에스더</strong>가 새 왕후가 됩니다. <strong class="hl-key">왕이 그의 머리에 관을 씌우고 와스디를 대신하여 왕후로 삼은 후에</strong></p>
+        <p>에스더의 사촌 <strong class="hl">모르드개</strong>는 왕을 해치려는 음모를 알려 왕을 살리지만 아무 상도 받지 못합니다. 한편 권력자 <strong class="hl">하만</strong>은 자기에게 절하지 않는 모르드개에게 분노하여 <strong class="hl-key">모르드개의 민족을 다 멸하고자 하더라</strong></p>
+        <p>조서가 내려지자 <strong class="hl-key">유다인이 크게 애통하여 금식하며 울며 부르짖고</strong> 모르드개는 에스더에게 말합니다. <strong class="hl-key">네가 왕후의 자리를 얻은 것이 이 때를 위함이 아닌지 누가 알겠느냐</strong> 우리의 자리도 <strong class="hl">하나님이 맡기신 사명의 자리</strong>입니다.</p>
+        <p>에스더는 결단합니다. <strong class="hl-key">밤낮 삼 일을 먹지도 말고 마시지도 마소서</strong> <strong class="hl-key">규례를 어기고 왕에게 나아가리니 죽으면 죽으리이다</strong> 왕은 <strong class="hl-key">손에 잡았던 금 규를 그에게 내미니</strong> 자기 백성을 위해 목숨을 걸고 나아간 에스더는, 우리를 위해 <strong class="hl">자기 생명을 내어 주신 예수 그리스도</strong>를 바라보게 합니다.</p>
+    </div>
+
+    <div class="bible-section">
+        <h2 class="bible-main-title">📖 성경 본문 읽기</h2>
+        <div class="chapter-title">에스더 1장 (1~22절)<button class="listen-btn" onclick="listen(this,'ch1')">🔊 듣기</button></div>
+        <div id="ch1">
+        <div class="verse"><span class="verse-num">1</span> 이 일은 아하수에로 왕 때에 있었던 일이니 아하수에로는 인도로부터 구스까지 백이십칠 지방을 다스리는 왕이라</div>
+        <div class="verse"><span class="verse-num">2</span> 당시에 아하수에로 왕이 수산 궁에서 즉위하고</div>
+        <div class="verse"><span class="verse-num">3</span> 왕위에 있은 지 제삼년에 그의 모든 지방관과 신하들을 위하여 잔치를 베푸니 바사와 메대의 장수와 각 지방의 귀족과 지방관들이 다 왕 앞에 있는지라</div>
+        <div class="verse"><span class="verse-num">4</span> 왕이 여러 날 곧 백팔십 일 동안에 그의 영화로운 나라의 부함과 위엄의 혁혁함을 나타내니라</div>
+        <div class="verse"><span class="verse-num">5</span> 이 날이 지나매 왕이 또 도성 수산에 있는 귀천간의 백성을 위하여 왕궁 후원 뜰에서 칠 일 동안 잔치를 베풀새</div>
+        <div class="verse"><span class="verse-num">6</span> 백색, 녹색, 청색 휘장을 자색 가는 베 줄로 대리석 기둥 은고리에 매고 금과 은으로 만든 걸상을 화반석, 백석, 운모석, 흑석을 깐 땅에 진설하고</div>
+        <div class="verse"><span class="verse-num">7</span> 금 잔으로 마시게 하니 잔의 모양이 각기 다르고 왕이 풍부하였으므로 어주가 한이 없으며</div>
+        <div class="verse"><span class="verse-num">8</span> 마시는 것도 법도가 있어 사람으로 억지로 하지 않게 하니 이는 왕이 모든 궁내 관리에게 명령하여 각 사람이 마음대로 하게 함이더라</div>
+        <div class="verse"><span class="verse-num">9</span> 왕후 와스디도 아하수에로 왕궁에서 여인들을 위하여 잔치를 베푸니라</div>
+        <div class="verse"><span class="verse-num">10</span> 제칠일에 왕이 주흥이 일어나서 어전 내시 므후만과 비스다와 하르보나와 빅다와 아박다와 세달과 가르가스 일곱 사람을 명령하여</div>
+        <div class="verse"><span class="verse-num">11</span> 왕후 와스디를 청하여 왕후의 관을 정제하고 왕 앞으로 나아오게 하여 그의 아리따움을 뭇 백성과 지방관들에게 보이게 하라 하니 이는 왕후의 용모가 보기에 좋음이라</div>
+        <div class="verse"><span class="verse-num">12</span> 그러나 왕후 와스디는 내시가 전하는 왕명을 따르기를 싫어하니 왕이 진노하여 마음속이 불 붙는 듯하더라</div>
+        <div class="verse"><span class="verse-num">13</span> 왕이 사례를 아는 현자들에게 묻되 (왕이 규례와 법률을 아는 자에게 묻는 전례가 있는데</div>
+        <div class="verse"><span class="verse-num">14</span> 그 때에 왕에게 가까이 하여 왕의 기색을 살피며 나라 첫 자리에 앉은 자는 바사와 메대의 일곱 지방관 곧 가르스나와 세달과 아드마다와 다시스와 메레스와 마르스나와 므무간이라)</div>
+        <div class="verse"><span class="verse-num">15</span> 왕후 와스디가 내시가 전하는 아하수에로 왕의 명령을 따르지 아니하니 규례대로 하면 어떻게 처치할까</div>
+        <div class="verse"><span class="verse-num">16</span> 므무간이 왕과 지방관 앞에서 대답하여 이르되 왕후 와스디가 왕에게만 잘못했을 뿐 아니라 아하수에로 왕의 각 지방의 관리들과 뭇 백성에게도 잘못하였나이다</div>
+        <div class="verse"><span class="verse-num">17</span> 아하수에로 왕이 명령하여 왕후 와스디를 청하여도 오지 아니하였다 하는 왕후의 행위의 소문이 모든 여인들에게 전파되면 그들도 그들의 남편을 멸시할 것인즉</div>
+        <div class="verse"><span class="verse-num">18</span> 오늘이라도 바사와 메대의 귀부인들이 왕후의 행위를 듣고 왕의 모든 지방관들에게 그렇게 말하리니 멸시와 분노가 많이 일어나리이다</div>
+        <div class="verse"><span class="verse-num">19</span> 왕이 만일 좋게 여기실진대 와스디가 다시는 왕 앞에 오지 못하게 하는 조서를 내리되 바사와 메대의 법률에 기록하여 변개함이 없게 하고 그 왕후의 자리를 그보다 나은 사람에게 주소서</div>
+        <div class="verse"><span class="verse-num">20</span> 왕의 조서가 이 광대한 전국에 반포되면 귀천을 막론하고 모든 여인들이 그들의 남편을 존경하리이다 하니라</div>
+        <div class="verse"><span class="verse-num">21</span> 왕과 지방관들이 그 말을 옳게 여긴지라 왕이 므무간의 말대로 행하여</div>
+        <div class="verse"><span class="verse-num">22</span> 각 지방 각 백성의 문자와 언어로 모든 지방에 조서를 내려 이르기를 남편이 자기의 집을 주관하게 하고 자기 민족의 언어로 말하게 하라 하였더라</div>
+        </div>
+        <div class="chapter-title">에스더 2장 (1~23절)<button class="listen-btn" onclick="listen(this,'ch2')">🔊 듣기</button></div>
+        <div id="ch2">
+        <div class="verse"><span class="verse-num">1</span> 그 후에 아하수에로 왕의 노가 그치매 와스디와 그가 행한 일과 그에 대하여 내린 조서를 생각하거늘</div>
+        <div class="verse"><span class="verse-num">2</span> 왕의 측근 신하들이 아뢰되 왕은 왕을 위하여 아리따운 처녀들을 구하게 하시되</div>
+        <div class="verse"><span class="verse-num">3</span> 전국 각 지방에 관리를 명령하여 아리따운 처녀를 다 도성 수산으로 모아 후궁으로 들여 궁녀를 주관하는 내시 헤개의 손에 맡겨 그 몸을 정결하게 하는 물품을 주게 하시고</div>
+        <div class="verse"><span class="verse-num">4</span> 왕의 눈에 아름다운 처녀를 와스디 대신 왕후로 삼으소서 하니 왕이 그 말을 좋게 여겨 그대로 행하니라</div>
+        <div class="verse"><span class="verse-num">5</span> 도성 수산에 한 유다인이 있으니 이름은 모르드개라 그는 베냐민 자손이니 기스의 증손이요 시므이의 손자요 야일의 아들이라</div>
+        <div class="verse"><span class="verse-num">6</span> 전에 바벨론 왕 느부갓네살이 예루살렘에서 유다 왕 여고냐와 백성을 사로잡아 갈 때에 모르드개도 함께 사로잡혔더라</div>
+        <div class="verse"><span class="verse-num">7</span> 그의 삼촌의 딸 하닷사 곧 에스더는 부모가 없었으나 용모가 곱고 아리따운 처녀라 그의 부모가 죽은 후에 모르드개가 자기 딸 같이 양육하더라</div>
+        <div class="verse"><span class="verse-num">8</span> 왕의 조서와 명령이 반포되매 처녀들이 도성 수산에 많이 모여 헤개의 수하에 나아갈 때에 에스더도 왕궁으로 이끌려 가서 궁녀를 주관하는 헤개의 수하에 속하니</div>
+        <div class="verse"><span class="verse-num">9</span> 헤개가 이 처녀를 좋게 보고 은혜를 베풀어 몸을 정결하게 할 물품과 일용품을 곧 주며 또 왕궁에서 으레 주는 일곱 궁녀를 주고 에스더와 그 궁녀들을 후궁 아름다운 처소로 옮기더라</div>
+        <div class="verse"><span class="verse-num">10</span> 에스더가 자기의 민족과 종족을 말하지 아니하니 이는 모르드개가 명령하여 말하지 말라 하였음이라</div>
+        <div class="verse"><span class="verse-num">11</span> 모르드개가 날마다 후궁 뜰 앞으로 왕래하며 에스더의 안부와 어떻게 될지를 알고자 하였더라</div>
+        <div class="verse"><span class="verse-num">12</span> 처녀마다 차례대로 아하수에로 왕에게 나아가기 전에 여자에 대하여 정한 규례대로 열두 달 동안을 행하되 여섯 달은 몰약 기름을 쓰고 여섯 달은 향품과 여자에게 쓰는 다른 물품을 써서 몸을 정결하게 하는 기한을 마치며</div>
+        <div class="verse"><span class="verse-num">13</span> 처녀가 왕에게 나아갈 때에는 그가 구하는 것을 다 주어 후궁에서 왕궁으로 가지고 가게 하고</div>
+        <div class="verse"><span class="verse-num">14</span> 저녁이면 갔다가 아침에는 둘째 후궁으로 돌아와서 비빈을 주관하는 내시 사아스가스의 수하에 속하고 왕이 그를 기뻐하여 그의 이름을 부르지 아니하면 다시 왕에게 나아가지 못하더라</div>
+        <div class="verse"><span class="verse-num">15</span> 모르드개의 삼촌 아비하일의 딸 곧 모르드개가 자기의 딸 같이 양육하는 에스더가 차례대로 왕에게 나아갈 때에 궁녀를 주관하는 내시 헤개가 정한 것 외에는 다른 것을 구하지 아니하였으나 모든 보는 자에게 사랑을 받더라</div>
+        <div class="verse"><span class="verse-num">16</span> 아하수에로 왕의 제칠년 시월 곧 데벳월에 에스더가 왕궁에 인도되어 들어가서 왕 앞에 나가니</div>
+        <div class="verse"><span class="verse-num">17</span> 왕이 모든 여자보다 에스더를 더 사랑하므로 그가 모든 처녀보다 왕 앞에 더 은총을 얻은지라 왕이 그의 머리에 관을 씌우고 와스디를 대신하여 왕후로 삼은 후에</div>
+        <div class="verse"><span class="verse-num">18</span> 왕이 크게 잔치를 베푸니 이는 에스더를 위한 잔치라 모든 지방관과 신하들을 위하여 잔치를 베풀고 또 각 지방의 세금을 면제하고 왕의 이름으로 큰 상을 주니라</div>
+        <div class="verse"><span class="verse-num">19</span> 처녀들을 다시 모을 때에는 모르드개가 대궐 문에 앉았더라</div>
+        <div class="verse"><span class="verse-num">20</span> 에스더는 모르드개가 명령한 대로 그 종족과 민족을 말하지 아니하니 그가 모르드개의 명령을 양육 받을 때와 같이 따름이더라</div>
+        <div class="verse"><span class="verse-num">21</span> 모르드개가 대궐 문에 앉았을 때에 문을 지키던 왕의 내시 빅단과 데레스 두 사람이 원한을 품고 아하수에로 왕을 암살하려는 음모를 꾸미는 것을</div>
+        <div class="verse"><span class="verse-num">22</span> 모르드개가 알고 왕후 에스더에게 알리니 에스더가 모르드개의 이름으로 왕에게 아뢴지라</div>
+        <div class="verse"><span class="verse-num">23</span> 조사하여 실증을 얻었으므로 두 사람을 나무에 달고 그 일을 왕 앞에서 궁중 일기에 기록하니라</div>
+        </div>
+        <div class="chapter-title">에스더 3장 (1~15절)<button class="listen-btn" onclick="listen(this,'ch3')">🔊 듣기</button></div>
+        <div id="ch3">
+        <div class="verse"><span class="verse-num">1</span> 그 후에 아하수에로 왕이 아각 사람 함므다다의 아들 하만의 지위를 높이 올려 함께 있는 모든 대신 위에 두니</div>
+        <div class="verse"><span class="verse-num">2</span> 대궐 문에 있는 왕의 모든 신하들이 다 왕의 명령대로 하만에게 꿇어 절하되 모르드개는 꿇지도 아니하고 절하지도 아니하니</div>
+        <div class="verse"><span class="verse-num">3</span> 대궐 문에 있는 왕의 신하들이 모르드개에게 이르되 너는 어찌하여 왕의 명령을 거역하느냐 하고</div>
+        <div class="verse"><span class="verse-num">4</span> 날마다 권하되 모르드개가 듣지 아니하고 자기는 유다인임을 알렸더니 그들이 모르드개의 일이 어찌 되나 보고자 하여 하만에게 전하였더라</div>
+        <div class="verse"><span class="verse-num">5</span> 하만이 모르드개가 무릎을 꿇지도 아니하고 절하지도 아니함을 보고 매우 노하더니</div>
+        <div class="verse"><span class="verse-num">6</span> 그들이 모르드개의 민족을 하만에게 알리므로 하만이 모르드개만 죽이는 것이 부족하다고 생각하고 아하수에로의 온 나라에 있는 유다인 곧 모르드개의 민족을 다 멸하고자 하더라</div>
+        <div class="verse"><span class="verse-num">7</span> 아하수에로 왕 제십이년 첫째 달 곧 니산월에 무리가 하만 앞에서 날과 달에 대하여 부르 곧 제비를 뽑아 열두째 달 곧 아달월을 얻은지라</div>
+        <div class="verse"><span class="verse-num">8</span> 하만이 아하수에로 왕에게 아뢰되 한 민족이 왕의 나라 각 지방 백성 중에 흩어져 거하는데 그 법률이 만민의 것과 달라서 왕의 법률을 지키지 아니하오니 용납하는 것이 왕에게 무익하니이다</div>
+        <div class="verse"><span class="verse-num">9</span> 왕이 옳게 여기시거든 조서를 내려 그들을 진멸하소서 내가 은 일만 달란트를 왕의 일을 맡은 자의 손에 맡겨 왕의 금고에 드리리이다 하니</div>
+        <div class="verse"><span class="verse-num">10</span> 왕이 반지를 손에서 빼어 유다인의 대적 곧 아각 사람 함므다다의 아들 하만에게 주며</div>
+        <div class="verse"><span class="verse-num">11</span> 이르되 그 은을 네게 주고 그 백성도 그리하노니 너의 소견에 좋을 대로 행하라 하더라</div>
+        <div class="verse"><span class="verse-num">12</span> 첫째 달 십삼일에 왕의 서기관이 소집되어 하만의 명령을 따라 왕의 대신과 각 지방의 관리와 각 민족의 관원에게 아하수에로 왕의 이름으로 조서를 쓰되 곧 각 지방의 문자와 각 민족의 언어로 쓰고 왕의 반지로 인치니라</div>
+        <div class="verse"><span class="verse-num">13</span> 이에 그 조서를 역졸에게 맡겨 왕의 각 지방에 보내니 열두째 달 곧 아달월 십삼일 하루 동안에 모든 유다인을 젊은이 늙은이 어린이 여인들을 막론하고 죽이고 도륙하고 진멸하고 또 그 재산을 탈취하라 하였고</div>
+        <div class="verse"><span class="verse-num">14</span> 이 명령을 각 지방에 전하기 위하여 조서의 초본을 모든 민족에게 선포하여 그 날을 위하여 준비하게 하라 하였더라</div>
+        <div class="verse"><span class="verse-num">15</span> 역졸이 왕의 명령을 받들어 급히 나가매 그 조서가 도성 수산에도 반포되니 왕은 하만과 함께 앉아 마시되 수산 성은 어지럽더라</div>
+        </div>
+        <div class="chapter-title">에스더 4장 (1~17절)<button class="listen-btn" onclick="listen(this,'ch4')">🔊 듣기</button></div>
+        <div id="ch4">
+        <div class="verse"><span class="verse-num">1</span> 모르드개가 이 모든 일을 알고 자기의 옷을 찢고 굵은 베 옷을 입고 재를 뒤집어쓰고 성중에 나가서 대성 통곡하며</div>
+        <div class="verse"><span class="verse-num">2</span> 대궐 문 앞까지 이르렀으니 굵은 베 옷을 입은 자는 대궐 문에 들어가지 못함이라</div>
+        <div class="verse"><span class="verse-num">3</span> 왕의 명령과 조서가 각 지방에 이르매 유다인이 크게 애통하여 금식하며 울며 부르짖고 굵은 베 옷을 입고 재에 누운 자가 무수하더라</div>
+        <div class="verse"><span class="verse-num">4</span> 에스더의 시녀와 내시가 나아와 전하니 왕후가 매우 근심하여 입을 의복을 모르드개에게 보내어 그 굵은 베 옷을 벗기고자 하나 모르드개가 받지 아니하는지라</div>
+        <div class="verse"><span class="verse-num">5</span> 에스더가 왕의 어명으로 자기에게 가까이 있는 내시 하닥을 불러 명령하여 모르드개에게 가서 이것이 무슨 일이며 무엇 때문인가 알아보라 하매</div>
+        <div class="verse"><span class="verse-num">6</span> 하닥이 대궐 문 앞 성 중 광장에 있는 모르드개에게 이르니</div>
+        <div class="verse"><span class="verse-num">7</span> 모르드개가 자기가 당한 모든 일과 하만이 유다인을 멸하려고 왕의 금고에 바치기로 한 은의 정확한 액수를 하닥에게 말하고</div>
+        <div class="verse"><span class="verse-num">8</span> 또 유다인을 진멸하라고 수산 궁에서 내린 조서 초본을 하닥에게 주어 에스더에게 보여 알게 하고 또 그에게 부탁하여 왕에게 나아가서 그 앞에서 자기 민족을 위하여 간절히 구하라 하니</div>
+        <div class="verse"><span class="verse-num">9</span> 하닥이 돌아와 모르드개의 말을 에스더에게 알리매</div>
+        <div class="verse"><span class="verse-num">10</span> 에스더가 하닥에게 이르되 너는 모르드개에게 전하기를</div>
+        <div class="verse"><span class="verse-num">11</span> 왕의 신하들과 왕의 각 지방 백성이 다 알거니와 남녀를 막론하고 부름을 받지 아니하고 안뜰에 들어가서 왕에게 나가면 오직 죽이는 법이요 왕이 그 자에게 금 규를 내밀어야 살 것이라 이제 내가 부름을 입어 왕에게 나가지 못한 지가 이미 삼십 일이라 하라 하니라</div>
+        <div class="verse"><span class="verse-num">12</span> 그가 에스더의 말을 모르드개에게 전하매</div>
+        <div class="verse"><span class="verse-num">13</span> 모르드개가 그를 시켜 에스더에게 회답하되 너는 왕궁에 있으니 모든 유다인 중에 홀로 목숨을 건지리라 생각하지 말라</div>
+        <div class="verse"><span class="verse-num">14</span> 이 때에 네가 만일 잠잠하여 말이 없으면 유다인은 다른 데로 말미암아 놓임과 구원을 얻으려니와 너와 네 아버지 집은 멸망하리라 네가 왕후의 자리를 얻은 것이 이 때를 위함이 아닌지 누가 알겠느냐 하니</div>
+        <div class="verse"><span class="verse-num">15</span> 에스더가 모르드개에게 회답하여 이르되</div>
+        <div class="verse"><span class="verse-num">16</span> 당신은 가서 수산에 있는 유다인을 다 모으고 나를 위하여 금식하되 밤낮 삼 일을 먹지도 말고 마시지도 마소서 나도 나의 시녀와 더불어 이렇게 금식한 후에 규례를 어기고 왕에게 나아가리니 죽으면 죽으리이다 하니라</div>
+        <div class="verse"><span class="verse-num">17</span> 모르드개가 가서 에스더가 명령한 대로 다 행하니라</div>
+        </div>
+        <div class="chapter-title">에스더 5장 (1~14절)<button class="listen-btn" onclick="listen(this,'ch5')">🔊 듣기</button></div>
+        <div id="ch5">
+        <div class="verse"><span class="verse-num">1</span> 제삼일에 에스더가 왕후의 예복을 입고 왕궁 안 뜰 곧 어전 맞은편에 서니 왕이 어전에서 전 문을 대하여 왕좌에 앉았다가</div>
+        <div class="verse"><span class="verse-num">2</span> 왕후 에스더가 뜰에 선 것을 본즉 매우 사랑스러우므로 손에 잡았던 금 규를 그에게 내미니 에스더가 가까이 가서 금 규 끝을 만진지라</div>
+        <div class="verse"><span class="verse-num">3</span> 왕이 이르되 왕후 에스더여 그대의 소원이 무엇이며 요구가 무엇이냐 나라의 절반이라도 그대에게 주겠노라 하니</div>
+        <div class="verse"><span class="verse-num">4</span> 에스더가 이르되 오늘 내가 왕을 위하여 잔치를 베풀었사오니 왕이 좋게 여기시거든 하만과 함께 오소서 하니</div>
+        <div class="verse"><span class="verse-num">5</span> 왕이 이르되 에스더가 말한 대로 하도록 하만을 급히 부르라 하고 이에 왕이 하만과 함께 에스더가 베푼 잔치에 가니라</div>
+        <div class="verse"><span class="verse-num">6</span> 잔치의 술을 마실 때에 왕이 에스더에게 이르되 그대의 소청이 무엇이뇨 곧 허락하겠노라 그대의 요구가 무엇이뇨 나라의 절반이라 할지라도 시행하겠노라 하니</div>
+        <div class="verse"><span class="verse-num">7</span> 에스더가 대답하여 이르되 나의 소청, 나의 요구가 이러하니이다</div>
+        <div class="verse"><span class="verse-num">8</span> 내가 만일 왕의 목전에서 은혜를 입었고 왕이 내 소청을 허락하시며 내 요구를 시행하시기를 좋게 여기시면 내가 왕과 하만을 위하여 베푸는 잔치에 또 오소서 내일은 왕의 말씀대로 하리이다 하니라</div>
+        <div class="verse"><span class="verse-num">9</span> 그 날 하만이 마음이 기뻐 즐거이 나오더니 모르드개가 대궐 문에 있어 일어나지도 아니하고 몸을 움직이지도 아니하는 것을 보고 매우 노하나</div>
+        <div class="verse"><span class="verse-num">10</span> 참고 집에 돌아와서 사람을 보내어 그의 친구들과 그의 아내 세레스를 청하여</div>
+        <div class="verse"><span class="verse-num">11</span> 자기의 큰 영광과 자녀가 많은 것과 왕이 자기를 들어 왕의 모든 지방관이나 신하들보다 높인 것을 다 말하고</div>
+        <div class="verse"><span class="verse-num">12</span> 또 하만이 이르되 왕후 에스더가 그 베푼 잔치에 왕과 함께 오기를 허락 받은 자는 나밖에 없었고 내일도 왕과 함께 청함을 받았느니라</div>
+        <div class="verse"><span class="verse-num">13</span> 그러나 유다 사람 모르드개가 대궐 문에 앉은 것을 보는 동안에는 이 모든 일이 만족하지 아니하도다 하니</div>
+        <div class="verse"><span class="verse-num">14</span> 그의 아내 세레스와 모든 친구들이 이르되 높이가 오십 규빗 되는 나무를 세우고 내일 왕에게 모르드개를 그 나무에 매달기를 구하고 왕과 함께 즐거이 잔치에 가소서 하니 하만이 그 말을 좋게 여기고 명령하여 나무를 세우니라</div>
+        </div>
+        <p class="amen-text">
+            이 말씀은 살아계신 하나님의 말씀입니다. 아멘
+        </p>
+    </div>
+
+    <div class="confession-box lords-prayer-box">
+        <div class="confession-title">주기도문</div>
+        하늘에 계신 우리 아버지,<br>
+        아버지의 이름을 거룩하게 하시며 아버지의 나라가 오게 하시며,<br>
+        아버지의 뜻이 하늘에서와 같이 땅에서도 이루어지게 하소서.<br>
+        오늘 우리에게 일용할 양식을 주시고,<br>
+        우리가 우리에게 잘못한 사람을 용서하여 준 것같이 우리 죄를 용서하여 주시고,<br>
+        우리를 시험에 빠지지 않게 하시고 악에서 구하소서.<br>
+        나라와 권능과 영광이 영원히 아버지의 것입니다. 아멘.
+    </div>
+
+    <div class="closing-words">
+        모든 성경은 유익합니다.<br>
+        모든 성경을 모든 가정에서<br>
+        성경 말씀을 읽고 듣게 되면 성경말씀은 마음판에 새겨져 삶이 말씀을 증거할 것입니다.<br>
+        <span class="closing-highlight">성경 한 권이면 충분합니다.</span>
+    </div>
+
+    <div class="footer">
+        &copy; 예수님을 읽다, 예수님을 살다 · 정재학 목사
+    </div>
+
+</div>
+
+    <div class="nav-row"><a href="G088N0713.html">◀ 이전</a><a href="G090E0610.html">다음 ▶</a></div>
+
+
+</div>
+<a class="home-btn" href="index.html">☰ 목록</a>
+<div class="font-ctrl" aria-label="글자 크기">
+    <button type="button" onclick="fontStep(-1)" aria-label="글자 작게">가<small>−</small></button>
+    <span id="fontLv">100%</span>
+    <button type="button" onclick="fontStep(1)" aria-label="글자 크게">가<small>+</small></button>
+</div>
+<script>
+// 글자 크기: 이 기기에 저장되어 다음에 열어도 유지됩니다
+(function(){
+  var LV=[0.85,1,1.15,1.3,1.5], KEY='rj-font', c=document.querySelector('.container');
+  var i=parseInt(localStorage.getItem(KEY)||'1',10); if(!(i>=0&&i<LV.length)) i=1;
+  function apply(){ c.style.zoom=LV[i]; document.getElementById('fontLv').textContent=Math.round(LV[i]*100)+'%'; }
+  window.fontStep=function(d){ i=Math.max(0,Math.min(LV.length-1,i+d)); localStorage.setItem(KEY,i); apply(); };
+  apply();
+})();
+</script>
+
+<script>
+// 성경 듣기: 임시로 기기의 음성 읽기 기능을 사용합니다 (추후 리딩지저스 앱 음성으로 교체 예정)
+function listen(btn, id){
+  const s = window.speechSynthesis;
+  if(!s){ alert('이 기기에서는 음성 읽기를 지원하지 않습니다.'); return; }
+  const wasOn = btn.classList.contains('on');
+  s.cancel(); document.querySelectorAll('.listen-btn.on').forEach(b=>{b.classList.remove('on'); b.textContent='🔊 듣기';});
+  if(wasOn) return;
+  const el = document.getElementById(id);
+  const text = [...el.querySelectorAll('.verse')].map(v=>v.textContent.replace(/^\s*[\d\-]+\s*/,'')).join(' ');
+  const u = new SpeechSynthesisUtterance(text); u.lang='ko-KR'; u.rate=0.95;
+  u.onend = ()=>{btn.classList.remove('on'); btn.textContent='🔊 듣기';};
+  btn.classList.add('on'); btn.textContent='⏹ 멈춤'; s.speak(u);
+}
+</script>
+</body>
+</html>

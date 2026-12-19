@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>예수님을 읽다, 예수님을 살다 · Reading Jesus 008 · 창세기 29~32장</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+            font-size: 20px; 
+            line-height: 1.9;
+            color: #222222;
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* --- 1. 상단 타이틀 섹션 --- */
+        .header-section {
+            text-align: center;
+            background-color: #1a365d;
+            color: #ffffff;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(26, 54, 93, 0.2);
+        }
+        .header-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 15px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 15px;
+        }
+        .header-section .sub-title {
+            font-size: 22px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin: 8px 0;
+        }
+
+        /* --- 공통 박스 디자인 --- */
+        .confession-box {
+            background-color: #fef8ec;
+            border: 2px solid #f6e0b5;
+            border-left: 8px solid #d69e2e;
+            padding: 20px 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .confession-title {
+            font-weight: 800;
+            color: #975a16;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-decoration: underline;
+            text-underline-position: under;
+        }
+        
+        .lords-prayer-box {
+            background-color: #ebf8ff;
+            border: 2px solid #bee3f8;
+            border-left: 8px solid #3182ce;
+        }
+        .lords-prayer-box .confession-title {
+            color: #2b6cb0;
+        }
+
+        /* --- 2. 찬송가 섹션 --- */
+        .hymn-section {
+            text-align: center;
+            margin: 50px 0;
+            background-color: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .hymn-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .hymn-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 3. 5가지 포인트 섹션 --- */
+        .points-wrapper {
+            background-color: #f0fdf4;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            border: 1px solid #bbf7d0;
+        }
+        .points-main-title {
+            color: #166534;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #86efac;
+            padding-bottom: 15px;
+        }
+        
+        .point-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 6px solid #22c55e;
+            font-size: 20px;
+        }
+        .point-title {
+            display: block;
+            font-weight: 800;
+            color: #15803d;
+            font-size: 22px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0fdf4;
+        }
+        .quote {
+            background-color: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 10px 15px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* --- 도입 문구 --- */
+        .intro-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #2b6cb0;
+            margin: 50px 0;
+            background-color: #ebf8ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* --- 4. 성경 본문 섹션 --- */
+        .bible-section {
+            margin-top: 60px;
+        }
+        .bible-main-title {
+            color: #2c5282;
+            font-size: 28px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chapter-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #c53030;
+            margin: 50px 0 20px 0;
+            background-color: #fff5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 6px solid #c53030;
+        }
+        .verse {
+            margin-bottom: 12px;
+            font-size: 22px; 
+            text-align: justify;
+        }
+        .verse-num {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-weight: bold;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .amen-text {
+            text-align: right;
+            font-weight: 800;
+            font-size: 24px;
+            color: #e53e3e;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #e2e8f0;
+        }
+
+        /* --- 5. 마무리 및 푸터 --- */
+        .closing-words {
+            text-align: center;
+            margin: 60px 0 40px 0;
+            padding: 40px 30px;
+            background-color: #2d3748;
+            color: #f7fafc;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .closing-highlight {
+            color: #ecc94b;
+            font-size: 26px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #718096;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; }
+            .header-section h1 { font-size: 24px; }
+            .header-section .sub-title { font-size: 18px; }
+            .points-main-title { font-size: 22px; }
+            .point-title { font-size: 20px; }
+            .verse { font-size: 20px; }
+        }
+    
+        .header-section .series { font-size: 18px; color: #fbd38d; letter-spacing: 2px; font-weight: 700; margin: 0 0 6px 0; }
+        .hymn-pick { text-align:left; background:#fff; border:1px dashed #a0aec0; border-radius:10px; padding:15px 20px; margin:15px auto 0; max-width:560px; font-size:18px; }
+        .hymn-pick b { color:#2b6cb0; }
+        .hymn-placeholder { margin:15px auto 0; max-width:560px; height:180px; border:2px dashed #cbd5e0; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#a0aec0; font-size:18px; background:#fff; }
+        .help-box { background:#fffaf0; border:2px solid #fbd38d; border-left:8px solid #dd6b20; border-radius:12px; padding:25px 25px; margin:40px 0; }
+        .help-title { font-size:24px; font-weight:800; color:#c05621; margin-bottom:15px; }
+        .help-box p { margin:0 0 16px 0; font-size:21px; text-align:justify; }
+        .help-box p { line-height:1.9; text-align:left; word-break:keep-all; }
+        .help-box .hl { font-weight:800; color:#1a202c; background:linear-gradient(transparent 58%, #fde68a 58%); padding:0 2px; }
+        .help-box .hl-key { font-weight:800; color:#c53030; background:linear-gradient(transparent 58%, #fed7d7 58%); padding:0 2px; }
+        .read-tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+        .rt { font-size:17px; padding:5px 12px; border-radius:20px; background:#fff; border:1px solid #fbd38d; color:#4a5568; }
+        .rt b { margin-right:4px; }
+        .rt.basic b { color:#2b6cb0; }
+        .rt.core { background:#fff5f5; border-color:#feb2b2; }
+        .rt.core b { color:#c53030; }
+        .help-theme { font-size:23px; font-weight:800; color:#1a202c; margin:4px 0 14px; padding-left:12px; border-left:5px solid #dd6b20; line-height:1.5; }
+        .src-note { font-size:15px; color:#718096; text-align:right; margin-top:5px; }
+        .listen-btn { display:inline-block; margin-left:10px; padding:2px 14px; font-size:16px; border-radius:20px; border:1px solid #3182ce; background:#ebf8ff; color:#2b6cb0; cursor:pointer; vertical-align:middle; }
+        .listen-btn.on { background:#3182ce; color:#fff; }
+        .nav-row { display:flex; justify-content:space-between; gap:10px; margin:30px 0 10px; flex-wrap:wrap; }
+        .nav-row a { flex:1; text-align:center; padding:12px; border-radius:10px; background:#edf2f7; color:#1a365d; text-decoration:none; font-weight:700; font-size:18px; }
+        .home-btn { position:fixed; right:16px; bottom:18px; z-index:50; background:#1a365d; color:#fff; text-decoration:none; font-weight:800; font-size:18px; padding:12px 20px; border-radius:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+        .font-ctrl { position:fixed; left:16px; bottom:18px; z-index:50; display:flex; align-items:center; gap:4px; background:#fff; border:1px solid #cbd5e0; border-radius:30px; padding:4px; box-shadow:0 4px 12px rgba(0,0,0,0.18); font-family:inherit; }
+        .font-ctrl button { border:none; background:#edf2f7; color:#1a365d; font-weight:800; font-size:18px; width:48px; height:40px; border-radius:22px; cursor:pointer; font-family:inherit; }
+        .font-ctrl button small { font-size:14px; margin-left:1px; }
+        .font-ctrl span { font-size:13px; color:#4a5568; min-width:40px; text-align:center; }
+        .home-btn:hover { background:#2b6cb0; }
+        body { padding-bottom:70px; }
+        .slides { display:grid; grid-template-columns:1fr; gap:18px; }
+        .slide { border-radius:10px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.12); background:#fff; position:relative; cursor:zoom-in; }
+        .slide img { width:100%; display:block; }
+        .slide .no { position:absolute; top:8px; right:10px; background:rgba(26,54,93,0.85); color:#fff; font-size:14px; padding:2px 10px; border-radius:12px; }
+        .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:99; align-items:center; justify-content:center; flex-direction:column; }
+        .lightbox.show { display:flex; }
+        .lightbox img { max-width:100vw; max-height:85vh; }
+        .lightbox .bar { color:#fff; margin-top:12px; font-size:18px; display:flex; gap:20px; align-items:center; }
+        .lightbox button { font-size:20px; padding:8px 18px; border-radius:8px; border:none; background:#e2e8f0; cursor:pointer; }
+        .sheet-head { background:#ea580c; color:#fff; font-weight:800; font-size:22px; padding:8px 15px; border-radius:6px; margin:35px 0 15px; }
+        .sheet-item { font-size:21px; margin:0 0 18px 0; line-height:2.1; }
+        .blank { display:inline-block; min-width:90px; border-bottom:2px solid #1a365d; text-align:center; color:transparent; cursor:pointer; padding:0 6px; border-radius:4px; background:#f7fafc; }
+        .blank.open { color:#c53030; font-weight:800; background:#fff5f5; }
+        .think { background:#ebf8ff; border-left:8px solid #2b6cb0; border-radius:10px; padding:18px 20px; color:#1e40af; font-weight:700; font-size:21px; margin:25px 0; }
+        .think .t { color:#c53030; font-size:22px; margin-bottom:8px; }
+        .memo { width:100%; box-sizing:border-box; min-height:90px; font-size:18px; padding:10px; border:1px solid #cbd5e0; border-radius:8px; font-family:inherit; margin:6px 0 4px; }
+        .memo-note { font-size:14px; color:#a0aec0; }
+        .week-card { border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin:20px 0; }
+        .week-card h3 { margin:0 0 12px; color:#1a365d; font-size:22px; }
+        .week-card a { display:block; padding:10px 14px; margin:6px 0; border-radius:8px; background:#f7fafc; color:#2d3748; text-decoration:none; font-size:19px; }
+        .week-card a.rj { background:#ebf8ff; font-weight:700; }
+        .week-card a.lj { background:#fff7ed; font-weight:700; }
+        .intro-card { background:#f7fafc; }
+        .intro-head { font-size:20px; font-weight:800; color:#1a365d; margin-bottom:10px; word-break:keep-all; line-height:1.5; }
+        .week-card summary { font-size:21px; font-weight:800; color:#1a365d; cursor:pointer; padding:4px 0; }
+        .week-card[open] summary { margin-bottom:10px; }
+        .week-card a.off { color:#a0aec0; font-weight:400; }
+        .week-card a.off small { font-size:14px; }
+        .week-card a.vid { background:#fff5f5; color:#9b2c2c; font-weight:700; border:1px solid #fed7d7; }
+        .vid-ic { display:inline-block; background:#e53e3e; color:#fff; border-radius:6px; font-size:13px; padding:1px 7px; margin-right:4px; vertical-align:middle; }
+
+        /* ===== 화면 크기 자동 맞춤 (휴대폰 · 태블릿 · PC) ===== */
+        html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+        img { max-width:100%; height:auto; }
+        .verse, .help-box p, .sheet-item, .closing-words, .intro-text, .help-title, .help-theme, .hymn-pick, .think { word-break:keep-all; overflow-wrap:break-word; }
+        .verse { text-align:left; padding-left:44px; text-indent:-44px; }
+        .verse-num { text-indent:0; }
+        /* 휴대폰 (세로) */
+        @media (max-width: 600px) {
+            body { padding:0; font-size:18px; }
+            .container { border-radius:0; box-shadow:none; padding:18px 14px 30px; }
+            .header-section { padding:26px 14px; border-radius:12px; }
+            .header-section h1 { font-size:23px; }
+            .chapter-title { font-size:22px; }
+            .verse { font-size:19px; line-height:1.85; }
+            .help-box { padding:18px 16px; margin:28px 0; border-left-width:6px; }
+            .help-title { font-size:21px; }
+            .help-box p { font-size:19px; }
+            .sheet-item, .think { font-size:19px; }
+            .sheet-head { font-size:20px; }
+            .home-btn { font-size:16px; padding:10px 16px; right:12px; bottom:14px; }
+        }
+        /* 작은 휴대폰 */
+        @media (max-width: 360px) {
+            .verse, .help-box p, .sheet-item { font-size:18px; }
+            .header-section h1 { font-size:21px; }
+        }
+        /* 태블릿 (갤럭시탭 · 아이패드) */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body { padding:20px 16px; }
+            .container { max-width:none; padding:36px 40px; }
+            .verse { font-size:23px; line-height:1.95; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+        /* PC · 태블릿 가로 */
+        @media (min-width: 1025px) {
+            .container { max-width:960px; padding:44px 56px; }
+            .verse { font-size:23px; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <p class="series">READING JESUS 008</p>
+        <h1>예수님을 읽다, 예수님을 살다</h1>
+        <p class="sub-title">찬송가 488장 이 몸의 소망 무엔가</p>
+        <p class="sub-title">창세기 29~32장</p>
+    </div>
+
+    <div class="confession-box">
+        <div class="confession-title">사도신경</div>
+        나는 전능하신 아버지 하나님, 천지의 창조주를 믿습니다.<br>
+        나는 그의 유일하신 아들, 우리 주 예수 그리스도를 믿습니다.<br>
+        그는 성령으로 잉태되어 동정녀 마리아에게서 나시고,<br>
+        본디오 빌라도에게 고난을 받아 십자가에 못 박혀 죽으시고,<br>
+        장사된 지 사흘만에 죽은 자 가운데서 다시 살아나셨으며,<br>
+        하늘에 오르시어 전능하신 아버지 하나님 우편에 앉아 계시다가,<br>
+        거기로 부터 살아있는 자와 죽은 자를 심판하러 오십니다.<br>
+        나는 성령을 믿으며, 거룩한 공교회와 성도의 교제와<br>
+        죄를 용서 받는 것과 몸의 부활과 영생을 믿습니다. 아멘.
+    </div>
+
+    <div class="hymn-section">
+        <div class="hymn-title">찬송가 488장 이 몸의 소망 무엔가</div>
+        <img class="hymn-image" src="img/hymn/488.jpg" alt="찬송가 488장 악보" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.outerHTML='<div class=&quot;hymn-placeholder&quot;>🎼 악보 이미지 자리</div>'}">
+        <img class="hymn-image" src="img/hymn/488-2.jpg" alt="찬송가 488장 악보 2" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+        <img class="hymn-image" src="img/hymn/488-3.jpg" alt="찬송가 488장 악보 3" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+    </div>
+
+    <div class="help-box">
+        <div class="help-title">오늘의 말씀, 창세기 29~32장을 읽기에 도움을 주는 말씀</div>
+        <div class="read-tags"><span class="rt basic"><b>기본읽기</b> 창세기 29~32장</span><span class="rt core"><b>핵심읽기</b> 창세기 32장</span></div>
+        <div class="help-theme">씨름 끝에 받은 새 이름, 이스라엘</div>
+
+        <p>외삼촌 라반의 집에 머문 야곱은 라헬을 위해 일하지만 <strong class="hl">속아서 레아와 먼저 혼인</strong>하고, 두 아내를 위해 <strong class="hl">14년</strong>을 섬깁니다. 속이던 야곱이 이제 <strong class="hl">속는 자리</strong>에 선 것입니다.</p>
+        <p>그러나 그 고된 타향살이 속에서도 <strong class="hl">하나님은 야곱과 함께하십니다.</strong> 레아와 라헬, 두 여종에게서 <strong class="hl">열한 아들과 딸</strong>이 태어나고, 하나님은 야곱의 재산을 크게 불려 주십니다.</p>
+        <p>하나님은 <strong class="hl">벧엘에서 맺은 언약을 기억하게 하시고</strong> 고향으로 돌아가라 명하십니다. 뒤쫓아 온 라반과도 하나님의 개입으로 <strong class="hl">평화롭게 헤어집니다.</strong></p>
+        <p>형 에서가 <strong class="hl">사백 명</strong>을 거느리고 온다는 소식에 야곱은 두려워 여러 꾀를 내지만, 그것으로는 충분하지 않았습니다. 얍복 나루에서 밤새 씨름한 야곱은 <strong class="hl-key">‘이스라엘’</strong>이라는 <strong class="hl">새 이름</strong>을 받습니다. 자기 꾀로 살던 사람이 <strong class="hl">하나님의 복으로 사는 사람</strong>으로 바뀌는 순간입니다.</p>
+    </div>
+
+    <div class="bible-section">
+        <h2 class="bible-main-title">📖 성경 본문 읽기</h2>
+        <div class="chapter-title">창세기 29장 (1~35절)<button class="listen-btn" onclick="listen(this,'ch29')">🔊 듣기</button></div>
+        <div id="ch29">
+        <div class="verse"><span class="verse-num">1</span> 야곱이 길을 떠나 동방 사람의 땅에 이르러</div>
+        <div class="verse"><span class="verse-num">2</span> 본즉 들에 우물이 있고 그 곁에 양 세 떼가 누워 있으니 이는 목자들이 그 우물에서 양 떼에게 물을 먹임이라 큰 돌로 우물 아귀를 덮었다가</div>
+        <div class="verse"><span class="verse-num">3</span> 모든 떼가 모이면 그들이 우물 아귀에서 돌을 옮기고 그 양 떼에게 물을 먹이고는 우물 아귀 그 자리에 다시 그 돌을 덮더라</div>
+        <div class="verse"><span class="verse-num">4</span> 야곱이 그들에게 이르되 내 형제여 어디서 왔느냐 그들이 이르되 하란에서 왔노라</div>
+        <div class="verse"><span class="verse-num">5</span> 야곱이 그들에게 이르되 너희가 나홀의 손자 라반을 아느냐 그들이 이르되 아노라</div>
+        <div class="verse"><span class="verse-num">6</span> 야곱이 그들에게 이르되 그가 평안하냐 이르되 평안하니라 그의 딸 라헬이 지금 양을 몰고 오느니라</div>
+        <div class="verse"><span class="verse-num">7</span> 야곱이 이르되 해가 아직 높은즉 가축 모일 때가 아니니 양에게 물을 먹이고 가서 풀을 뜯게 하라</div>
+        <div class="verse"><span class="verse-num">8</span> 그들이 이르되 우리가 그리하지 못하겠노라 떼가 다 모이고 목자들이 우물 아귀에서 돌을 옮겨야 우리가 양에게 물을 먹이느니라</div>
+        <div class="verse"><span class="verse-num">9</span> 야곱이 그들과 말하는 동안에 라헬이 그의 아버지의 양과 함께 오니 그가 그의 양들을 치고 있었기 때문이더라</div>
+        <div class="verse"><span class="verse-num">10</span> 야곱이 그의 외삼촌 라반의 딸 라헬과 그의 외삼촌의 양을 보고 나아가 우물 아귀에서 돌을 옮기고 외삼촌 라반의 양 떼에게 물을 먹이고</div>
+        <div class="verse"><span class="verse-num">11</span> 그가 라헬에게 입맞추고 소리 내어 울며</div>
+        <div class="verse"><span class="verse-num">12</span> 그에게 자기가 그의 아버지의 생질이요 리브가의 아들 됨을 말하였더니 라헬이 달려가서 그 아버지에게 알리매</div>
+        <div class="verse"><span class="verse-num">13</span> 라반이 그의 생질 야곱의 소식을 듣고 달려와서 그를 영접하여 안고 입맞추며 자기 집으로 인도하여 들이니 야곱이 자기의 모든 일을 라반에게 말하매</div>
+        <div class="verse"><span class="verse-num">14</span> 라반이 이르되 너는 참으로 내 혈육이로다 하였더라 야곱이 한 달을 그와 함께 거주하더니</div>
+        <div class="verse"><span class="verse-num">15</span> 라반이 야곱에게 이르되 네가 비록 내 생질이나 어찌 그저 내 일을 하겠느냐 네 품삯을 어떻게 할지 내게 말하라</div>
+        <div class="verse"><span class="verse-num">16</span> 라반에게 두 딸이 있으니 언니의 이름은 레아요 아우의 이름은 라헬이라</div>
+        <div class="verse"><span class="verse-num">17</span> 레아는 시력이 약하고 라헬은 곱고 아리따우니</div>
+        <div class="verse"><span class="verse-num">18</span> 야곱이 라헬을 더 사랑하므로 대답하되 내가 외삼촌의 작은 딸 라헬을 위하여 외삼촌에게 칠 년을 섬기리이다</div>
+        <div class="verse"><span class="verse-num">19</span> 라반이 이르되 그를 네게 주는 것이 타인에게 주는 것보다 나으니 나와 함께 있으라</div>
+        <div class="verse"><span class="verse-num">20</span> 야곱이 라헬을 위하여 칠 년 동안 라반을 섬겼으나 그를 사랑하는 까닭에 칠 년을 며칠 같이 여겼더라</div>
+        <div class="verse"><span class="verse-num">21</span> 야곱이 라반에게 이르되 내 기한이 찼으니 내 아내를 내게 주소서 내가 그에게 들어가겠나이다</div>
+        <div class="verse"><span class="verse-num">22</span> 라반이 그 곳 사람을 다 모아 잔치하고</div>
+        <div class="verse"><span class="verse-num">23</span> 저녁에 그의 딸 레아를 야곱에게로 데려가매 야곱이 그에게로 들어가니라</div>
+        <div class="verse"><span class="verse-num">24</span> 라반이 또 그의 여종 실바를 그의 딸 레아에게 시녀로 주었더라</div>
+        <div class="verse"><span class="verse-num">25</span> 야곱이 아침에 보니 레아라 라반에게 이르되 외삼촌이 어찌하여 내게 이같이 행하셨나이까 내가 라헬을 위하여 외삼촌을 섬기지 아니하였나이까 외삼촌이 나를 속이심은 어찌됨이니이까</div>
+        <div class="verse"><span class="verse-num">26</span> 라반이 이르되 언니보다 아우를 먼저 주는 것은 우리 지방에서 하지 아니하는 바이라</div>
+        <div class="verse"><span class="verse-num">27</span> 이를 위하여 칠 일을 채우라 우리가 그도 네게 주리니 네가 또 나를 칠 년 동안 섬길지니라</div>
+        <div class="verse"><span class="verse-num">28</span> 야곱이 그대로 하여 그 칠 일을 채우매 라반이 딸 라헬도 그에게 아내로 주고</div>
+        <div class="verse"><span class="verse-num">29</span> 라반이 또 그의 여종 빌하를 그의 딸 라헬에게 주어 시녀가 되게 하매</div>
+        <div class="verse"><span class="verse-num">30</span> 야곱이 또한 라헬에게로 들어갔고 그가 레아보다 라헬을 더 사랑하여 다시 칠 년 동안 라반을 섬겼더라</div>
+        <div class="verse"><span class="verse-num">31</span> 여호와께서 레아가 사랑 받지 못함을 보시고 그의 태를 여셨으나 라헬은 자녀가 없었더라</div>
+        <div class="verse"><span class="verse-num">32</span> 레아가 임신하여 아들을 낳고 그 이름을 르우벤이라 하여 이르되 여호와께서 나의 괴로움을 돌보셨으니 이제는 내 남편이 나를 사랑하리로다 하였더라</div>
+        <div class="verse"><span class="verse-num">33</span> 그가 다시 임신하여 아들을 낳고 이르되 여호와께서 내가 사랑 받지 못함을 들으셨으므로 내게 이 아들도 주셨도다 하고 그의 이름을 시므온이라 하였으며</div>
+        <div class="verse"><span class="verse-num">34</span> 그가 또 임신하여 아들을 낳고 이르되 내가 그에게 세 아들을 낳았으니 내 남편이 지금부터 나와 연합하리로다 하고 그의 이름을 레위라 하였으며</div>
+        <div class="verse"><span class="verse-num">35</span> 그가 또 임신하여 아들을 낳고 이르되 내가 이제는 여호와를 찬송하리로다 하고 이로 말미암아 그가 그의 이름을 유다라 하였고 그의 출산이 멈추었더라</div>
+        </div>
+        <div class="chapter-title">창세기 30장 (1~43절)<button class="listen-btn" onclick="listen(this,'ch30')">🔊 듣기</button></div>
+        <div id="ch30">
+        <div class="verse"><span class="verse-num">1</span> 라헬이 자기가 야곱에게서 아들을 낳지 못함을 보고 그의 언니를 시기하여 야곱에게 이르되 내게 자식을 낳게 하라 그렇지 아니하면 내가 죽겠노라</div>
+        <div class="verse"><span class="verse-num">2</span> 야곱이 라헬에게 성을 내어 이르되 그대를 임신하지 못하게 하시는 이는 하나님이시니 내가 하나님을 대신하겠느냐</div>
+        <div class="verse"><span class="verse-num">3</span> 라헬이 이르되 내 여종 빌하에게로 들어가라 그가 아들을 낳아 내 무릎에 두리니 그러면 나도 그로 말미암아 자식을 얻겠노라 하고</div>
+        <div class="verse"><span class="verse-num">4</span> 그의 시녀 빌하를 남편에게 아내로 주매 야곱이 그에게로 들어갔더니</div>
+        <div class="verse"><span class="verse-num">5</span> 빌하가 임신하여 야곱에게 아들을 낳은지라</div>
+        <div class="verse"><span class="verse-num">6</span> 라헬이 이르되 하나님이 내 억울함을 푸시려고 내 호소를 들으사 내게 아들을 주셨다 하고 이로 말미암아 그의 이름을 단이라 하였으며</div>
+        <div class="verse"><span class="verse-num">7</span> 라헬의 시녀 빌하가 다시 임신하여 둘째 아들을 야곱에게 낳으매</div>
+        <div class="verse"><span class="verse-num">8</span> 라헬이 이르되 내가 언니와 크게 경쟁하여 이겼다 하고 그의 이름을 납달리라 하였더라</div>
+        <div class="verse"><span class="verse-num">9</span> 레아가 자기의 출산이 멈춤을 보고 그의 시녀 실바를 데려다가 야곱에게 주어 아내로 삼게 하였더니</div>
+        <div class="verse"><span class="verse-num">10</span> 레아의 시녀 실바가 야곱에게서 아들을 낳으매</div>
+        <div class="verse"><span class="verse-num">11</span> 레아가 이르되 복되도다 하고 그의 이름을 갓이라 하였으며</div>
+        <div class="verse"><span class="verse-num">12</span> 레아의 시녀 실바가 둘째 아들을 야곱에게 낳으매</div>
+        <div class="verse"><span class="verse-num">13</span> 레아가 이르되 기쁘도다 모든 딸들이 나를 기쁜 자라 하리로다 하고 그의 이름을 아셀이라 하였더라</div>
+        <div class="verse"><span class="verse-num">14</span> 밀 거둘 때 르우벤이 나가서 들에서 합환채를 얻어 그의 어머니 레아에게 드렸더니 라헬이 레아에게 이르되 언니의 아들의 합환채를 청구하노라</div>
+        <div class="verse"><span class="verse-num">15</span> 레아가 그에게 이르되 네가 내 남편을 빼앗은 것이 작은 일이냐 그런데 네가 내 아들의 합환채도 빼앗고자 하느냐 라헬이 이르되 그러면 언니의 아들의 합환채 대신에 오늘 밤에 내 남편이 언니와 동침하리라 하니라</div>
+        <div class="verse"><span class="verse-num">16</span> 저물 때에 야곱이 들에서 돌아오매 레아가 나와서 그를 영접하며 이르되 내게로 들어오라 내가 내 아들의 합환채로 당신을 샀노라 그 밤에 야곱이 그와 동침하였더라</div>
+        <div class="verse"><span class="verse-num">17</span> 하나님이 레아의 소원을 들으셨으므로 그가 임신하여 다섯째 아들을 야곱에게 낳은지라</div>
+        <div class="verse"><span class="verse-num">18</span> 레아가 이르되 내가 내 시녀를 내 남편에게 주었으므로 하나님이 내게 그 값을 주셨다 하고 그의 이름을 잇사갈이라 하였으며</div>
+        <div class="verse"><span class="verse-num">19</span> 레아가 다시 임신하여 여섯째 아들을 야곱에게 낳은지라</div>
+        <div class="verse"><span class="verse-num">20</span> 레아가 이르되 하나님이 내게 후한 선물을 주시도다 내가 남편에게 여섯 아들을 낳았으니 이제는 그가 나와 함께 살리라 하고 그의 이름을 스불론이라 하였으며</div>
+        <div class="verse"><span class="verse-num">21</span> 그 후에 그가 딸을 낳고 그의 이름을 디나라 하였더라</div>
+        <div class="verse"><span class="verse-num">22</span> 하나님이 라헬을 생각하신지라 하나님이 그의 소원을 들으시고 그의 태를 여셨으므로</div>
+        <div class="verse"><span class="verse-num">23</span> 그가 임신하여 아들을 낳고 이르되 하나님이 내 부끄러움을 씻으셨다 하고</div>
+        <div class="verse"><span class="verse-num">24</span> 그 이름을 요셉이라 하니 여호와는 다시 다른 아들을 내게 더하시기를 원하노라 하였더라</div>
+        <div class="verse"><span class="verse-num">25</span> 라헬이 요셉을 낳았했을 때에 야곱이 라반에게 이르되 나를 보내어 내 고향 나의 땅으로 가게 하시되</div>
+        <div class="verse"><span class="verse-num">26</span> 내가 외삼촌에게서 일하고 얻은 처자를 내게 주시어 나로 가게 하소서 내가 외삼촌에게 한 일은 외삼촌이 아시나이다</div>
+        <div class="verse"><span class="verse-num">27</span> 라반이 그에게 이르되 여호와께서 너로 말미암아 내게 복 주신 줄을 내가 깨달았노니 네가 나를 사랑스럽게 여기거든 그대로 있으라</div>
+        <div class="verse"><span class="verse-num">28</span> 또 이르되 네 품삯을 정하라 내가 그것을 주리라</div>
+        <div class="verse"><span class="verse-num">29</span> 야곱이 그에게 이르되 내가 어떻게 외삼촌을 섬겼는지, 어떻게 외삼촌의 가축을 쳤는지 외삼촌이 아시나이다</div>
+        <div class="verse"><span class="verse-num">30</span> 내가 오기 전에는 외삼촌의 소유가 적더니 번성하여 떼를 이루었으니 내 발이 이르는 곳마다 여호와께서 외삼촌에게 복을 주셨나이다 그러나 나는 언제나 내 집을 세우리이까</div>
+        <div class="verse"><span class="verse-num">31</span> 라반이 이르되 내가 무엇으로 네게 주랴 야곱이 이르되 외삼촌께서 내게 아무것도 주시지 않아도 나를 위하여 이 일을 행하시면 내가 다시 외삼촌의 양 떼를 먹이고 지키리이다</div>
+        <div class="verse"><span class="verse-num">32</span> 오늘 내가 외삼촌의 양 떼에 두루 다니며 그 양 중에 아롱진 것과 점 있는 것과 검은 것을 가려내며 또 염소 중에 점 있는 것과 아롱진 것을 가려내리니 이같은 것이 내 품삯이 되리이다</div>
+        <div class="verse"><span class="verse-num">33</span> 후일에 외삼촌께서 오셔서 내 품삯을 조사하실 때에 나의 의가 내 대답이 되리이다 내게 혹시 염소 중 아롱지지 아니한 것이나 점이 없는 것이나 양 중에 검지 아니한 것이 있거든 다 도둑질한 것으로 인정하소서</div>
+        <div class="verse"><span class="verse-num">34</span> 라반이 이르되 내가 네 말대로 하리라 하고</div>
+        <div class="verse"><span class="verse-num">35</span> 그 날에 그가 숫염소 중 얼룩무늬 있는 것과 점 있는 것을 가리고 암염소 중 흰 바탕에 아롱진 것과 점 있는 것을 가리고 양 중의 검은 것들을 가려 자기 아들들의 손에 맡기고</div>
+        <div class="verse"><span class="verse-num">36</span> 자기와 야곱의 사이를 사흘 길이 뜨게 하였고 야곱은 라반의 남은 양 떼를 치니라</div>
+        <div class="verse"><span class="verse-num">37</span> 야곱이 버드나무와 살구나무와 신풍나무의 푸른 가지를 가져다가 그것들의 껍질을 벗겨 흰 무늬를 내고</div>
+        <div class="verse"><span class="verse-num">38</span> 그 껍질 벗긴 가지를 양 떼가 와서 먹는 개천의 물 구유에 세워 양 떼를 향하게 하매 그 떼가 물을 먹으러 올 때에 새끼를 배니</div>
+        <div class="verse"><span class="verse-num">39</span> 가지 앞에서 새끼를 배므로 얼룩얼룩한 것과 점이 있고 아롱진 것을 낳은지라</div>
+        <div class="verse"><span class="verse-num">40</span> 야곱이 새끼 양을 구분하고 그 얼룩무늬와 검은 빛 있는 것을 라반의 양과 서로 마주보게 하며 자기 양을 따로 두어 라반의 양과 섞이지 않게 하며</div>
+        <div class="verse"><span class="verse-num">41</span> 튼튼한 양이 새끼 밸 때에는 야곱이 개천에다가 양 떼의 눈 앞에 그 가지를 두어 양이 그 가지 곁에서 새끼를 배게 하고</div>
+        <div class="verse"><span class="verse-num">42</span> 약한 양이면 그 가지를 두지 아니하니 그렇게 함으로 약한 것은 라반의 것이 되고 튼튼한 것은 야곱의 것이 된지라</div>
+        <div class="verse"><span class="verse-num">43</span> 이에 그 사람이 매우 번창하여 양 떼와 노비와 낙타와 나귀가 많았더라</div>
+        </div>
+        <div class="chapter-title">창세기 31장 (1~55절)<button class="listen-btn" onclick="listen(this,'ch31')">🔊 듣기</button></div>
+        <div id="ch31">
+        <div class="verse"><span class="verse-num">1</span> 야곱이 라반의 아들들이 하는 말을 들은즉 야곱이 우리 아버지의 소유를 다 빼앗고 우리 아버지의 소유로 말미암아 이 모든 재물을 모았다 하는지라</div>
+        <div class="verse"><span class="verse-num">2</span> 야곱이 라반의 안색을 본즉 자기에게 대하여 전과 같지 아니하더라</div>
+        <div class="verse"><span class="verse-num">3</span> 여호와께서 야곱에게 이르시되 네 조상의 땅 네 족속에게로 돌아가라 내가 너와 함께 있으리라 하신지라</div>
+        <div class="verse"><span class="verse-num">4</span> 야곱이 사람을 보내어 라헬과 레아를 자기 양 떼가 있는 들로 불러다가</div>
+        <div class="verse"><span class="verse-num">5</span> 그들에게 이르되 내가 그대들의 아버지의 안색을 본즉 내게 대하여 전과 같지 아니하도다 그러할지라도 내 아버지의 하나님은 나와 함께 계셨느니라</div>
+        <div class="verse"><span class="verse-num">6</span> 그대들도 알거니와 내가 힘을 다하여 그대들의 아버지를 섬겼거늘</div>
+        <div class="verse"><span class="verse-num">7</span> 그대들의 아버지가 나를 속여 품삯을 열 번이나 변경하였느니라 그러나 하나님이 그를 막으사 나를 해치지 못하게 하셨으며</div>
+        <div class="verse"><span class="verse-num">8</span> 그가 이르기를 점 있는 것이 네 삯이 되리라 하면 온 양 떼가 낳은 것이 점 있는 것이요 또 얼룩무늬 있는 것이 네 삯이 되리라 하면 온 양 떼가 낳은 것이 얼룩무늬 있는 것이니</div>
+        <div class="verse"><span class="verse-num">9</span> 하나님이 이같이 그대들의 아버지의 가축을 빼앗아 내게 주셨느니라</div>
+        <div class="verse"><span class="verse-num">10</span> 그 양 떼가 새끼 밸 때에 내가 꿈에 눈을 들어 보니 양 떼를 탄 숫양은 다 얼룩무늬 있는 것과 점 있는 것과 아롱진 것이었더라</div>
+        <div class="verse"><span class="verse-num">11</span> 꿈에 하나님의 사자가 내게 말씀하시기를 야곱아 하기로 내가 대답하기를 여기 있나이다 하매</div>
+        <div class="verse"><span class="verse-num">12</span> 이르시되 네 눈을 들어 보라 양 떼를 탄 숫양은 다 얼룩무늬 있는 것, 점 있는 것과 아롱진 것이니라 라반이 네게 행한 모든 것을 내가 보았노라</div>
+        <div class="verse"><span class="verse-num">13</span> 나는 벧엘의 하나님이라 네가 거기서 기둥에 기름을 붓고 거기서 내게 서원하였으니 지금 일어나 이 곳을 떠나서 네 출생지로 돌아가라 하셨느니라</div>
+        <div class="verse"><span class="verse-num">14</span> 라헬과 레아가 그에게 대답하여 이르되 우리가 우리 아버지 집에서 무슨 분깃이나 유산이 있으리요</div>
+        <div class="verse"><span class="verse-num">15</span> 아버지가 우리를 팔고 우리의 돈을 다 먹어버렸으니 아버지가 우리를 외국인처럼 여기는 것이 아닌가</div>
+        <div class="verse"><span class="verse-num">16</span> 하나님이 우리 아버지에게서 취하여 가신 재물은 우리와 우리 자식의 것이니 이제 하나님이 당신에게 이르신 일을 다 준행하라</div>
+        <div class="verse"><span class="verse-num">17</span> 야곱이 일어나 자식들과 아내들을 낙타들에게 태우고</div>
+        <div class="verse"><span class="verse-num">18</span> 그 모은 바 모든 가축과 모든 소유물 곧 그가 밧단아람에서 모은 가축을 이끌고 가나안 땅에 있는 그의 아버지 이삭에게로 가려 할새</div>
+        <div class="verse"><span class="verse-num">19</span> 그 때에 라반이 양털을 깎으러 갔으므로 라헬은 그의 아버지의 드라빔을 도둑질하고</div>
+        <div class="verse"><span class="verse-num">20</span> 야곱은 그 거취를 아람 사람 라반에게 말하지 아니하고 가만히 떠났더라</div>
+        <div class="verse"><span class="verse-num">21</span> 그가 그의 모든 소유를 이끌고 강을 건너 길르앗 산을 향하여 도망한 지</div>
+        <div class="verse"><span class="verse-num">22</span> 삼 일 만에 야곱이 도망한 것이 라반에게 들린지라</div>
+        <div class="verse"><span class="verse-num">23</span> 라반이 그의 형제를 거느리고 칠 일 길을 쫓아가 길르앗 산에서 그에게 이르렀더니</div>
+        <div class="verse"><span class="verse-num">24</span> 밤에 하나님이 아람 사람 라반에게 현몽하여 이르시되 너는 삼가 야곱에게 선악간에 말하지 말라 하셨더라</div>
+        <div class="verse"><span class="verse-num">25</span> 라반이 야곱을 뒤쫓아 이르렀으니 야곱이 그 산에 장막을 친지라 라반이 그 형제와 더불어 길르앗 산에 장막을 치고</div>
+        <div class="verse"><span class="verse-num">26</span> 라반이 야곱에게 이르되 네가 나를 속이고 내 딸들을 칼에 사로잡힌 자 같이 끌고 갔으니 어찌 이같이 하였느냐</div>
+        <div class="verse"><span class="verse-num">27</span> 내가 즐거움과 노래와 북과 수금으로 너를 보내겠거늘 어찌하여 네가 나를 속이고 가만히 도망하고 내게 알리지 아니하였으며</div>
+        <div class="verse"><span class="verse-num">28</span> 내가 내 손자들과 딸들에게 입맞추지 못하게 하였으니 네 행위가 참으로 어리석도다</div>
+        <div class="verse"><span class="verse-num">29</span> 너를 해할 만한 능력이 내 손에 있으나 너희 아버지의 하나님이 어제 밤에 내게 말씀하시기를 너는 삼가 야곱에게 선악간에 말하지 말라 하셨느니라</div>
+        <div class="verse"><span class="verse-num">30</span> 이제 네가 네 아버지 집을 사모하여 돌아가려는 것은 옳거니와 어찌 내 신을 도둑질하였느냐</div>
+        <div class="verse"><span class="verse-num">31</span> 야곱이 라반에게 대답하여 이르되 내가 생각하기를 외삼촌이 외삼촌의 딸들을 내게서 억지로 빼앗으리라 하여 두려워하였음이니이다</div>
+        <div class="verse"><span class="verse-num">32</span> 외삼촌의 신을 누구에게서 찾든지 그는 살지 못할 것이요 우리 형제들 앞에서 무엇이든지 외삼촌의 것이 발견되거든 외삼촌에게로 가져가소서 하니 야곱은 라헬이 그것을 도둑질한 줄을 알지 못함이었더라</div>
+        <div class="verse"><span class="verse-num">33</span> 라반이 야곱의 장막에 들어가고 레아의 장막에 들어가고 두 여종의 장막에 들어갔으나 찾지 못하고 레아의 장막에서 나와 라헬의 장막에 들어가매</div>
+        <div class="verse"><span class="verse-num">34</span> 라헬이 그 드라빔을 가져 낙타 안장 아래에 넣고 그 위에 앉은지라 라반이 그 장막에서 찾다가 찾아내지 못하매</div>
+        <div class="verse"><span class="verse-num">35</span> 라헬이 그의 아버지에게 이르되 마침 생리가 있어 일어나서 영접할 수 없사오니 내 주는 노하지 마소서 하니라 라반이 그 드라빔을 두루 찾다가 찾아내지 못한지라</div>
+        <div class="verse"><span class="verse-num">36</span> 야곱이 노하여 라반을 책망할새 야곱이 라반에게 대답하여 이르되 내 허물이 무엇이니이까 무슨 죄가 있기에 외삼촌께서 내 뒤를 급히 추격하나이까</div>
+        <div class="verse"><span class="verse-num">37</span> 외삼촌께서 내 물건을 다 뒤져보셨으니 외삼촌의 집안 물건 중에서 무엇을 찾아내었나이까 여기 내 형제와 외삼촌의 형제 앞에 그것을 두고 우리 둘 사이에 판단하게 하소서</div>
+        <div class="verse"><span class="verse-num">38</span> 내가 이 이십 년을 외삼촌과 함께 하였거니와 외삼촌의 암양들이나 암염소들이 낙태하지 아니하였고 또 외삼촌의 양 떼의 숫양을 내가 먹지 아니하였으며</div>
+        <div class="verse"><span class="verse-num">39</span> 물려 찢긴 것은 내가 외삼촌에게로 가져가지 아니하고 낮에 도둑을 맞았든지 밤에 도둑을 맞았든지 외삼촌이 그것을 내 손에서 찾았으므로 내가 스스로 그것을 보충하였으며</div>
+        <div class="verse"><span class="verse-num">40</span> 내가 이와 같이 낮에는 더위와 밤에는 추위를 무릅쓰고 눈 붙일 겨를도 없이 지냈나이다</div>
+        <div class="verse"><span class="verse-num">41</span> 내가 외삼촌의 집에 있는 이 이십 년 동안 외삼촌의 두 딸을 위하여 십사 년, 외삼촌의 양 떼를 위하여 육 년을 외삼촌에게 봉사하였거니와 외삼촌께서 내 품삯을 열 번이나 바꾸셨으며</div>
+        <div class="verse"><span class="verse-num">42</span> 우리 아버지의 하나님, 아브라함의 하나님 곧 이삭이 경외하는 이가 나와 함께 계시지 아니하셨더라면 외삼촌께서 이제 나를 빈손으로 돌려보내셨으리이다마는 하나님이 내 고난과 내 손의 수고를 보시고 어제 밤에 외삼촌을 책망하셨나이다</div>
+        <div class="verse"><span class="verse-num">43</span> 라반이 야곱에게 대답하여 이르되 딸들은 내 딸이요 자식들은 내 자식이요 양 떼는 내 양 떼요 네가 보는 것은 다 내 것이라 내가 오늘 내 딸들과 그들이 낳은 자식들에게 무엇을 하겠느냐</div>
+        <div class="verse"><span class="verse-num">44</span> 이제 오라 나와 네가 언약을 맺고 그것으로 너와 나 사이에 증거를 삼을 것이니라</div>
+        <div class="verse"><span class="verse-num">45</span> 이에 야곱이 돌을 가져다가 기둥으로 세우고</div>
+        <div class="verse"><span class="verse-num">46</span> 또 그 형제들에게 돌을 모으라 하니 그들이 돌을 가져다가 무더기를 이루매 무리가 거기 무더기 곁에서 먹고</div>
+        <div class="verse"><span class="verse-num">47</span> 라반은 그것을 여갈사하두다라 불렀고 야곱은 그것을 갈르엣이라 불렀으니</div>
+        <div class="verse"><span class="verse-num">48</span> 라반의 말에 오늘 이 무더기가 너와 나 사이에 증거가 된다 하였으므로 그 이름을 갈르엣이라 불렀으며</div>
+        <div class="verse"><span class="verse-num">49</span> 또 미스바라 하였으니 이는 그의 말에 우리가 서로 떠나 있을 때에 여호와께서 나와 너 사이를 살피시옵소서 함이라</div>
+        <div class="verse"><span class="verse-num">50</span> 만일 네가 내 딸을 박대하거나 내 딸들 외에 다른 아내들을 맞이하면 우리와 함께 할 사람은 없어도 보라 하나님이 나와 너 사이에 증인이 되시느니라 함이었더라</div>
+        <div class="verse"><span class="verse-num">51</span> 라반이 또 야곱에게 이르되 내가 나와 너 사이에 둔 이 무더기를 보라 또 이 기둥을 보라</div>
+        <div class="verse"><span class="verse-num">52</span> 이 무더기가 증거가 되고 이 기둥이 증거가 되나니 내가 이 무더기를 넘어 네게로 가서 해하지 않을 것이요 네가 이 무더기, 이 기둥을 넘어 내게로 와서 해하지 아니할 것이라</div>
+        <div class="verse"><span class="verse-num">53</span> 아브라함의 하나님, 나홀의 하나님, 그들의 조상의 하나님은 우리 사이에 판단하옵소서 하매 야곱이 그의 아버지 이삭이 경외하는 이를 가리켜 맹세하고</div>
+        <div class="verse"><span class="verse-num">54</span> 야곱이 또 산에서 제사를 드리고 형제들을 불러 떡을 먹이니 그들이 떡을 먹고 산에서 밤을 지내고</div>
+        <div class="verse"><span class="verse-num">55</span> 라반이 아침에 일찍이 일어나 손자들과 딸들에게 입맞추며 그들에게 축복하고 떠나 고향으로 돌아갔더라</div>
+        </div>
+        <div class="chapter-title">창세기 32장 (1~32절)<button class="listen-btn" onclick="listen(this,'ch32')">🔊 듣기</button></div>
+        <div id="ch32">
+        <div class="verse"><span class="verse-num">1</span> 야곱이 길을 가는데 하나님의 사자들이 그를 만난지라</div>
+        <div class="verse"><span class="verse-num">2</span> 야곱이 그들을 볼 때에 이르기를 이는 하나님의 군대라 하고 그 땅 이름을 마하나임이라 하였더라</div>
+        <div class="verse"><span class="verse-num">3</span> 야곱이 세일 땅 에돔 들에 있는 형 에서에게로 자기보다 앞서 사자들을 보내며</div>
+        <div class="verse"><span class="verse-num">4</span> 그들에게 명령하여 이르되 너희는 내 주 에서에게 이같이 말하라 주의 종 야곱이 이같이 말하기를 내가 라반과 함께 거류하며 지금까지 머물러 있었사오며</div>
+        <div class="verse"><span class="verse-num">5</span> 내게 소와 나귀와 양 떼와 노비가 있으므로 사람을 보내어 내 주께 알리고 내 주께 은혜 받기를 원하나이다 하라 하였더니</div>
+        <div class="verse"><span class="verse-num">6</span> 사자들이 야곱에게 돌아와 이르되 우리가 주인의 형 에서에게 이른즉 그가 사백 명을 거느리고 주인을 만나려고 오더이다</div>
+        <div class="verse"><span class="verse-num">7</span> 야곱이 심히 두렵고 답답하여 자기와 함께 한 동행자와 양과 소와 낙타를 두 떼로 나누고</div>
+        <div class="verse"><span class="verse-num">8</span> 이르되 에서가 와서 한 떼를 치면 남은 한 떼는 피하리라 하고</div>
+        <div class="verse"><span class="verse-num">9</span> 야곱이 또 이르되 내 조부 아브라함의 하나님, 내 아버지 이삭의 하나님 여호와여 주께서 전에 내게 명하시기를 네 고향, 네 족속에게로 돌아가라 내가 네게 은혜를 베풀리라 하셨나이다</div>
+        <div class="verse"><span class="verse-num">10</span> 나는 주께서 주의 종에게 베푸신 모든 은총과 모든 진실하심을 조금도 감당할 수 없사오나 내가 내 지팡이만 가지고 이 요단을 건넜더니 지금은 두 떼나 이루었나이다</div>
+        <div class="verse"><span class="verse-num">11</span> 내가 주께 간구하오니 내 형의 손에서, 에서의 손에서 나를 건져내시옵소서 내가 그를 두려워함은 그가 와서 나와 내 처자들을 칠까 겁이 나기 때문이니이다</div>
+        <div class="verse"><span class="verse-num">12</span> 주께서 말씀하시기를 내가 반드시 네게 은혜를 베풀어 네 씨로 바다의 셀 수 없는 모래와 같이 많게 하리라 하셨나이다</div>
+        <div class="verse"><span class="verse-num">13</span> 야곱이 거기서 밤을 지내고 그 소유 중에서 형 에서를 위하여 예물을 택하니</div>
+        <div class="verse"><span class="verse-num">14</span> 암염소가 이백이요 숫염소가 이십이요 암양이 이백이요 숫양이 이십이요</div>
+        <div class="verse"><span class="verse-num">15</span> 젖 나는 낙타 삼십과 그 새끼요 암소가 사십이요 황소가 열이요 암나귀가 이십이요 그 새끼 나귀가 열이라</div>
+        <div class="verse"><span class="verse-num">16</span> 그것을 각각 떼로 나누어 종들의 손에 맡기고 그의 종에게 이르되 나보다 앞서 건너가서 각 떼로 거리를 두게 하라 하고</div>
+        <div class="verse"><span class="verse-num">17</span> 그가 또 앞선 자에게 명령하여 이르되 내 형 에서가 너를 만나 묻기를 네가 누구의 사람이며 어디로 가느냐 네 앞의 것은 누구의 것이냐 하거든</div>
+        <div class="verse"><span class="verse-num">18</span> 대답하기를 주의 종 야곱의 것이요 자기 주 에서에게로 보내는 예물이오며 야곱도 우리 뒤에 있나이다 하라 하고</div>
+        <div class="verse"><span class="verse-num">19</span> 그 둘째와 셋째와 각 떼를 따라가는 자에게 명령하여 이르되 너희도 에서를 만나거든 곧 이같이 그에게 말하고</div>
+        <div class="verse"><span class="verse-num">20</span> 또 너희는 말하기를 주의 종 야곱이 우리 뒤에 있다 하라 하니 이는 야곱이 말하기를 내가 내 앞에 보내는 예물로 형의 감정을 푼 후에 대면하면 형이 혹시 나를 받아 주리라 함이었더라</div>
+        <div class="verse"><span class="verse-num">21</span> 그 예물은 그에 앞서 보내고 그는 무리 가운데서 밤을 지내다가</div>
+        <div class="verse"><span class="verse-num">22</span> 밤에 일어나 두 아내와 두 여종과 열한 아들을 인도하여 얍복 나루를 건널새</div>
+        <div class="verse"><span class="verse-num">23</span> 그들을 인도하여 시내를 건너가게 하며 그의 소유도 건너가게 하고</div>
+        <div class="verse"><span class="verse-num">24</span> 야곱은 홀로 남았더니 어떤 사람이 날이 새도록 야곱과 씨름하다가</div>
+        <div class="verse"><span class="verse-num">25</span> 자기가 야곱을 이기지 못함을 보고 그가 야곱의 허벅지 관절을 치매 야곱의 허벅지 관절이 그 사람과 씨름할 때에 어긋났더라</div>
+        <div class="verse"><span class="verse-num">26</span> 그가 이르되 날이 새려하니 나로 가게 하라 야곱이 이르되 당신이 내게 축복하지 아니하면 가게 하지 아니하겠나이다</div>
+        <div class="verse"><span class="verse-num">27</span> 그 사람이 그에게 이르되 네 이름이 무엇이냐 그가 이르되 야곱이니이다</div>
+        <div class="verse"><span class="verse-num">28</span> 그가 이르되 네 이름을 다시는 야곱이라 부를 것이 아니요 이스라엘이라 부를 것이니 이는 네가 하나님과 및 사람들과 겨루어 이겼음이니라</div>
+        <div class="verse"><span class="verse-num">29</span> 야곱이 청하여 이르되 당신의 이름을 알려주소서 그 사람이 이르되 어찌하여 내 이름을 묻느냐 하고 거기서 야곱에게 축복한지라</div>
+        <div class="verse"><span class="verse-num">30</span> 그러므로 야곱이 그 곳 이름을 브니엘이라 하였으니 그가 이르기를 내가 하나님과 대면하여 보았으나 내 생명이 보전되었다 함이더라</div>
+        <div class="verse"><span class="verse-num">31</span> 그가 브니엘을 지날 때에 해가 돋았고 그의 허벅다리로 말미암아 절었더라</div>
+        <div class="verse"><span class="verse-num">32</span> 그 사람이 야곱의 허벅지 관절에 있는 둔부의 힘줄을 쳤으므로 이스라엘 사람들이 지금까지 허벅지 관절에 있는 둔부의 힘줄을 먹지 아니하더라</div>
+        </div>
+        <p class="amen-text">
+            이 말씀은 살아계신 하나님의 말씀입니다. 아멘
+        </p>
+    </div>
+
+    <div class="confession-box lords-prayer-box">
+        <div class="confession-title">주기도문</div>
+        하늘에 계신 우리 아버지,<br>
+        아버지의 이름을 거룩하게 하시며 아버지의 나라가 오게 하시며,<br>
+        아버지의 뜻이 하늘에서와 같이 땅에서도 이루어지게 하소서.<br>
+        오늘 우리에게 일용할 양식을 주시고,<br>
+        우리가 우리에게 잘못한 사람을 용서하여 준 것같이 우리 죄를 용서하여 주시고,<br>
+        우리를 시험에 빠지지 않게 하시고 악에서 구하소서.<br>
+        나라와 권능과 영광이 영원히 아버지의 것입니다. 아멘.
+    </div>
+
+    <div class="closing-words">
+        모든 성경은 유익합니다.<br>
+        모든 성경을 모든 가정에서<br>
+        성경 말씀을 읽고 듣게 되면 성경말씀은 마음판에 새겨져 삶이 말씀을 증거할 것입니다.<br>
+        <span class="closing-highlight">성경 한 권이면 충분합니다.</span>
+    </div>
+
+    <div class="footer">
+        &copy; 예수님을 읽다, 예수님을 살다 · 정재학 목사
+    </div>
+
+</div>
+
+    <div class="nav-row"><a href="G007G2528.html">◀ 이전</a><a href="G009G3336.html">다음 ▶</a></div>
+
+
+</div>
+<a class="home-btn" href="index.html">☰ 목록</a>
+<div class="font-ctrl" aria-label="글자 크기">
+    <button type="button" onclick="fontStep(-1)" aria-label="글자 작게">가<small>−</small></button>
+    <span id="fontLv">100%</span>
+    <button type="button" onclick="fontStep(1)" aria-label="글자 크게">가<small>+</small></button>
+</div>
+<script>
+// 글자 크기: 이 기기에 저장되어 다음에 열어도 유지됩니다
+(function(){
+  var LV=[0.85,1,1.15,1.3,1.5], KEY='rj-font', c=document.querySelector('.container');
+  var i=parseInt(localStorage.getItem(KEY)||'1',10); if(!(i>=0&&i<LV.length)) i=1;
+  function apply(){ c.style.zoom=LV[i]; document.getElementById('fontLv').textContent=Math.round(LV[i]*100)+'%'; }
+  window.fontStep=function(d){ i=Math.max(0,Math.min(LV.length-1,i+d)); localStorage.setItem(KEY,i); apply(); };
+  apply();
+})();
+</script>
+
+<script>
+// 성경 듣기: 임시로 기기의 음성 읽기 기능을 사용합니다 (추후 리딩지저스 앱 음성으로 교체 예정)
+function listen(btn, id){
+  const s = window.speechSynthesis;
+  if(!s){ alert('이 기기에서는 음성 읽기를 지원하지 않습니다.'); return; }
+  const wasOn = btn.classList.contains('on');
+  s.cancel(); document.querySelectorAll('.listen-btn.on').forEach(b=>{b.classList.remove('on'); b.textContent='🔊 듣기';});
+  if(wasOn) return;
+  const el = document.getElementById(id);
+  const text = [...el.querySelectorAll('.verse')].map(v=>v.textContent.replace(/^\s*[\d\-]+\s*/,'')).join(' ');
+  const u = new SpeechSynthesisUtterance(text); u.lang='ko-KR'; u.rate=0.95;
+  u.onend = ()=>{btn.classList.remove('on'); btn.textContent='🔊 듣기';};
+  btn.classList.add('on'); btn.textContent='⏹ 멈춤'; s.speak(u);
+}
+</script>
+</body>
+</html>

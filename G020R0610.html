@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>예수님을 읽다, 예수님을 살다 · Reading Jesus 020 · 레위기 6~10장</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+            font-size: 20px; 
+            line-height: 1.9;
+            color: #222222;
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* --- 1. 상단 타이틀 섹션 --- */
+        .header-section {
+            text-align: center;
+            background-color: #1a365d;
+            color: #ffffff;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(26, 54, 93, 0.2);
+        }
+        .header-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 15px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 15px;
+        }
+        .header-section .sub-title {
+            font-size: 22px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin: 8px 0;
+        }
+
+        /* --- 공통 박스 디자인 --- */
+        .confession-box {
+            background-color: #fef8ec;
+            border: 2px solid #f6e0b5;
+            border-left: 8px solid #d69e2e;
+            padding: 20px 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .confession-title {
+            font-weight: 800;
+            color: #975a16;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-decoration: underline;
+            text-underline-position: under;
+        }
+        
+        .lords-prayer-box {
+            background-color: #ebf8ff;
+            border: 2px solid #bee3f8;
+            border-left: 8px solid #3182ce;
+        }
+        .lords-prayer-box .confession-title {
+            color: #2b6cb0;
+        }
+
+        /* --- 2. 찬송가 섹션 --- */
+        .hymn-section {
+            text-align: center;
+            margin: 50px 0;
+            background-color: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .hymn-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .hymn-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 3. 5가지 포인트 섹션 --- */
+        .points-wrapper {
+            background-color: #f0fdf4;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            border: 1px solid #bbf7d0;
+        }
+        .points-main-title {
+            color: #166534;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #86efac;
+            padding-bottom: 15px;
+        }
+        
+        .point-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 6px solid #22c55e;
+            font-size: 20px;
+        }
+        .point-title {
+            display: block;
+            font-weight: 800;
+            color: #15803d;
+            font-size: 22px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0fdf4;
+        }
+        .quote {
+            background-color: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 10px 15px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* --- 도입 문구 --- */
+        .intro-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #2b6cb0;
+            margin: 50px 0;
+            background-color: #ebf8ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* --- 4. 성경 본문 섹션 --- */
+        .bible-section {
+            margin-top: 60px;
+        }
+        .bible-main-title {
+            color: #2c5282;
+            font-size: 28px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chapter-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #c53030;
+            margin: 50px 0 20px 0;
+            background-color: #fff5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 6px solid #c53030;
+        }
+        .verse {
+            margin-bottom: 12px;
+            font-size: 22px; 
+            text-align: justify;
+        }
+        .verse-num {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-weight: bold;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .amen-text {
+            text-align: right;
+            font-weight: 800;
+            font-size: 24px;
+            color: #e53e3e;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #e2e8f0;
+        }
+
+        /* --- 5. 마무리 및 푸터 --- */
+        .closing-words {
+            text-align: center;
+            margin: 60px 0 40px 0;
+            padding: 40px 30px;
+            background-color: #2d3748;
+            color: #f7fafc;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .closing-highlight {
+            color: #ecc94b;
+            font-size: 26px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #718096;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; }
+            .header-section h1 { font-size: 24px; }
+            .header-section .sub-title { font-size: 18px; }
+            .points-main-title { font-size: 22px; }
+            .point-title { font-size: 20px; }
+            .verse { font-size: 20px; }
+        }
+    
+        .header-section .series { font-size: 18px; color: #fbd38d; letter-spacing: 2px; font-weight: 700; margin: 0 0 6px 0; }
+        .hymn-pick { text-align:left; background:#fff; border:1px dashed #a0aec0; border-radius:10px; padding:15px 20px; margin:15px auto 0; max-width:560px; font-size:18px; }
+        .hymn-pick b { color:#2b6cb0; }
+        .hymn-placeholder { margin:15px auto 0; max-width:560px; height:180px; border:2px dashed #cbd5e0; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#a0aec0; font-size:18px; background:#fff; }
+        .help-box { background:#fffaf0; border:2px solid #fbd38d; border-left:8px solid #dd6b20; border-radius:12px; padding:25px 25px; margin:40px 0; }
+        .help-title { font-size:24px; font-weight:800; color:#c05621; margin-bottom:15px; }
+        .help-box p { margin:0 0 16px 0; font-size:21px; text-align:justify; }
+        .help-box p { line-height:1.9; text-align:left; word-break:keep-all; }
+        .help-box .hl { font-weight:800; color:#1a202c; background:linear-gradient(transparent 58%, #fde68a 58%); padding:0 2px; }
+        .help-box .hl-key { font-weight:800; color:#c53030; background:linear-gradient(transparent 58%, #fed7d7 58%); padding:0 2px; }
+        .read-tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+        .rt { font-size:17px; padding:5px 12px; border-radius:20px; background:#fff; border:1px solid #fbd38d; color:#4a5568; }
+        .rt b { margin-right:4px; }
+        .rt.basic b { color:#2b6cb0; }
+        .rt.core { background:#fff5f5; border-color:#feb2b2; }
+        .rt.core b { color:#c53030; }
+        .help-theme { font-size:23px; font-weight:800; color:#1a202c; margin:4px 0 14px; padding-left:12px; border-left:5px solid #dd6b20; line-height:1.5; }
+        .src-note { font-size:15px; color:#718096; text-align:right; margin-top:5px; }
+        .listen-btn { display:inline-block; margin-left:10px; padding:2px 14px; font-size:16px; border-radius:20px; border:1px solid #3182ce; background:#ebf8ff; color:#2b6cb0; cursor:pointer; vertical-align:middle; }
+        .listen-btn.on { background:#3182ce; color:#fff; }
+        .nav-row { display:flex; justify-content:space-between; gap:10px; margin:30px 0 10px; flex-wrap:wrap; }
+        .nav-row a { flex:1; text-align:center; padding:12px; border-radius:10px; background:#edf2f7; color:#1a365d; text-decoration:none; font-weight:700; font-size:18px; }
+        .home-btn { position:fixed; right:16px; bottom:18px; z-index:50; background:#1a365d; color:#fff; text-decoration:none; font-weight:800; font-size:18px; padding:12px 20px; border-radius:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+        .font-ctrl { position:fixed; left:16px; bottom:18px; z-index:50; display:flex; align-items:center; gap:4px; background:#fff; border:1px solid #cbd5e0; border-radius:30px; padding:4px; box-shadow:0 4px 12px rgba(0,0,0,0.18); font-family:inherit; }
+        .font-ctrl button { border:none; background:#edf2f7; color:#1a365d; font-weight:800; font-size:18px; width:48px; height:40px; border-radius:22px; cursor:pointer; font-family:inherit; }
+        .font-ctrl button small { font-size:14px; margin-left:1px; }
+        .font-ctrl span { font-size:13px; color:#4a5568; min-width:40px; text-align:center; }
+        .home-btn:hover { background:#2b6cb0; }
+        body { padding-bottom:70px; }
+        .slides { display:grid; grid-template-columns:1fr; gap:18px; }
+        .slide { border-radius:10px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.12); background:#fff; position:relative; cursor:zoom-in; }
+        .slide img { width:100%; display:block; }
+        .slide .no { position:absolute; top:8px; right:10px; background:rgba(26,54,93,0.85); color:#fff; font-size:14px; padding:2px 10px; border-radius:12px; }
+        .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:99; align-items:center; justify-content:center; flex-direction:column; }
+        .lightbox.show { display:flex; }
+        .lightbox img { max-width:100vw; max-height:85vh; }
+        .lightbox .bar { color:#fff; margin-top:12px; font-size:18px; display:flex; gap:20px; align-items:center; }
+        .lightbox button { font-size:20px; padding:8px 18px; border-radius:8px; border:none; background:#e2e8f0; cursor:pointer; }
+        .sheet-head { background:#ea580c; color:#fff; font-weight:800; font-size:22px; padding:8px 15px; border-radius:6px; margin:35px 0 15px; }
+        .sheet-item { font-size:21px; margin:0 0 18px 0; line-height:2.1; }
+        .blank { display:inline-block; min-width:90px; border-bottom:2px solid #1a365d; text-align:center; color:transparent; cursor:pointer; padding:0 6px; border-radius:4px; background:#f7fafc; }
+        .blank.open { color:#c53030; font-weight:800; background:#fff5f5; }
+        .think { background:#ebf8ff; border-left:8px solid #2b6cb0; border-radius:10px; padding:18px 20px; color:#1e40af; font-weight:700; font-size:21px; margin:25px 0; }
+        .think .t { color:#c53030; font-size:22px; margin-bottom:8px; }
+        .memo { width:100%; box-sizing:border-box; min-height:90px; font-size:18px; padding:10px; border:1px solid #cbd5e0; border-radius:8px; font-family:inherit; margin:6px 0 4px; }
+        .memo-note { font-size:14px; color:#a0aec0; }
+        .week-card { border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin:20px 0; }
+        .week-card h3 { margin:0 0 12px; color:#1a365d; font-size:22px; }
+        .week-card a { display:block; padding:10px 14px; margin:6px 0; border-radius:8px; background:#f7fafc; color:#2d3748; text-decoration:none; font-size:19px; }
+        .week-card a.rj { background:#ebf8ff; font-weight:700; }
+        .week-card a.lj { background:#fff7ed; font-weight:700; }
+        .intro-card { background:#f7fafc; }
+        .intro-head { font-size:20px; font-weight:800; color:#1a365d; margin-bottom:10px; word-break:keep-all; line-height:1.5; }
+        .week-card summary { font-size:21px; font-weight:800; color:#1a365d; cursor:pointer; padding:4px 0; }
+        .week-card[open] summary { margin-bottom:10px; }
+        .week-card a.off { color:#a0aec0; font-weight:400; }
+        .week-card a.off small { font-size:14px; }
+        .week-card a.vid { background:#fff5f5; color:#9b2c2c; font-weight:700; border:1px solid #fed7d7; }
+        .vid-ic { display:inline-block; background:#e53e3e; color:#fff; border-radius:6px; font-size:13px; padding:1px 7px; margin-right:4px; vertical-align:middle; }
+
+        /* ===== 화면 크기 자동 맞춤 (휴대폰 · 태블릿 · PC) ===== */
+        html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+        img { max-width:100%; height:auto; }
+        .verse, .help-box p, .sheet-item, .closing-words, .intro-text, .help-title, .help-theme, .hymn-pick, .think { word-break:keep-all; overflow-wrap:break-word; }
+        .verse { text-align:left; padding-left:44px; text-indent:-44px; }
+        .verse-num { text-indent:0; }
+        /* 휴대폰 (세로) */
+        @media (max-width: 600px) {
+            body { padding:0; font-size:18px; }
+            .container { border-radius:0; box-shadow:none; padding:18px 14px 30px; }
+            .header-section { padding:26px 14px; border-radius:12px; }
+            .header-section h1 { font-size:23px; }
+            .chapter-title { font-size:22px; }
+            .verse { font-size:19px; line-height:1.85; }
+            .help-box { padding:18px 16px; margin:28px 0; border-left-width:6px; }
+            .help-title { font-size:21px; }
+            .help-box p { font-size:19px; }
+            .sheet-item, .think { font-size:19px; }
+            .sheet-head { font-size:20px; }
+            .home-btn { font-size:16px; padding:10px 16px; right:12px; bottom:14px; }
+        }
+        /* 작은 휴대폰 */
+        @media (max-width: 360px) {
+            .verse, .help-box p, .sheet-item { font-size:18px; }
+            .header-section h1 { font-size:21px; }
+        }
+        /* 태블릿 (갤럭시탭 · 아이패드) */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body { padding:20px 16px; }
+            .container { max-width:none; padding:36px 40px; }
+            .verse { font-size:23px; line-height:1.95; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+        /* PC · 태블릿 가로 */
+        @media (min-width: 1025px) {
+            .container { max-width:960px; padding:44px 56px; }
+            .verse { font-size:23px; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <p class="series">READING JESUS 020</p>
+        <h1>예수님을 읽다, 예수님을 살다</h1>
+        <p class="sub-title">찬송가 8장 거룩 거룩 거룩 전능하신 주님</p>
+        <p class="sub-title">레위기 6~10장</p>
+    </div>
+
+    <div class="confession-box">
+        <div class="confession-title">사도신경</div>
+        나는 전능하신 아버지 하나님, 천지의 창조주를 믿습니다.<br>
+        나는 그의 유일하신 아들, 우리 주 예수 그리스도를 믿습니다.<br>
+        그는 성령으로 잉태되어 동정녀 마리아에게서 나시고,<br>
+        본디오 빌라도에게 고난을 받아 십자가에 못 박혀 죽으시고,<br>
+        장사된 지 사흘만에 죽은 자 가운데서 다시 살아나셨으며,<br>
+        하늘에 오르시어 전능하신 아버지 하나님 우편에 앉아 계시다가,<br>
+        거기로 부터 살아있는 자와 죽은 자를 심판하러 오십니다.<br>
+        나는 성령을 믿으며, 거룩한 공교회와 성도의 교제와<br>
+        죄를 용서 받는 것과 몸의 부활과 영생을 믿습니다. 아멘.
+    </div>
+
+    <div class="hymn-section">
+        <div class="hymn-title">찬송가 8장 거룩 거룩 거룩 전능하신 주님</div>
+        <img class="hymn-image" src="img/hymn/008.jpg" alt="찬송가 8장 악보" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.outerHTML='<div class=&quot;hymn-placeholder&quot;>🎼 악보 이미지 자리</div>'}">
+        <img class="hymn-image" src="img/hymn/008-2.jpg" alt="찬송가 8장 악보 2" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+        <img class="hymn-image" src="img/hymn/008-3.jpg" alt="찬송가 8장 악보 3" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+    </div>
+
+    <div class="help-box">
+        <div class="help-title">오늘의 말씀, 레위기 6~10장을 읽기에 도움을 주는 말씀</div>
+        <div class="read-tags"><span class="rt basic"><b>기본읽기</b> 레위기 6~10장</span><span class="rt core"><b>핵심읽기</b> 레위기 10장</span></div>
+        <div class="help-theme">거룩하신 하나님 앞에 서는 제사장</div>
+
+        <p>하나님은 제사장이 지켜야 할 규례를 주십니다. <strong class="hl-key">불은 끊임이 없이 제단 위에 피워 꺼지지 않게 할지니라</strong> 제단의 불이 꺼지지 않듯, <strong class="hl">하나님 앞의 예배와 헌신도 꺼지지 않아야</strong> 합니다.</p>
+        <p><strong class="hl">아론과 그의 아들들</strong>은 7일 동안의 위임식을 통해 제사장으로 세워집니다. 첫 제사를 드리던 날 <strong class="hl-key">여호와의 영광이 온 백성에게 나타나며</strong> 하늘에서 불이 내려와 제물을 사르자, 온 백성은 <strong class="hl">소리 지르며 엎드립니다.</strong></p>
+        <p>그러나 바로 그때 아론의 아들 <strong class="hl">나답과 아비후</strong>가 <strong class="hl-key">여호와께서 명령하시지 아니하신 다른 불</strong>을 담아 분향하다가 죽습니다. 예배는 열심만으로 드리는 것이 아니라 <strong class="hl">하나님이 정하신 길로</strong> 나아가는 것입니다.</p>
+        <p>하나님은 <strong class="hl-key">나는 나를 가까이 하는 자 중에서 내 거룩함을 나타내겠고</strong> 말씀하십니다. 우리는 스스로 하나님께 가까이 갈 수 없습니다. 오직 <strong class="hl">영원한 대제사장 예수 그리스도</strong>를 통하여 담대히 나아갑니다.</p>
+    </div>
+
+    <div class="bible-section">
+        <h2 class="bible-main-title">📖 성경 본문 읽기</h2>
+        <div class="chapter-title">레위기 6장 (1~30절)<button class="listen-btn" onclick="listen(this,'ch6')">🔊 듣기</button></div>
+        <div id="ch6">
+        <div class="verse"><span class="verse-num">1</span> 여호와께서 모세에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">2</span> 누구든지 여호와께 신실하지 못하여 범죄하되 곧 이웃이 맡긴 물건이나 전당물을 속이거나 도둑질하거나 착취하고도 사실을 부인하거나</div>
+        <div class="verse"><span class="verse-num">3</span> 남의 잃은 물건을 줍고도 사실을 부인하여 거짓 맹세하는 등 사람이 이 모든 일 중의 하나라도 행하여 범죄하면</div>
+        <div class="verse"><span class="verse-num">4</span> 이는 죄를 범하였고 죄가 있는 자니 그 훔친 것이나 착취한 것이나 맡은 것이나 잃은 물건을 주운 것이나</div>
+        <div class="verse"><span class="verse-num">5</span> 그 거짓 맹세한 모든 물건을 돌려보내되 곧 그 본래 물건에 오분의 일을 더하여 돌려보낼 것이니 그 죄가 드러나는 날에 그 임자에게 줄 것이요</div>
+        <div class="verse"><span class="verse-num">6</span> 그는 또 그 속건제물을 여호와께 가져갈지니 곧 네가 지정한 가치대로 양 떼 중 흠 없는 숫양을 속건제물을 위하여 제사장에게로 끌고 갈 것이요</div>
+        <div class="verse"><span class="verse-num">7</span> 제사장은 여호와 앞에서 그를 위하여 속죄한즉 그는 무슨 허물이든지 사함을 받으리라</div>
+        <div class="verse"><span class="verse-num">8</span> 여호와께서 모세에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">9</span> 아론과 그의 자손에게 명령하여 이르라 번제의 규례는 이러하니라 번제물은 아침까지 제단 위에 있는 석쇠 위에 두고 제단의 불이 그 위에서 꺼지지 않게 할 것이요</div>
+        <div class="verse"><span class="verse-num">10</span> 제사장은 세마포 긴 옷을 입고 세마포 속바지로 하체를 가리고 제단 위에서 불태운 번제의 재를 가져다가 제단 곁에 두고</div>
+        <div class="verse"><span class="verse-num">11</span> 그 옷을 벗고 다른 옷을 입고 그 재를 진영 바깥 정결한 곳으로 가져갈 것이요</div>
+        <div class="verse"><span class="verse-num">12</span> 제단 위의 불은 항상 피워 꺼지지 않게 할지니 제사장은 아침마다 나무를 그 위에서 태우고 번제물을 그 위에 벌여 놓고 화목제의 기름을 그 위에서 불사를지며</div>
+        <div class="verse"><span class="verse-num">13</span> 불은 끊임이 없이 제단 위에 피워 꺼지지 않게 할지니라</div>
+        <div class="verse"><span class="verse-num">14</span> 소제의 규례는 이러하니라 아론의 자손은 그것을 제단 앞 여호와 앞에 드리되</div>
+        <div class="verse"><span class="verse-num">15</span> 그 소제의 고운 가루 한 움큼과 기름과 소제물 위의 유향을 다 가져다가 기념물로 제단 위에서 불살라 여호와 앞에 향기로운 냄새가 되게 하고</div>
+        <div class="verse"><span class="verse-num">16</span> 그 나머지는 아론과 그의 자손이 먹되 누룩을 넣지 말고 거룩한 곳 회막 뜰에서 먹을지니라</div>
+        <div class="verse"><span class="verse-num">17</span> 그것에 누룩을 넣어 굽지 말라 이는 나의 화제물 중에서 내가 그들에게 주어 그들의 소득이 되게 하는 것이라 속죄제와 속건제 같이 지극히 거룩한즉</div>
+        <div class="verse"><span class="verse-num">18</span> 아론 자손의 남자는 모두 이를 먹을지니 이는 여호와의 화제물 중에서 대대로 그들의 영원한 소득이 됨이라 이를 만지는 자마다 거룩하리라</div>
+        <div class="verse"><span class="verse-num">19</span> 여호와께서 모세에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">20</span> 아론과 그의 자손이 기름 부음을 받는 날에 여호와께 드릴 예물은 이러하니라 고운 가루 십분의 일 에바를 항상 드리는 소제물로 삼아 그 절반은 아침에, 절반은 저녁에 드리되</div>
+        <div class="verse"><span class="verse-num">21</span> 그것을 기름으로 반죽하여 철판에 굽고 기름에 적셔 썰어서 소제로 여호와께 드려 향기로운 냄새가 되게 하라</div>
+        <div class="verse"><span class="verse-num">22</span> 이 소제는 아론의 자손 중 기름 부음을 받고 그를 이어 제사장 된 자가 드릴 것이요 영원한 규례로 여호와께 온전히 불사를 것이니</div>
+        <div class="verse"><span class="verse-num">23</span> 제사장의 모든 소제물은 온전히 불사르고 먹지 말지니라</div>
+        <div class="verse"><span class="verse-num">24</span> 여호와께서 모세에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">25</span> 아론과 그의 아들들에게 말하여 이르라 속죄제의 규례는 이러하니라 속죄제 제물은 지극히 거룩하니 여호와 앞 번제물을 잡는 곳에서 그 속죄제 제물을 잡을 것이요</div>
+        <div class="verse"><span class="verse-num">26</span> 죄를 위하여 제사 드리는 제사장이 그것을 먹되 곧 회막 뜰 거룩한 곳에서 먹을 것이며</div>
+        <div class="verse"><span class="verse-num">27</span> 그 고기에 접촉하는 모든 자는 거룩할 것이며 그 피가 어떤 옷에든지 묻었으면 묻은 그것을 거룩한 곳에서 빨 것이요</div>
+        <div class="verse"><span class="verse-num">28</span> 그 고기를 토기에 삶았으면 그 그릇을 깨뜨릴 것이요 유기에 삶았으면 그 그릇을 닦고 물에 씻을 것이며</div>
+        <div class="verse"><span class="verse-num">29</span> 제사장인 남자는 모두 그것을 먹을지니 그것은 지극히 거룩하니라</div>
+        <div class="verse"><span class="verse-num">30</span> 그러나 피를 가지고 회막에 들어가 성소에서 속죄하게 한 속죄제 제물의 고기는 먹지 못할지니 불사를지니라</div>
+        </div>
+        <div class="chapter-title">레위기 7장 (1~38절)<button class="listen-btn" onclick="listen(this,'ch7')">🔊 듣기</button></div>
+        <div id="ch7">
+        <div class="verse"><span class="verse-num">1</span> 속건제의 규례는 이러하니라 이는 지극히 거룩하니</div>
+        <div class="verse"><span class="verse-num">2</span> 번제물을 잡는 곳에서 속건제의 번제물을 잡을 것이요 제사장은 그 피를 제단 사방에 뿌릴 것이며</div>
+        <div class="verse"><span class="verse-num">3</span> 그 기름을 모두 드리되 곧 그 기름진 꼬리와 내장에 덮인 기름과</div>
+        <div class="verse"><span class="verse-num">4</span> 두 콩팥과 그 위의 기름 곧 허리 쪽에 있는 것과 간에 덮인 꺼풀을 콩팥과 함께 떼어내고</div>
+        <div class="verse"><span class="verse-num">5</span> 제사장은 그것을 다 제단 위에서 불살라 여호와께 화제로 드릴 것이니 이는 속건제니라</div>
+        <div class="verse"><span class="verse-num">6</span> 제사장인 남자는 모두 그것을 먹되 거룩한 곳에서 먹을지니라 그것은 지극히 거룩하니라</div>
+        <div class="verse"><span class="verse-num">7</span> 속죄제와 속건제는 규례가 같으니 그 제물은 속죄하는 제사장에게로 돌아갈 것이요</div>
+        <div class="verse"><span class="verse-num">8</span> 사람을 위하여 번제를 드리는 제사장 곧 그 제사장은 그 드린 번제물의 가죽을 자기가 가질 것이며</div>
+        <div class="verse"><span class="verse-num">9</span> 화덕에 구운 소제물과 냄비에나 철판에서 만든 소제물은 모두 그 드린 제사장에게로 돌아갈 것이니</div>
+        <div class="verse"><span class="verse-num">10</span> 소제물은 기름 섞은 것이나 마른 것이나 모두 아론의 모든 자손이 균등하게 분배할 것이니라</div>
+        <div class="verse"><span class="verse-num">11</span> 여호와께 드릴 화목제물의 규례는 이러하니라</div>
+        <div class="verse"><span class="verse-num">12</span> 만일 그것을 감사함으로 드리려면 기름 섞은 무교병과 기름 바른 무교전병과 고운 가루에 기름 섞어 구운 과자를 그 감사제물과 함께 드리고</div>
+        <div class="verse"><span class="verse-num">13</span> 또 유교병을 화목제의 감사제물과 함께 그 예물로 드리되</div>
+        <div class="verse"><span class="verse-num">14</span> 그 전체의 예물 중에서 하나씩 여호와께 거제로 드리고 그것을 화목제의 피를 뿌린 제사장들에게로 돌릴지니라</div>
+        <div class="verse"><span class="verse-num">15</span> 감사함으로 드리는 화목제물의 고기는 드리는 그 날에 먹을 것이요 조금이라도 이튿날 아침까지 두지 말 것이니라</div>
+        <div class="verse"><span class="verse-num">16</span> 그러나 그의 예물의 제물이 서원이나 자원하는 것이면 그 제물을 드린 날에 먹을 것이요 그 남은 것은 이튿날에도 먹되</div>
+        <div class="verse"><span class="verse-num">17</span> 그 제물의 고기가 셋째 날까지 남았으면 불사를지니</div>
+        <div class="verse"><span class="verse-num">18</span> 만일 그 화목제물의 고기를 셋째 날에 조금이라도 먹으면 그 제사는 기쁘게 받아들여지지 않을 것이라 드린 자에게도 예물답게 되지 못하고 도리어 가증한 것이 될 것이며 그것을 먹는 자는 그 죄를 짊어지리라</div>
+        <div class="verse"><span class="verse-num">19</span> 그 고기가 부정한 물건에 접촉되었으면 먹지 말고 불사를 것이라 그 고기는 깨끗한 자만 먹을 것이니</div>
+        <div class="verse"><span class="verse-num">20</span> 만일 몸이 부정한 자가 여호와께 속한 화목제물의 고기를 먹으면 그 사람은 자기 백성 중에서 끊어지리라</div>
+        <div class="verse"><span class="verse-num">21</span> 만일 누구든지 부정한 것 곧 사람의 부정이나 부정한 짐승이나 부정하고 가증한 무슨 물건을 만지고 여호와께 속한 화목제물의 고기를 먹으면 그 사람도 자기 백성 중에서 끊어지리라</div>
+        <div class="verse"><span class="verse-num">22</span> 여호와께서 모세에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">23</span> 이스라엘 자손에게 말하여 이르라 너희는 소나 양이나 염소의 기름을 먹지 말 것이요</div>
+        <div class="verse"><span class="verse-num">24</span> 스스로 죽은 것의 기름이나 짐승에게 찢긴 것의 기름은 다른 데는 쓰려니와 결단코 먹지는 말지니라</div>
+        <div class="verse"><span class="verse-num">25</span> 사람이 여호와께 화제로 드리는 제물의 기름을 먹으면 그 먹는 자는 자기 백성 중에서 끊어지리라</div>
+        <div class="verse"><span class="verse-num">26</span> 너희가 사는 모든 곳에서 새나 짐승의 피나 무슨 피든지 먹지 말라</div>
+        <div class="verse"><span class="verse-num">27</span> 무슨 피든지 먹는 사람이 있으면 그 사람은 다 자기 백성 중에서 끊어지리라</div>
+        <div class="verse"><span class="verse-num">28</span> 여호와께서 모세에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">29</span> 이스라엘 자손에게 말하여 이르라 화목제물을 여호와께 드리려는 자는 그 화목제물 중에서 그의 예물을 여호와께 가져오되</div>
+        <div class="verse"><span class="verse-num">30</span> 여호와의 화제물은 그 사람이 자기 손으로 가져올지니 곧 그 제물의 기름과 가슴을 가져올 것이요 제사장은 그 가슴을 여호와 앞에 흔들어 요제를 삼고</div>
+        <div class="verse"><span class="verse-num">31</span> 그 기름은 제단 위에서 불사를 것이며 가슴은 아론과 그의 자손에게 돌릴 것이며</div>
+        <div class="verse"><span class="verse-num">32</span> 또 너희는 그 화목제물의 오른쪽 뒷다리를 제사장에게 주어 거제를 삼을지니</div>
+        <div class="verse"><span class="verse-num">33</span> 아론의 자손 중에서 화목제물의 피와 기름을 드리는 자는 그 오른쪽 뒷다리를 자기의 소득으로 삼을 것이니라</div>
+        <div class="verse"><span class="verse-num">34</span> 내가 이스라엘 자손의 화목제물 중에서 그 흔든 가슴과 든 뒷다리를 가져다가 제사장 아론과 그의 자손에게 주었나니 이는 이스라엘 자손에게서 받을 영원한 소득이니라</div>
+        <div class="verse"><span class="verse-num">35</span> 이는 여호와의 화제물 중에서 아론에게 돌릴 것과 그의 아들들에게 돌릴 것이니 그들을 세워 여호와의 제사장의 직분을 행하게 한 날</div>
+        <div class="verse"><span class="verse-num">36</span> 곧 그들에게 기름 부은 날에 여호와께서 명령하사 이스라엘 자손 중에서 그들에게 돌리게 하신 것이라 대대로 영원히 받을 소득이니라</div>
+        <div class="verse"><span class="verse-num">37</span> 이는 번제와 소제와 속죄제와 속건제와 위임식과 화목제의 규례라</div>
+        <div class="verse"><span class="verse-num">38</span> 여호와께서 시내 광야에서 이스라엘 자손에게 그 예물을 여호와께 드리라 명령하신 날에 시내 산에서 이같이 모세에게 명령하셨더라</div>
+        </div>
+        <div class="chapter-title">레위기 8장 (1~36절)<button class="listen-btn" onclick="listen(this,'ch8')">🔊 듣기</button></div>
+        <div id="ch8">
+        <div class="verse"><span class="verse-num">1</span> 여호와께서 모세에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">2</span> 너는 아론과 그의 아들들과 함께 그 의복과 관유와 속죄제의 수송아지와 숫양 두 마리와 무교병 한 광주리를 가지고</div>
+        <div class="verse"><span class="verse-num">3</span> 온 회중을 회막 문에 모으라</div>
+        <div class="verse"><span class="verse-num">4</span> 모세가 여호와께서 자기에게 명령하신 대로 하매 회중이 회막 문에 모인지라</div>
+        <div class="verse"><span class="verse-num">5</span> 모세가 회중에게 이르되 여호와께서 행하라고 명령하신 것이 이러하니라 하고</div>
+        <div class="verse"><span class="verse-num">6</span> 모세가 아론과 그의 아들들을 데려다가 물로 그들을 씻기고</div>
+        <div class="verse"><span class="verse-num">7</span> 아론에게 속옷을 입히며 띠를 띠우고 겉옷을 입히며 에봇을 걸쳐 입히고 에봇의 장식 띠를 띠워서 에봇을 몸에 매고</div>
+        <div class="verse"><span class="verse-num">8</span> 흉패를 붙이고 흉패에 우림과 둠밈을 넣고</div>
+        <div class="verse"><span class="verse-num">9</span> 그의 머리에 관을 씌우고 그 관 위 전면에 금 패를 붙이니 곧 거룩한 관이라 여호와께서 모세에게 명령하신 것과 같았더라</div>
+        <div class="verse"><span class="verse-num">10</span> 모세가 관유를 가져다가 성막과 그 안에 있는 모든 것에 발라 거룩하게 하고</div>
+        <div class="verse"><span class="verse-num">11</span> 또 제단에 일곱 번 뿌리고 또 그 제단과 그 모든 기구와 물두멍과 그 받침에 발라 거룩하게 하고</div>
+        <div class="verse"><span class="verse-num">12</span> 또 관유를 아론의 머리에 붓고 그에게 발라 거룩하게 하고</div>
+        <div class="verse"><span class="verse-num">13</span> 모세가 또 아론의 아들들을 데려다가 그들에게 속옷을 입히고 띠를 띠우며 관을 씌웠으니 여호와께서 모세에게 명령하신 것과 같았더라</div>
+        <div class="verse"><span class="verse-num">14</span> 모세가 또 속죄제의 수송아지를 끌어오니 아론과 그의 아들들이 그 속죄제의 수송아지 머리에 안수하매</div>
+        <div class="verse"><span class="verse-num">15</span> 모세가 잡고 그 피를 가져다가 손가락으로 그 피를 제단의 네 귀퉁이 뿔에 발라 제단을 깨끗하게 하고 그 피는 제단 밑에 쏟아 제단을 속하여 거룩하게 하고</div>
+        <div class="verse"><span class="verse-num">16</span> 또 내장에 덮인 모든 기름과 간 꺼풀과 두 콩팥과 그 기름을 가져다가 모세가 제단 위에 불사르고</div>
+        <div class="verse"><span class="verse-num">17</span> 그 수송아지 곧 그 가죽과 고기와 똥은 진영 밖에서 불살랐으니 여호와께서 모세에게 명령하심과 같았더라</div>
+        <div class="verse"><span class="verse-num">18</span> 또 번제의 숫양을 드릴새 아론과 그의 아들들이 그 숫양의 머리에 안수하매</div>
+        <div class="verse"><span class="verse-num">19</span> 모세가 잡아 그 피를 제단 사방에 뿌리고</div>
+        <div class="verse"><span class="verse-num">20</span> 그 숫양의 각을 뜨고 모세가 그 머리와 각 뜬 것과 기름을 불사르고</div>
+        <div class="verse"><span class="verse-num">21</span> 물로 내장과 정강이들을 씻고 모세가 그 숫양의 전부를 제단 위에서 불사르니 이는 향기로운 냄새를 위하여 드리는 번제로 여호와께 드리는 화제라 여호와께서 모세에게 명령하심과 같았더라</div>
+        <div class="verse"><span class="verse-num">22</span> 또 다른 숫양 곧 위임식의 숫양을 드릴새 아론과 그의 아들들이 그 숫양의 머리에 안수하매</div>
+        <div class="verse"><span class="verse-num">23</span> 모세가 잡고 그 피를 가져다가 아론의 오른쪽 귓부리와 그의 오른쪽 엄지 손가락과 그의 오른쪽 엄지 발가락에 바르고</div>
+        <div class="verse"><span class="verse-num">24</span> 아론의 아들들을 데려다가 모세가 그 오른쪽 귓부리와 그들의 손의 오른쪽 엄지 손가락과 그들의 발의 오른쪽 엄지 발가락에 그 피를 바르고 또 모세가 그 피를 제단 사방에 뿌리고</div>
+        <div class="verse"><span class="verse-num">25</span> 그가 또 그 기름과 기름진 꼬리와 내장에 덮인 모든 기름과 간 꺼풀과 두 콩팥과 그 기름과 오른쪽 뒷다리를 떼어내고</div>
+        <div class="verse"><span class="verse-num">26</span> 여호와 앞 무교병 광주리에서 무교병 한 개와 기름 섞은 떡 한 개와 전병 한 개를 가져다가 그 기름 위에와 오른쪽 뒷다리 위에 놓아</div>
+        <div class="verse"><span class="verse-num">27</span> 그 전부를 아론의 손과 그의 아들들의 손에 두어 여호와 앞에 흔들어 요제를 삼게 하고</div>
+        <div class="verse"><span class="verse-num">28</span> 모세가 그것을 그들의 손에서 가져다가 제단 위에 있는 번제물 위에 불사르니 이는 향기로운 냄새를 위하여 드리는 위임식 제사로 여호와께 드리는 화제라</div>
+        <div class="verse"><span class="verse-num">29</span> 이에 모세가 그 가슴을 가져다가 여호와 앞에 흔들어 요제를 삼았으니 이는 위임식에서 잡은 숫양 중 모세의 몫이라 여호와께서 모세에게 명령하심과 같았더라</div>
+        <div class="verse"><span class="verse-num">30</span> 모세가 관유와 제단 위의 피를 가져다가 아론과 그의 옷과 그의 아들들과 그의 아들들의 옷에 뿌려서 아론과 그의 옷과 그의 아들들과 그의 아들들의 옷을 거룩하게 하고</div>
+        <div class="verse"><span class="verse-num">31</span> 모세가 아론과 그의 아들들에게 이르되 내게 이미 명령하시기를 아론과 그의 아들들은 먹으라 하셨은즉 너희는 회막 문에서 그 고기를 삶아 위임식 광주리 안의 떡과 아울러 그 곳에서 먹고</div>
+        <div class="verse"><span class="verse-num">32</span> 고기와 떡의 나머지는 불사를지며</div>
+        <div class="verse"><span class="verse-num">33</span> 위임식은 이레 동안 행하나니 위임식이 끝나는 날까지 이레 동안은 회막 문에 나가지 말라</div>
+        <div class="verse"><span class="verse-num">34</span> 오늘 행한 것은 여호와께서 너희를 위하여 속죄하게 하시려고 명령하신 것이니</div>
+        <div class="verse"><span class="verse-num">35</span> 너희는 칠 주야를 회막 문에 머물면서 여호와께서 지키라고 하신 것을 지키라 그리하면 사망을 면하리라 내가 이같이 명령을 받았느니라</div>
+        <div class="verse"><span class="verse-num">36</span> 아론과 그의 아들들이 여호와께서 모세를 통하여 명령하신 모든 일을 준행하니라</div>
+        </div>
+        <div class="chapter-title">레위기 9장 (1~24절)<button class="listen-btn" onclick="listen(this,'ch9')">🔊 듣기</button></div>
+        <div id="ch9">
+        <div class="verse"><span class="verse-num">1</span> 여덟째 날에 모세가 아론과 그의 아들들과 이스라엘 장로들을 불러다가</div>
+        <div class="verse"><span class="verse-num">2</span> 아론에게 이르되 속죄제를 위하여 흠 없는 송아지를 가져오고 번제를 위하여 흠 없는 숫양을 여호와 앞에 가져다 드리고</div>
+        <div class="verse"><span class="verse-num">3</span> 이스라엘 자손에게 말하여 이르기를 너희는 속죄제를 위하여 숫염소를 가져오고 또 번제를 위하여 일 년 되고 흠 없는 송아지와 어린 양을 가져오고</div>
+        <div class="verse"><span class="verse-num">4</span> 또 화목제를 위하여 여호와 앞에 드릴 수소와 숫양을 가져오고 또 기름 섞은 소제물을 가져오라 하라 오늘 여호와께서 너희에게 나타나실 것임이니라 하매</div>
+        <div class="verse"><span class="verse-num">5</span> 그들이 모세가 명령한 모든 것을 회막 앞으로 가져오고 온 회중이 나아와 여호와 앞에 선지라</div>
+        <div class="verse"><span class="verse-num">6</span> 모세가 이르되 이는 여호와께서 너희에게 하라고 명령하신 것이니 여호와의 영광이 너희에게 나타나리라</div>
+        <div class="verse"><span class="verse-num">7</span> 모세가 또 아론에게 이르되 너는 제단에 나아가 네 속죄제와 네 번제를 드려서 너를 위하여, 백성을 위하여 속죄하고 또 백성의 예물을 드려서 그들을 위하여 속죄하되 여호와의 명령대로 하라</div>
+        <div class="verse"><span class="verse-num">8</span> 이에 아론이 제단에 나아가 자기를 위한 속죄제 송아지를 잡으매</div>
+        <div class="verse"><span class="verse-num">9</span> 아론의 아들들이 그 피를 아론에게 가져오니 아론이 손가락으로 그 피를 찍어 제단 뿔들에 바르고 그 피는 제단 밑에 쏟고</div>
+        <div class="verse"><span class="verse-num">10</span> 그 속죄제물의 기름과 콩팥과 간 꺼풀을 제단 위에서 불사르니 여호와께서 모세에게 명령하심과 같았고</div>
+        <div class="verse"><span class="verse-num">11</span> 그 고기와 가죽은 진영 밖에서 불사르니라</div>
+        <div class="verse"><span class="verse-num">12</span> 아론이 또 번제물을 잡으매 아론의 아들들이 그 피를 그에게로 가져오니 그가 그 피를 제단 사방에 뿌리고</div>
+        <div class="verse"><span class="verse-num">13</span> 그들이 또 번제의 제물 곧 그의 각과 머리를 그에게로 가져오매 그가 제단 위에서 불사르고</div>
+        <div class="verse"><span class="verse-num">14</span> 또 내장과 정강이는 씻어서 단 위에 있는 번제물 위에서 불사르니라</div>
+        <div class="verse"><span class="verse-num">15</span> 그가 또 백성의 예물을 드리되 곧 백성을 위한 속죄제의 염소를 가져다가 잡아 전과 같이 죄를 위하여 드리고</div>
+        <div class="verse"><span class="verse-num">16</span> 또 번제물을 드리되 규례대로 드리고</div>
+        <div class="verse"><span class="verse-num">17</span> 또 소제를 드리되 그 중에서 그의 손에 한 움큼을 채워서 아침 번제물에 더하여 제단 위에서 불사르고</div>
+        <div class="verse"><span class="verse-num">18</span> 또 백성을 위하는 화목제물의 수소와 숫양을 잡으매 아론의 아들들이 그 피를 그에게로 가져오니 그가 제단 사방에 뿌리고</div>
+        <div class="verse"><span class="verse-num">19</span> 그들이 또 수소와 숫양의 기름과 기름진 꼬리와 내장에 덮인 것과 콩팥과 간 꺼풀을 아론에게로 가져다가</div>
+        <div class="verse"><span class="verse-num">20</span> 그 기름을 가슴들 위에 놓으매 아론이 그 기름을 제단 위에서 불사르고</div>
+        <div class="verse"><span class="verse-num">21</span> 가슴들과 오른쪽 뒷다리를 그가 여호와 앞에 요제로 흔드니 모세가 명령한 것과 같았더라</div>
+        <div class="verse"><span class="verse-num">22</span> 아론이 백성을 향하여 손을 들어 축복함으로 속죄제와 번제와 화목제를 마치고 내려오니라</div>
+        <div class="verse"><span class="verse-num">23</span> 모세와 아론이 회막에 들어갔다가 나와서 백성에게 축복하매 여호와의 영광이 온 백성에게 나타나며</div>
+        <div class="verse"><span class="verse-num">24</span> 불이 여호와 앞에서 나와 제단 위의 번제물과 기름을 사른지라 온 백성이 이를 보고 소리 지르며 엎드렸더라</div>
+        </div>
+        <div class="chapter-title">레위기 10장 (1~20절)<button class="listen-btn" onclick="listen(this,'ch10')">🔊 듣기</button></div>
+        <div id="ch10">
+        <div class="verse"><span class="verse-num">1</span> 아론의 아들 나답과 아비후가 각기 향로를 가져다가 여호와께서 명령하시지 아니하신 다른 불을 담아 여호와 앞에 분향하였더니</div>
+        <div class="verse"><span class="verse-num">2</span> 불이 여호와 앞에서 나와 그들을 삼키매 그들이 여호와 앞에서 죽은지라</div>
+        <div class="verse"><span class="verse-num">3</span> 모세가 아론에게 이르되 이는 여호와의 말씀이라 이르시기를 나는 나를 가까이 하는 자 중에서 내 거룩함을 나타내겠고 온 백성 앞에서 내 영광을 나타내리라 하셨느니라 아론이 잠잠하니</div>
+        <div class="verse"><span class="verse-num">4</span> 모세가 아론의 삼촌 웃시엘의 아들 미사엘과 엘사반을 불러 그들에게 이르되 나아와 너희 형제들을 성소 앞에서 진영 밖으로 메고 나가라 하매</div>
+        <div class="verse"><span class="verse-num">5</span> 그들이 나와 모세가 말한 대로 그들을 옷 입은 채 진영 밖으로 메어 내니</div>
+        <div class="verse"><span class="verse-num">6</span> 모세가 아론과 그의 아들 엘르아살과 이다말에게 이르되 너희는 머리를 풀거나 옷을 찢지 말라 그리하여 너희가 죽음을 면하고 여호와의 진노가 온 회중에게 미침을 면하게 하라 오직 너희 형제 이스라엘 온 족속은 여호와께서 치신 불로 말미암아 슬퍼할 것이니라</div>
+        <div class="verse"><span class="verse-num">7</span> 여호와의 관유가 너희에게 있은즉 너희는 회막 문에 나가지 말라 그리하면 죽음을 면하리라 그들이 모세의 말대로 하니라</div>
+        <div class="verse"><span class="verse-num">8</span> 여호와께서 아론에게 말씀하여 이르시되</div>
+        <div class="verse"><span class="verse-num">9</span> 너와 네 자손들이 회막에 들어갈 때에는 포도주나 독주를 마시지 말라 그리하여 너희 죽음을 면하라 이는 너희 대대로 지킬 영영한 규례라</div>
+        <div class="verse"><span class="verse-num">10</span> 그리하여야 너희가 거룩하고 속된 것을 분별하며 부정하고 정한 것을 분별하고</div>
+        <div class="verse"><span class="verse-num">11</span> 또 나 여호와가 모세를 통하여 모든 규례를 이스라엘 자손에게 가르치리라</div>
+        <div class="verse"><span class="verse-num">12</span> 모세가 아론과 그 남은 아들 엘르아살에게와 이다말에게 이르되 여호와께 드린 화제물 중 소제의 남은 것은 지극히 거룩하니 너희는 그것을 취하여 누룩을 넣지 말고 제단 곁에서 먹되</div>
+        <div class="verse"><span class="verse-num">13</span> 이는 여호와의 화제물 중 네 소득과 네 아들들의 소득인즉 너희는 그것을 거룩한 곳에서 먹으라 내가 명령을 받았느니라</div>
+        <div class="verse"><span class="verse-num">14</span> 흔든 가슴과 들어올린 뒷다리는 너와 네 자녀가 너와 함께 정결한 곳에서 먹을지니 이는 이스라엘 자손의 화목제물 중에서 네 소득과 네 아들들의 소득으로 주신 것임이니라</div>
+        <div class="verse"><span class="verse-num">15</span> 그 들어올린 뒷다리와 흔든 가슴을 화제물의 기름과 함께 가져다가 여호와 앞에 흔들어 요제를 삼을지니 이는 여호와의 명령대로 너와 네 자손의 영원한 소득이니라</div>
+        <div class="verse"><span class="verse-num">16</span> 모세가 속죄제 드린 염소를 찾은즉 이미 불살랐는지라 그가 아론의 남은 아들 엘르아살과 이다말에게 노하여 이르되</div>
+        <div class="verse"><span class="verse-num">17</span> 이 속죄제물은 지극히 거룩하거늘 너희가 어찌하여 거룩한 곳에서 먹지 아니하였느냐 이는 너희로 회중의 죄를 담당하여 그들을 위하여 여호와 앞에 속죄하게 하려고 너희에게 주신 것이니라</div>
+        <div class="verse"><span class="verse-num">18</span> 그 피는 성소에 들여오지 아니하는 것이었으니 그 제물은 너희가 내가 명령한 대로 거룩한 곳에서 먹었어야 했을 것이니라</div>
+        <div class="verse"><span class="verse-num">19</span> 아론이 모세에게 이르되 오늘 그들이 그 속죄제와 번제를 여호와께 드렸어도 이런 일이 내게 임하였거늘 오늘 내가 속죄제물을 먹었더라면 여호와께서 어찌 좋게 여기셨으리요</div>
+        <div class="verse"><span class="verse-num">20</span> 모세가 그 말을 듣고 좋게 여겼더라</div>
+        </div>
+        <p class="amen-text">
+            이 말씀은 살아계신 하나님의 말씀입니다. 아멘
+        </p>
+    </div>
+
+    <div class="confession-box lords-prayer-box">
+        <div class="confession-title">주기도문</div>
+        하늘에 계신 우리 아버지,<br>
+        아버지의 이름을 거룩하게 하시며 아버지의 나라가 오게 하시며,<br>
+        아버지의 뜻이 하늘에서와 같이 땅에서도 이루어지게 하소서.<br>
+        오늘 우리에게 일용할 양식을 주시고,<br>
+        우리가 우리에게 잘못한 사람을 용서하여 준 것같이 우리 죄를 용서하여 주시고,<br>
+        우리를 시험에 빠지지 않게 하시고 악에서 구하소서.<br>
+        나라와 권능과 영광이 영원히 아버지의 것입니다. 아멘.
+    </div>
+
+    <div class="closing-words">
+        모든 성경은 유익합니다.<br>
+        모든 성경을 모든 가정에서<br>
+        성경 말씀을 읽고 듣게 되면 성경말씀은 마음판에 새겨져 삶이 말씀을 증거할 것입니다.<br>
+        <span class="closing-highlight">성경 한 권이면 충분합니다.</span>
+    </div>
+
+    <div class="footer">
+        &copy; 예수님을 읽다, 예수님을 살다 · 정재학 목사
+    </div>
+
+</div>
+
+    <div class="nav-row"><a href="G019R0105.html">◀ 이전</a><a href="G021R1115.html">다음 ▶</a></div>
+
+
+</div>
+<a class="home-btn" href="index.html">☰ 목록</a>
+<div class="font-ctrl" aria-label="글자 크기">
+    <button type="button" onclick="fontStep(-1)" aria-label="글자 작게">가<small>−</small></button>
+    <span id="fontLv">100%</span>
+    <button type="button" onclick="fontStep(1)" aria-label="글자 크게">가<small>+</small></button>
+</div>
+<script>
+// 글자 크기: 이 기기에 저장되어 다음에 열어도 유지됩니다
+(function(){
+  var LV=[0.85,1,1.15,1.3,1.5], KEY='rj-font', c=document.querySelector('.container');
+  var i=parseInt(localStorage.getItem(KEY)||'1',10); if(!(i>=0&&i<LV.length)) i=1;
+  function apply(){ c.style.zoom=LV[i]; document.getElementById('fontLv').textContent=Math.round(LV[i]*100)+'%'; }
+  window.fontStep=function(d){ i=Math.max(0,Math.min(LV.length-1,i+d)); localStorage.setItem(KEY,i); apply(); };
+  apply();
+})();
+</script>
+
+<script>
+// 성경 듣기: 임시로 기기의 음성 읽기 기능을 사용합니다 (추후 리딩지저스 앱 음성으로 교체 예정)
+function listen(btn, id){
+  const s = window.speechSynthesis;
+  if(!s){ alert('이 기기에서는 음성 읽기를 지원하지 않습니다.'); return; }
+  const wasOn = btn.classList.contains('on');
+  s.cancel(); document.querySelectorAll('.listen-btn.on').forEach(b=>{b.classList.remove('on'); b.textContent='🔊 듣기';});
+  if(wasOn) return;
+  const el = document.getElementById(id);
+  const text = [...el.querySelectorAll('.verse')].map(v=>v.textContent.replace(/^\s*[\d\-]+\s*/,'')).join(' ');
+  const u = new SpeechSynthesisUtterance(text); u.lang='ko-KR'; u.rate=0.95;
+  u.onend = ()=>{btn.classList.remove('on'); btn.textContent='🔊 듣기';};
+  btn.classList.add('on'); btn.textContent='⏹ 멈춤'; s.speak(u);
+}
+</script>
+</body>
+</html>

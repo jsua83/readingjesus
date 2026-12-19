@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>예수님을 읽다, 예수님을 살다 · Reading Jesus 044 · 사사기 5~8장</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+            font-size: 20px; 
+            line-height: 1.9;
+            color: #222222;
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* --- 1. 상단 타이틀 섹션 --- */
+        .header-section {
+            text-align: center;
+            background-color: #1a365d;
+            color: #ffffff;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(26, 54, 93, 0.2);
+        }
+        .header-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 15px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 15px;
+        }
+        .header-section .sub-title {
+            font-size: 22px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin: 8px 0;
+        }
+
+        /* --- 공통 박스 디자인 --- */
+        .confession-box {
+            background-color: #fef8ec;
+            border: 2px solid #f6e0b5;
+            border-left: 8px solid #d69e2e;
+            padding: 20px 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .confession-title {
+            font-weight: 800;
+            color: #975a16;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-decoration: underline;
+            text-underline-position: under;
+        }
+        
+        .lords-prayer-box {
+            background-color: #ebf8ff;
+            border: 2px solid #bee3f8;
+            border-left: 8px solid #3182ce;
+        }
+        .lords-prayer-box .confession-title {
+            color: #2b6cb0;
+        }
+
+        /* --- 2. 찬송가 섹션 --- */
+        .hymn-section {
+            text-align: center;
+            margin: 50px 0;
+            background-color: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .hymn-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .hymn-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 3. 5가지 포인트 섹션 --- */
+        .points-wrapper {
+            background-color: #f0fdf4;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            border: 1px solid #bbf7d0;
+        }
+        .points-main-title {
+            color: #166534;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #86efac;
+            padding-bottom: 15px;
+        }
+        
+        .point-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 6px solid #22c55e;
+            font-size: 20px;
+        }
+        .point-title {
+            display: block;
+            font-weight: 800;
+            color: #15803d;
+            font-size: 22px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0fdf4;
+        }
+        .quote {
+            background-color: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 10px 15px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* --- 도입 문구 --- */
+        .intro-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #2b6cb0;
+            margin: 50px 0;
+            background-color: #ebf8ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* --- 4. 성경 본문 섹션 --- */
+        .bible-section {
+            margin-top: 60px;
+        }
+        .bible-main-title {
+            color: #2c5282;
+            font-size: 28px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chapter-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #c53030;
+            margin: 50px 0 20px 0;
+            background-color: #fff5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 6px solid #c53030;
+        }
+        .verse {
+            margin-bottom: 12px;
+            font-size: 22px; 
+            text-align: justify;
+        }
+        .verse-num {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-weight: bold;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .amen-text {
+            text-align: right;
+            font-weight: 800;
+            font-size: 24px;
+            color: #e53e3e;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #e2e8f0;
+        }
+
+        /* --- 5. 마무리 및 푸터 --- */
+        .closing-words {
+            text-align: center;
+            margin: 60px 0 40px 0;
+            padding: 40px 30px;
+            background-color: #2d3748;
+            color: #f7fafc;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .closing-highlight {
+            color: #ecc94b;
+            font-size: 26px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #718096;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; }
+            .header-section h1 { font-size: 24px; }
+            .header-section .sub-title { font-size: 18px; }
+            .points-main-title { font-size: 22px; }
+            .point-title { font-size: 20px; }
+            .verse { font-size: 20px; }
+        }
+    
+        .header-section .series { font-size: 18px; color: #fbd38d; letter-spacing: 2px; font-weight: 700; margin: 0 0 6px 0; }
+        .hymn-pick { text-align:left; background:#fff; border:1px dashed #a0aec0; border-radius:10px; padding:15px 20px; margin:15px auto 0; max-width:560px; font-size:18px; }
+        .hymn-pick b { color:#2b6cb0; }
+        .hymn-placeholder { margin:15px auto 0; max-width:560px; height:180px; border:2px dashed #cbd5e0; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#a0aec0; font-size:18px; background:#fff; }
+        .help-box { background:#fffaf0; border:2px solid #fbd38d; border-left:8px solid #dd6b20; border-radius:12px; padding:25px 25px; margin:40px 0; }
+        .help-title { font-size:24px; font-weight:800; color:#c05621; margin-bottom:15px; }
+        .help-box p { margin:0 0 16px 0; font-size:21px; text-align:justify; }
+        .help-box p { line-height:1.9; text-align:left; word-break:keep-all; }
+        .help-box .hl { font-weight:800; color:#1a202c; background:linear-gradient(transparent 58%, #fde68a 58%); padding:0 2px; }
+        .help-box .hl-key { font-weight:800; color:#c53030; background:linear-gradient(transparent 58%, #fed7d7 58%); padding:0 2px; }
+        .read-tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+        .rt { font-size:17px; padding:5px 12px; border-radius:20px; background:#fff; border:1px solid #fbd38d; color:#4a5568; }
+        .rt b { margin-right:4px; }
+        .rt.basic b { color:#2b6cb0; }
+        .rt.core { background:#fff5f5; border-color:#feb2b2; }
+        .rt.core b { color:#c53030; }
+        .help-theme { font-size:23px; font-weight:800; color:#1a202c; margin:4px 0 14px; padding-left:12px; border-left:5px solid #dd6b20; line-height:1.5; }
+        .src-note { font-size:15px; color:#718096; text-align:right; margin-top:5px; }
+        .listen-btn { display:inline-block; margin-left:10px; padding:2px 14px; font-size:16px; border-radius:20px; border:1px solid #3182ce; background:#ebf8ff; color:#2b6cb0; cursor:pointer; vertical-align:middle; }
+        .listen-btn.on { background:#3182ce; color:#fff; }
+        .nav-row { display:flex; justify-content:space-between; gap:10px; margin:30px 0 10px; flex-wrap:wrap; }
+        .nav-row a { flex:1; text-align:center; padding:12px; border-radius:10px; background:#edf2f7; color:#1a365d; text-decoration:none; font-weight:700; font-size:18px; }
+        .home-btn { position:fixed; right:16px; bottom:18px; z-index:50; background:#1a365d; color:#fff; text-decoration:none; font-weight:800; font-size:18px; padding:12px 20px; border-radius:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+        .font-ctrl { position:fixed; left:16px; bottom:18px; z-index:50; display:flex; align-items:center; gap:4px; background:#fff; border:1px solid #cbd5e0; border-radius:30px; padding:4px; box-shadow:0 4px 12px rgba(0,0,0,0.18); font-family:inherit; }
+        .font-ctrl button { border:none; background:#edf2f7; color:#1a365d; font-weight:800; font-size:18px; width:48px; height:40px; border-radius:22px; cursor:pointer; font-family:inherit; }
+        .font-ctrl button small { font-size:14px; margin-left:1px; }
+        .font-ctrl span { font-size:13px; color:#4a5568; min-width:40px; text-align:center; }
+        .home-btn:hover { background:#2b6cb0; }
+        body { padding-bottom:70px; }
+        .slides { display:grid; grid-template-columns:1fr; gap:18px; }
+        .slide { border-radius:10px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.12); background:#fff; position:relative; cursor:zoom-in; }
+        .slide img { width:100%; display:block; }
+        .slide .no { position:absolute; top:8px; right:10px; background:rgba(26,54,93,0.85); color:#fff; font-size:14px; padding:2px 10px; border-radius:12px; }
+        .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:99; align-items:center; justify-content:center; flex-direction:column; }
+        .lightbox.show { display:flex; }
+        .lightbox img { max-width:100vw; max-height:85vh; }
+        .lightbox .bar { color:#fff; margin-top:12px; font-size:18px; display:flex; gap:20px; align-items:center; }
+        .lightbox button { font-size:20px; padding:8px 18px; border-radius:8px; border:none; background:#e2e8f0; cursor:pointer; }
+        .sheet-head { background:#ea580c; color:#fff; font-weight:800; font-size:22px; padding:8px 15px; border-radius:6px; margin:35px 0 15px; }
+        .sheet-item { font-size:21px; margin:0 0 18px 0; line-height:2.1; }
+        .blank { display:inline-block; min-width:90px; border-bottom:2px solid #1a365d; text-align:center; color:transparent; cursor:pointer; padding:0 6px; border-radius:4px; background:#f7fafc; }
+        .blank.open { color:#c53030; font-weight:800; background:#fff5f5; }
+        .think { background:#ebf8ff; border-left:8px solid #2b6cb0; border-radius:10px; padding:18px 20px; color:#1e40af; font-weight:700; font-size:21px; margin:25px 0; }
+        .think .t { color:#c53030; font-size:22px; margin-bottom:8px; }
+        .memo { width:100%; box-sizing:border-box; min-height:90px; font-size:18px; padding:10px; border:1px solid #cbd5e0; border-radius:8px; font-family:inherit; margin:6px 0 4px; }
+        .memo-note { font-size:14px; color:#a0aec0; }
+        .week-card { border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin:20px 0; }
+        .week-card h3 { margin:0 0 12px; color:#1a365d; font-size:22px; }
+        .week-card a { display:block; padding:10px 14px; margin:6px 0; border-radius:8px; background:#f7fafc; color:#2d3748; text-decoration:none; font-size:19px; }
+        .week-card a.rj { background:#ebf8ff; font-weight:700; }
+        .week-card a.lj { background:#fff7ed; font-weight:700; }
+        .intro-card { background:#f7fafc; }
+        .intro-head { font-size:20px; font-weight:800; color:#1a365d; margin-bottom:10px; word-break:keep-all; line-height:1.5; }
+        .week-card summary { font-size:21px; font-weight:800; color:#1a365d; cursor:pointer; padding:4px 0; }
+        .week-card[open] summary { margin-bottom:10px; }
+        .week-card a.off { color:#a0aec0; font-weight:400; }
+        .week-card a.off small { font-size:14px; }
+        .week-card a.vid { background:#fff5f5; color:#9b2c2c; font-weight:700; border:1px solid #fed7d7; }
+        .vid-ic { display:inline-block; background:#e53e3e; color:#fff; border-radius:6px; font-size:13px; padding:1px 7px; margin-right:4px; vertical-align:middle; }
+
+        /* ===== 화면 크기 자동 맞춤 (휴대폰 · 태블릿 · PC) ===== */
+        html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+        img { max-width:100%; height:auto; }
+        .verse, .help-box p, .sheet-item, .closing-words, .intro-text, .help-title, .help-theme, .hymn-pick, .think { word-break:keep-all; overflow-wrap:break-word; }
+        .verse { text-align:left; padding-left:44px; text-indent:-44px; }
+        .verse-num { text-indent:0; }
+        /* 휴대폰 (세로) */
+        @media (max-width: 600px) {
+            body { padding:0; font-size:18px; }
+            .container { border-radius:0; box-shadow:none; padding:18px 14px 30px; }
+            .header-section { padding:26px 14px; border-radius:12px; }
+            .header-section h1 { font-size:23px; }
+            .chapter-title { font-size:22px; }
+            .verse { font-size:19px; line-height:1.85; }
+            .help-box { padding:18px 16px; margin:28px 0; border-left-width:6px; }
+            .help-title { font-size:21px; }
+            .help-box p { font-size:19px; }
+            .sheet-item, .think { font-size:19px; }
+            .sheet-head { font-size:20px; }
+            .home-btn { font-size:16px; padding:10px 16px; right:12px; bottom:14px; }
+        }
+        /* 작은 휴대폰 */
+        @media (max-width: 360px) {
+            .verse, .help-box p, .sheet-item { font-size:18px; }
+            .header-section h1 { font-size:21px; }
+        }
+        /* 태블릿 (갤럭시탭 · 아이패드) */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body { padding:20px 16px; }
+            .container { max-width:none; padding:36px 40px; }
+            .verse { font-size:23px; line-height:1.95; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+        /* PC · 태블릿 가로 */
+        @media (min-width: 1025px) {
+            .container { max-width:960px; padding:44px 56px; }
+            .verse { font-size:23px; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <p class="series">READING JESUS 044</p>
+        <h1>예수님을 읽다, 예수님을 살다</h1>
+        <p class="sub-title">찬송가 585장 내 주는 강한 성이요</p>
+        <p class="sub-title">사사기 5~8장</p>
+    </div>
+
+    <div class="confession-box">
+        <div class="confession-title">사도신경</div>
+        나는 전능하신 아버지 하나님, 천지의 창조주를 믿습니다.<br>
+        나는 그의 유일하신 아들, 우리 주 예수 그리스도를 믿습니다.<br>
+        그는 성령으로 잉태되어 동정녀 마리아에게서 나시고,<br>
+        본디오 빌라도에게 고난을 받아 십자가에 못 박혀 죽으시고,<br>
+        장사된 지 사흘만에 죽은 자 가운데서 다시 살아나셨으며,<br>
+        하늘에 오르시어 전능하신 아버지 하나님 우편에 앉아 계시다가,<br>
+        거기로 부터 살아있는 자와 죽은 자를 심판하러 오십니다.<br>
+        나는 성령을 믿으며, 거룩한 공교회와 성도의 교제와<br>
+        죄를 용서 받는 것과 몸의 부활과 영생을 믿습니다. 아멘.
+    </div>
+
+    <div class="hymn-section">
+        <div class="hymn-title">찬송가 585장 내 주는 강한 성이요</div>
+        <img class="hymn-image" src="img/hymn/585.jpg" alt="찬송가 585장 악보" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.outerHTML='<div class=&quot;hymn-placeholder&quot;>🎼 악보 이미지 자리</div>'}">
+        <img class="hymn-image" src="img/hymn/585-2.jpg" alt="찬송가 585장 악보 2" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+        <img class="hymn-image" src="img/hymn/585-3.jpg" alt="찬송가 585장 악보 3" loading="lazy" style="margin-top:15px" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.jpeg')}else{this.remove()}">
+    </div>
+
+    <div class="help-box">
+        <div class="help-title">오늘의 말씀, 사사기 5~8장을 읽기에 도움을 주는 말씀</div>
+        <div class="read-tags"><span class="rt basic"><b>기본읽기</b> 사사기 5~8장</span><span class="rt core"><b>핵심읽기</b> 사사기 7장</span></div>
+        <div class="help-theme">삼백 명의 용사, 하나님이 이기게 하신다</div>
+
+        <p>드보라와 바락은 승리의 <strong class="hl">노래</strong>를 부릅니다. <strong class="hl-key">주를 사랑하는 자들은 해가 힘 있게 돋음 같게 하시옵소서</strong> 그러나 평화는 오래가지 않고, 이스라엘은 다시 악을 행하여 <strong class="hl">미디안의 압제</strong>를 받습니다.</p>
+        <p>하나님은 포도주 틀에 숨어 밀을 타작하던 <strong class="hl">기드온</strong>을 찾아오십니다. <strong class="hl-key">큰 용사여 여호와께서 너와 함께 계시도다</strong> 기드온은 자신이 <strong class="hl">가장 작은 자</strong>라 하지만, 하나님은 <strong class="hl-key">내가 반드시 너와 함께 하리니</strong> 약속하십니다.</p>
+        <p>하나님은 32,000명의 군사를 <strong class="hl">삼백 명</strong>으로 줄이십니다. <strong class="hl-key">이스라엘이 나를 거슬러 스스로 자랑하기를 내 손이 나를 구원하였다 할까 함이니라</strong> 삼백 명은 <strong class="hl">나팔과 항아리와 횃불</strong>만 들고 외칩니다. <strong class="hl-key">여호와와 기드온의 칼이다</strong> 승리는 숫자가 아니라 <strong class="hl">하나님께</strong> 있습니다.</p>
+        <p>기드온은 <strong class="hl-key">여호와께서 너희를 다스리시리라</strong> 하며 왕 되기를 거절하지만, 금으로 <strong class="hl">에봇</strong>을 만들고 <strong class="hl-key">그것이 기드온과 그의 집에 올무가 되니라</strong> 아들 이름도 &quot;내 아버지는 왕&quot;이라는 뜻의 <strong class="hl">아비멜렉</strong>이라 짓습니다. 구원받은 뒤에도 <strong class="hl">마음을 지키는 것</strong>이 중요합니다.</p>
+    </div>
+
+    <div class="bible-section">
+        <h2 class="bible-main-title">📖 성경 본문 읽기</h2>
+        <div class="chapter-title">사사기 5장 (1~31절)<button class="listen-btn" onclick="listen(this,'ch5')">🔊 듣기</button></div>
+        <div id="ch5">
+        <div class="verse"><span class="verse-num">1</span> 이 날에 드보라와 아비노암의 아들 바락이 노래하여 이르되</div>
+        <div class="verse"><span class="verse-num">2</span> 이스라엘의 영솔자들이 영솔하였고 백성이 즐거이 헌신하였으니 여호와를 찬송하라</div>
+        <div class="verse"><span class="verse-num">3</span> 너희 왕들아 들으라 통치자들아 귀를 기울이라 나 곧 내가 여호와를 노래할 것이요 이스라엘의 하나님 여호와를 찬송하리로다</div>
+        <div class="verse"><span class="verse-num">4</span> 여호와여 주께서 세일에서부터 나오시고 에돔 들에서부터 진행하실 때에 땅이 진동하고 하늘이 물을 내리고 구름도 물을 내렸나이다</div>
+        <div class="verse"><span class="verse-num">5</span> 산들이 여호와 앞에서 진동하니 저 시내 산도 이스라엘의 하나님 여호와 앞에서 진동하였도다</div>
+        <div class="verse"><span class="verse-num">6</span> 아낫의 아들 삼갈의 날에 또는 야엘의 날에는 대로가 비었고 길의 행인들은 오솔길로 다녔도다</div>
+        <div class="verse"><span class="verse-num">7</span> 이스라엘에는 마을 사람들이 그쳤으니 나 드보라가 일어나 이스라엘의 어머니가 되기까지 그쳤도다</div>
+        <div class="verse"><span class="verse-num">8</span> 무리가 새 신들을 택하였으므로 그 때에 전쟁이 성문에 이르렀으나 이스라엘의 사만 명 중에 방패와 창이 보였던가</div>
+        <div class="verse"><span class="verse-num">9</span> 내 마음이 이스라엘의 방백을 사모함은 그들이 백성 중에서 즐거이 헌신하였음이니 여호와를 찬송하라</div>
+        <div class="verse"><span class="verse-num">10</span> 흰 나귀를 탄 자들, 양탄자에 앉은 자들, 길에 행하는 자들아 전파할지어다</div>
+        <div class="verse"><span class="verse-num">11</span> 활 쏘는 자들의 소리로부터 멀리 떨어진 물 긷는 곳에서도 여호와의 공의로우신 일을 전하라 이스라엘에서 마을 사람들을 위한 의로우신 일을 노래하라 그 때에 여호와의 백성이 성문에 내려갔도다</div>
+        <div class="verse"><span class="verse-num">12</span> 깰지어다 깰지어다 드보라여 깰지어다 깰지어다 너는 노래할지어다 일어날지어다 바락이여 아비노암의 아들이여 네가 사로잡은 자를 끌고 갈지어다</div>
+        <div class="verse"><span class="verse-num">13</span> 그 때에 남은 귀인과 백성이 내려왔고 여호와께서 나를 위하여 용사를 치시려고 내려오셨도다</div>
+        <div class="verse"><span class="verse-num">14</span> 에브라임에게서 나온 자들은 아말렉에 뿌리 박힌 자들이요 베냐민은 백성들 중에서 너를 따르는 자들이요 마길에게서는 명령하는 자들이 내려왔고 스불론에게서는 대장군의 지팡이를 잡은 자들이 내려왔도다</div>
+        <div class="verse"><span class="verse-num">15</span> 잇사갈의 방백들이 드보라와 함께 하니 잇사갈과 같이 바락도 그의 뒤를 따라 골짜기로 달려 내려가니 르우벤 시냇가에서 큰 결심이 있었도다</div>
+        <div class="verse"><span class="verse-num">16</span> 네가 양의 우리 가운데에 앉아서 목자의 피리 부는 소리를 들음은 어찌 됨이냐 르우벤 시냇가에서 큰 결심이 있었도다</div>
+        <div class="verse"><span class="verse-num">17</span> 길르앗은 요단 강 저쪽에 거주하며 단은 배에 머무름이 어찌 됨이냐 아셀은 해변에 앉으며 자기 항만에 거주하도다</div>
+        <div class="verse"><span class="verse-num">18</span> 스불론은 죽음을 무릅쓰고 목숨을 아끼지 아니한 백성이요 납달리도 들의 높은 곳에서 그러하도다</div>
+        <div class="verse"><span class="verse-num">19</span> 왕들이 와서 싸울 때에 가나안 왕들이 므깃도 물 가 다아낙에서 싸웠으나 은을 탈취하지 못하였도다</div>
+        <div class="verse"><span class="verse-num">20</span> 별들이 하늘에서부터 싸우되 그들이 다니는 길에서 시스라와 싸웠도다</div>
+        <div class="verse"><span class="verse-num">21</span> 기손 강은 그 무리를 표류시켰으니 이 기손 강은 옛 강이라 내 영혼아 네가 힘 있는 자를 밟았도다</div>
+        <div class="verse"><span class="verse-num">22</span> 그 때에 군마가 빨리 달리니 말굽 소리가 땅을 울리도다</div>
+        <div class="verse"><span class="verse-num">23</span> 여호와의 사자의 말씀에 메로스를 저주하라 너희가 거듭거듭 그 주민들을 저주할 것은 그들이 와서 여호와를 돕지 아니하며 여호와를 도와 용사를 치지 아니함이니라 하시도다</div>
+        <div class="verse"><span class="verse-num">24</span> 겐 사람 헤벨의 아내 야엘은 다른 여인들보다 복을 받을 것이니 장막에 있는 여인들보다 더욱 복을 받을 것이로다</div>
+        <div class="verse"><span class="verse-num">25</span> 시스라가 물을 구하매 우유를 주되 곧 엉긴 우유를 귀한 그릇에 담아 주었고</div>
+        <div class="verse"><span class="verse-num">26</span> 손으로 장막 말뚝을 잡으며 오른손에 일꾼들의 방망이를 들고 시스라를 쳐서 그의 머리를 뚫되 곧 그의 관자놀이를 꿰뚫었도다</div>
+        <div class="verse"><span class="verse-num">27</span> 그가 그의 발 앞에 꾸부러지며 엎드러지고 쓰러졌고 그의 발 앞에 꾸부러져 엎드러져서 그 꾸부러진 곳에 엎드러져 죽었도다</div>
+        <div class="verse"><span class="verse-num">28</span> 시스라의 어머니가 창문을 통하여 바라보며 창살을 통하여 부르짖기를 그의 병거가 어찌하여 더디 오는가 그의 병거들의 걸음이 어찌하여 늦어지는가 하매</div>
+        <div class="verse"><span class="verse-num">29</span> 그의 지혜로운 시녀들이 대답하였겠고 그도 스스로 대답하기를</div>
+        <div class="verse"><span class="verse-num">30</span> 그들이 어찌 노략물을 얻지 못하였으랴 그것을 나누지 못하였으랴 사람마다 한두 처녀를 얻었으리로다 시스라는 채색 옷을 노략하였으리니 그것은 수 놓은 채색 옷이리로다 곧 양쪽에 수 놓은 채색 옷이리니 노략한 자의 목에 꾸미리로다 하였으리라</div>
+        <div class="verse"><span class="verse-num">31</span> 여호와여 주의 원수들은 다 이와 같이 망하게 하시고 주를 사랑하는 자들은 해가 힘 있게 돋음 같게 하시옵소서 하니라 그 땅이 사십 년 동안 평온하였더라</div>
+        </div>
+        <div class="chapter-title">사사기 6장 (1~40절)<button class="listen-btn" onclick="listen(this,'ch6')">🔊 듣기</button></div>
+        <div id="ch6">
+        <div class="verse"><span class="verse-num">1</span> 이스라엘 자손이 또 여호와의 목전에 악을 행하였으므로 여호와께서 칠 년 동안 그들을 미디안의 손에 넘겨 주시니</div>
+        <div class="verse"><span class="verse-num">2</span> 미디안의 손이 이스라엘을 이긴지라 이스라엘 자손이 미디안으로 말미암아 산에서 웅덩이와 굴과 산성을 자기들을 위하여 만들었으며</div>
+        <div class="verse"><span class="verse-num">3</span> 이스라엘이 파종한 때면 미디안과 아말렉과 동방 사람들이 치러 올라와서</div>
+        <div class="verse"><span class="verse-num">4</span> 진을 치고 가사에 이르도록 토지 소산을 멸하여 이스라엘 가운데에 먹을 것을 남겨 두지 아니하며 양이나 소나 나귀도 남기지 아니하니</div>
+        <div class="verse"><span class="verse-num">5</span> 이는 그들이 그들의 짐승과 장막을 가지고 올라와 메뚜기 떼 같이 많이 들어오니 그 사람과 낙타가 무수함이라 그들이 그 땅에 들어와 멸하려 하니</div>
+        <div class="verse"><span class="verse-num">6</span> 이스라엘이 미디안으로 말미암아 궁핍함이 심한지라 이에 이스라엘 자손이 여호와께 부르짖었더라</div>
+        <div class="verse"><span class="verse-num">7</span> 이스라엘 자손이 미디안으로 말미암아 여호와께 부르짖었으므로</div>
+        <div class="verse"><span class="verse-num">8</span> 여호와께서 이스라엘 자손에게 한 선지자를 보내시니 그가 그들에게 이르되 여호와께서 이같이 말씀하시기를 이스라엘의 하나님 내가 너희를 애굽에서 인도하여 내며 너희를 그 종 되었던 집에서 나오게 하여</div>
+        <div class="verse"><span class="verse-num">9</span> 애굽 사람의 손과 너희를 학대하는 모든 자의 손에서 너희를 건져내고 그들을 너희 앞에서 쫓아내고 그 땅을 너희에게 주었으며</div>
+        <div class="verse"><span class="verse-num">10</span> 내가 또 너희에게 이르기를 나는 너희의 하나님 여호와이니 너희가 거주하는 아모리 사람의 땅의 신들을 두려워하지 말라 하였으나 너희가 내 목소리를 듣지 아니하였느니라 하셨다 하니라</div>
+        <div class="verse"><span class="verse-num">11</span> 여호와의 사자가 아비에셀 사람 요아스에게 속한 오브라에 이르러 상수리나무 아래에 앉으니라 마침 요아스의 아들 기드온이 미디안 사람에게 알리지 아니하려 하여 밀을 포도주 틀에서 타작하더니</div>
+        <div class="verse"><span class="verse-num">12</span> 여호와의 사자가 기드온에게 나타나 이르되 큰 용사여 여호와께서 너와 함께 계시도다 하매</div>
+        <div class="verse"><span class="verse-num">13</span> 기드온이 그에게 대답하되 오 나의 주여 여호와께서 우리와 함께 계시면 어찌하여 이 모든 일이 우리에게 일어났나이까 또 우리 조상들이 일찍이 우리에게 이르기를 여호와께서 우리를 애굽에서 올라오게 하신 것이 아니냐 한 그 모든 이적이 어디 있나이까 이제 여호와께서 우리를 버리사 미디안의 손에 우리를 넘겨 주셨나이다 하니</div>
+        <div class="verse"><span class="verse-num">14</span> 여호와께서 그를 향하여 이르시되 너는 가서 이 너의 힘으로 이스라엘을 미디안의 손에서 구원하라 내가 너를 보낸 것이 아니냐 하시니라</div>
+        <div class="verse"><span class="verse-num">15</span> 그러나 기드온이 그에게 대답하되 오 주여 내가 무엇으로 이스라엘을 구원하리이까 보소서 나의 집은 므낫세 중에 극히 약하고 나는 내 아버지 집에서 가장 작은 자니이다 하니</div>
+        <div class="verse"><span class="verse-num">16</span> 여호와께서 그에게 이르시되 내가 반드시 너와 함께 하리니 네가 미디안 사람 치기를 한 사람을 치듯 하리라 하시니라</div>
+        <div class="verse"><span class="verse-num">17</span> 기드온이 그에게 대답하되 만일 내가 주께 은혜를 얻었사오면 나와 말씀하신 이가 주 되시는 표징을 내게 보이소서</div>
+        <div class="verse"><span class="verse-num">18</span> 내가 예물을 가지고 다시 주께로 와서 그것을 주 앞에 드리기까지 이 곳을 떠나지 마시기를 원하나이다 하니 그가 이르되 내가 너 돌아올 때까지 머무르리라 하니라</div>
+        <div class="verse"><span class="verse-num">19</span> 기드온이 가서 염소 새끼 하나를 준비하고 가루 한 에바로 무교병을 만들고 고기를 소쿠리에 담고 국을 양푼에 담아 상수리나무 아래 그에게로 가져다가 드리매</div>
+        <div class="verse"><span class="verse-num">20</span> 하나님의 사자가 그에게 이르되 고기와 무교병을 가져다가 이 바위 위에 놓고 국을 부으라 하니 기드온이 그대로 하니라</div>
+        <div class="verse"><span class="verse-num">21</span> 여호와의 사자가 손에 잡은 지팡이 끝을 내밀어 고기와 무교병에 대니 불이 바위에서 나와 고기와 무교병을 살랐고 여호와의 사자는 떠나서 보이지 아니한지라</div>
+        <div class="verse"><span class="verse-num">22</span> 기드온이 그가 여호와의 사자인 줄을 알고 이르되 슬프도소이다 주 여호와여 내가 여호와의 사자를 대면하여 보았나이다 하니</div>
+        <div class="verse"><span class="verse-num">23</span> 여호와께서 그에게 이르시되 너는 안심하라 두려워하지 말라 죽지 아니하리라 하시니라</div>
+        <div class="verse"><span class="verse-num">24</span> 기드온이 여호와를 위하여 거기서 제단을 쌓고 그것을 여호와 살롬이라 하였더라 그것이 오늘까지 아비에셀 사람에게 속한 오브라에 있더라</div>
+        <div class="verse"><span class="verse-num">25</span> 그 날 밤에 여호와께서 기드온에게 이르시되 네 아버지에게 있는 수소 곧 칠 년 된 둘째 수소를 끌어 오고 네 아버지에게 있는 바알의 제단을 헐며 그 곁의 아세라 상을 찍고</div>
+        <div class="verse"><span class="verse-num">26</span> 또 이 산성 꼭대기에 네 하나님 여호와를 위하여 규례대로 한 제단을 쌓고 그 둘째 수소를 잡아 네가 찍은 아세라 나무로 번제를 드릴지니라 하시니라</div>
+        <div class="verse"><span class="verse-num">27</span> 이에 기드온이 종 열 사람을 데리고 여호와께서 그에게 말씀하신 대로 행하되 그의 아버지의 가문과 그 성읍 사람들을 두려워하므로 이 일을 감히 낮에 행하지 못하고 밤에 행하니라</div>
+        <div class="verse"><span class="verse-num">28</span> 그 성읍 사람들이 아침에 일찍이 일어나 본즉 바알의 제단이 파괴되었으며 그 곁의 아세라가 찍혔고 새로 쌓은 제단 위에 그 둘째 수소를 드렸는지라</div>
+        <div class="verse"><span class="verse-num">29</span> 서로 물어 이르되 이것이 누구의 소행인가 하고 그들이 캐어 물은 후에 이르되 요아스의 아들 기드온이 이를 행하였도다 하고</div>
+        <div class="verse"><span class="verse-num">30</span> 성읍 사람들이 요아스에게 이르되 네 아들을 끌어내라 그는 당연히 죽을지니 이는 바알의 제단을 파괴하고 그 곁의 아세라를 찍었음이니라 하니</div>
+        <div class="verse"><span class="verse-num">31</span> 요아스가 자기를 둘러선 모든 자에게 이르되 너희가 바알을 위하여 다투느냐 너희가 바알을 구원하겠느냐 그를 위하여 다투는 자는 아침까지 죽임을 당하리라 바알이 과연 신일진대 그의 제단을 파괴하였은즉 그가 자신을 위해 다툴 것이니라 하니라</div>
+        <div class="verse"><span class="verse-num">32</span> 그 날에 기드온을 여룹바알이라 불렀으니 이는 그가 바알의 제단을 파괴하였으므로 바알이 그와 더불어 다툴 것이라 함이었더라</div>
+        <div class="verse"><span class="verse-num">33</span> 그 때에 미디안과 아말렉과 동방 사람들이 다 함께 모여 요단 강을 건너와서 이스르엘 골짜기에 진을 친지라</div>
+        <div class="verse"><span class="verse-num">34</span> 여호와의 영이 기드온에게 임하시니 기드온이 나팔을 불매 아비에셀이 그의 뒤를 따라 부름을 받으니라</div>
+        <div class="verse"><span class="verse-num">35</span> 기드온이 또 사자들을 온 므낫세에 두루 보내매 그들도 모여서 그를 따르고 또 사자들을 아셀과 스불론과 납달리에 보내매 그 무리도 올라와 그를 영접하더라</div>
+        <div class="verse"><span class="verse-num">36</span> 기드온이 하나님께 여쭈되 주께서 이미 말씀하심 같이 내 손으로 이스라엘을 구원하시려거든</div>
+        <div class="verse"><span class="verse-num">37</span> 보소서 내가 양털 한 뭉치를 타작 마당에 두리니 만일 이슬이 양털에만 있고 주변 땅은 마르면 주께서 이미 말씀하심 같이 내 손으로 이스라엘을 구원하실 줄을 내가 알겠나이다 하였더니</div>
+        <div class="verse"><span class="verse-num">38</span> 그대로 된지라 이튿날 기드온이 일찍이 일어나서 양털을 가져다가 그 양털에서 이슬을 짜니 물이 그릇에 가득하더라</div>
+        <div class="verse"><span class="verse-num">39</span> 기드온이 또 하나님께 여쭈되 주여 내게 노하지 마옵소서 내가 이번만 말하리이다 구하옵나니 내게 이번만 양털로 시험하게 하소서 원하건대 양털만 마르고 그 주변 땅에는 다 이슬이 있게 하옵소서 하였더니</div>
+        <div class="verse"><span class="verse-num">40</span> 그 밤에 하나님이 그대로 행하시니 곧 양털만 마르고 그 주변 땅에는 다 이슬이 있었더라</div>
+        </div>
+        <div class="chapter-title">사사기 7장 (1~25절)<button class="listen-btn" onclick="listen(this,'ch7')">🔊 듣기</button></div>
+        <div id="ch7">
+        <div class="verse"><span class="verse-num">1</span> 여룹바알이라 하는 기드온과 그를 따르는 모든 백성이 일찍이 일어나 하롯 샘 곁에 진을 쳤고 미디안의 진영은 그들의 북쪽이요 모레 산 앞 골짜기에 있었더라</div>
+        <div class="verse"><span class="verse-num">2</span> 여호와께서 기드온에게 이르시되 너를 따르는 백성이 너무 많은즉 내가 그들의 손에 미디안 사람을 넘겨 주지 아니하리니 이는 이스라엘이 나를 거슬러 스스로 자랑하기를 내 손이 나를 구원하였다 할까 함이니라</div>
+        <div class="verse"><span class="verse-num">3</span> 이제 너는 백성의 귀에 외쳐 이르기를 누구든지 두려워 떠는 자는 길르앗 산을 떠나 돌아가라 하라 하시니 이에 돌아간 백성이 이만 이천 명이요 남은 자가 만 명이었더라</div>
+        <div class="verse"><span class="verse-num">4</span> 여호와께서 또 기드온에게 이르시되 백성이 아직도 많으니 그들을 인도하여 물 가로 내려가라 거기서 내가 너를 위하여 그들을 시험하리라 내가 누구를 가리켜 네게 이르기를 이 사람이 너와 함께 가리라 하면 그는 너와 함께 갈 것이요 내가 누구를 가리켜 네게 이르기를 이 사람은 너와 함께 가지 말 것이니라 하면 그는 가지 말 것이니라 하신지라</div>
+        <div class="verse"><span class="verse-num">5</span> 이에 백성을 인도하여 물 가에 내려가매 여호와께서 기드온에게 이르시되 누구든지 개가 핥는 것 같이 혀로 물을 핥는 자들을 너는 따로 세우고 또 누구든지 무릎을 꿇고 마시는 자들도 그와 같이 하라 하시더니</div>
+        <div class="verse"><span class="verse-num">6</span> 손으로 움켜 입에 대고 핥는 자의 수는 삼백 명이요 그 외의 백성은 다 무릎을 꿇고 물을 마신지라</div>
+        <div class="verse"><span class="verse-num">7</span> 여호와께서 기드온에게 이르시되 내가 이 물을 핥아 먹은 삼백 명으로 너희를 구원하며 미디안을 네 손에 넘겨 주리니 남은 백성은 각각 자기의 처소로 돌아갈 것이니라 하시니</div>
+        <div class="verse"><span class="verse-num">8</span> 이에 백성이 양식과 나팔을 손에 든지라 기드온이 이스라엘 모든 백성을 각각 그의 장막으로 돌려보내고 그 삼백 명은 머물게 하니라 미디안 진영은 그 아래 골짜기 가운데에 있었더라</div>
+        <div class="verse"><span class="verse-num">9</span> 그 밤에 여호와께서 기드온에게 이르시되 일어나 진영으로 내려가라 내가 그것을 네 손에 넘겨 주었느니라</div>
+        <div class="verse"><span class="verse-num">10</span> 만일 네가 내려가기를 두려워하거든 네 부하 부라와 함께 그 진영으로 내려가서</div>
+        <div class="verse"><span class="verse-num">11</span> 그들이 하는 말을 들으라 그 후에 네 손이 강하여져서 그 진영으로 내려가리라 하시니 기드온이 이에 그의 부하 부라와 함께 군대가 있는 진영 근처로 내려간즉</div>
+        <div class="verse"><span class="verse-num">12</span> 미디안과 아말렉과 동방의 모든 사람들이 골짜기에 누웠는데 메뚜기의 많은 수와 같고 그들의 낙타의 수가 많아 해변의 모래가 많음 같은지라</div>
+        <div class="verse"><span class="verse-num">13</span> 기드온이 그 곳에 이른즉 어떤 사람이 그의 친구에게 꿈을 말하여 이르기를 보라 내가 한 꿈을 꾸었는데 꿈에 보리떡 한 덩어리가 미디안 진영으로 굴러 들어와 한 장막에 이르러 그것을 쳐서 무너뜨려 위쪽으로 엎으니 그 장막이 쓰러지더라</div>
+        <div class="verse"><span class="verse-num">14</span> 그의 친구가 대답하여 이르되 이는 다른 것이 아니라 이스라엘 사람 요아스의 아들 기드온의 칼이라 하나님이 미디안과 그 모든 진영을 그의 손에 넘겨 주셨느니라 하더라</div>
+        <div class="verse"><span class="verse-num">15</span> 기드온이 그 꿈과 해몽하는 말을 듣고 경배하며 이스라엘 진영으로 돌아와 이르되 일어나라 여호와께서 미디안과 그 모든 진영을 너희 손에 넘겨 주셨느니라 하고</div>
+        <div class="verse"><span class="verse-num">16</span> 삼백 명을 세 대로 나누어 각 손에 나팔과 빈 항아리를 들리고 항아리 안에는 횃불을 감추게 하고</div>
+        <div class="verse"><span class="verse-num">17</span> 그들에게 이르되 너희는 나만 보고 내가 하는 대로 하되 내가 그 진영 근처에 이르러서 내가 하는 대로 너희도 그리하여</div>
+        <div class="verse"><span class="verse-num">18</span> 나와 나를 따르는 자가 다 나팔을 불거든 너희도 모든 진영 주위에서 나팔을 불며 이르기를 여호와를 위하라, 기드온을 위하라 하라 하니라</div>
+        <div class="verse"><span class="verse-num">19</span> 기드온과 그와 함께 한 백 명이 이경 초에 진영 근처에 이른즉 바로 파수꾼들을 교대한 때라 그들이 나팔을 불며 손에 가졌던 항아리를 부수니라</div>
+        <div class="verse"><span class="verse-num">20</span> 세 대가 나팔을 불며 항아리를 부수고 왼손에 횃불을 들고 오른손에 나팔을 들어 불며 외쳐 이르되 여호와와 기드온의 칼이다 하고</div>
+        <div class="verse"><span class="verse-num">21</span> 각기 제자리에 서서 그 진영을 에워싸매 그 온 진영의 군사들이 뛰고 부르짖으며 도망하였는데</div>
+        <div class="verse"><span class="verse-num">22</span> 삼백 명이 나팔을 불 때에 여호와께서 그 온 진영에서 친구끼리 칼로 치게 하시므로 적군이 도망하여 스레라의 벧 싯다에 이르고 또 답밧에 가까운 아벨므홀라의 경계에 이르렀으며</div>
+        <div class="verse"><span class="verse-num">23</span> 이스라엘 사람들은 납달리와 아셀과 온 므낫세에서부터 부름을 받고 미디안을 추격하였더라</div>
+        <div class="verse"><span class="verse-num">24</span> 기드온이 사자들을 보내서 에브라임 온 산지로 두루 다니게 하여 이르기를 내려와서 미디안을 치고 그들을 앞질러 벧 바라와 요단 강에 이르는 수로를 점령하라 하매 이에 에브라임 사람들이 다 모여 벧 바라와 요단 강에 이르는 수로를 점령하고</div>
+        <div class="verse"><span class="verse-num">25</span> 또 미디안의 두 방백 오렙과 스엡을 사로잡아 오렙은 오렙 바위에서 죽이고 스엡은 스엡 포도주 틀에서 죽이고 미디안을 추격하였고 오렙과 스엡의 머리를 요단 강 건너편에서 기드온에게 가져왔더라</div>
+        </div>
+        <div class="chapter-title">사사기 8장 (1~35절)<button class="listen-btn" onclick="listen(this,'ch8')">🔊 듣기</button></div>
+        <div id="ch8">
+        <div class="verse"><span class="verse-num">1</span> 에브라임 사람들이 기드온에게 이르되 네가 미디안과 싸우러 갈 때에 우리를 부르지 아니하였으니 우리를 이같이 대접함은 어찌 됨이냐 하고 그와 크게 다투는지라</div>
+        <div class="verse"><span class="verse-num">2</span> 기드온이 그들에게 이르되 내가 이제 행한 일이 너희가 한 것에 비교되겠느냐 에브라임의 끝물 포도가 아비에셀의 맏물 포도보다 낫지 아니하냐</div>
+        <div class="verse"><span class="verse-num">3</span> 하나님이 미디안의 방백 오렙과 스엡을 너희 손에 넘겨 주셨으니 내가 한 일이 어찌 능히 너희가 한 것에 비교되겠느냐 하니라 기드온이 이 말을 하매 그 때에 그들의 노여움이 풀리니라</div>
+        <div class="verse"><span class="verse-num">4</span> 기드온과 그와 함께 한 자 삼백 명이 요단 강에 이르러 건너고 비록 피곤하나 추격하며</div>
+        <div class="verse"><span class="verse-num">5</span> 그가 숙곳 사람들에게 이르되 나를 따르는 백성이 피곤하니 청하건대 그들에게 떡덩이를 주라 나는 미디안의 왕들인 세바와 살문나의 뒤를 추격하고 있노라 하니</div>
+        <div class="verse"><span class="verse-num">6</span> 숙곳의 방백들이 이르되 세바와 살문나의 손이 지금 네 손 안에 있다는거냐 어찌 우리가 네 군대에게 떡을 주겠느냐 하는지라</div>
+        <div class="verse"><span class="verse-num">7</span> 기드온이 이르되 그러면 여호와께서 세바와 살문나를 내 손에 넘겨 주신 후에 내가 들가시와 찔레로 너희 살을 찢으리라 하고</div>
+        <div class="verse"><span class="verse-num">8</span> 거기서 브누엘로 올라가서 그들에게도 그같이 구한즉 브누엘 사람들의 대답도 숙곳 사람들의 대답과 같은지라</div>
+        <div class="verse"><span class="verse-num">9</span> 기드온이 또 브누엘 사람들에게 말하여 이르되 내가 평안히 돌아올 때에 이 망대를 헐리라 하니라</div>
+        <div class="verse"><span class="verse-num">10</span> 이 때에 세바와 살문나가 갈골에 있는데 동방 사람의 모든 군대 중에 칼 든 자 십이만 명이 죽었고 그 남은 만 오천 명 가량은 그들을 따라와서 거기에 있더라</div>
+        <div class="verse"><span class="verse-num">11</span> 적군이 안심하고 있는 중에 기드온이 노바와 욕브하 동쪽 장막에 거주하는 자의 길로 올라가서 그 적진을 치니</div>
+        <div class="verse"><span class="verse-num">12</span> 세바와 살문나가 도망하는지라 기드온이 그들의 뒤를 추격하여 미디안의 두 왕 세바와 살문나를 사로잡고 그 온 진영을 격파하니라</div>
+        <div class="verse"><span class="verse-num">13</span> 요아스의 아들 기드온이 헤레스 비탈 전장에서 돌아오다가</div>
+        <div class="verse"><span class="verse-num">14</span> 숙곳 사람 중 한 소년을 잡아 그를 심문하매 그가 숙곳의 방백들과 장로들 칠십칠 명을 그에게 적어 준지라</div>
+        <div class="verse"><span class="verse-num">15</span> 기드온이 숙곳 사람들에게 이르러 말하되 너희가 전에 나를 희롱하여 이르기를 세바와 살문나의 손이 지금 네 손 안에 있다는거냐 어찌 우리가 네 피곤한 사람들에게 떡을 주겠느냐 한 그 세바와 살문나를 보라 하고</div>
+        <div class="verse"><span class="verse-num">16</span> 그 성읍의 장로들을 붙잡아 들가시와 찔레로 숙곳 사람들을 징벌하고</div>
+        <div class="verse"><span class="verse-num">17</span> 브누엘 망대를 헐며 그 성읍 사람들을 죽이니라</div>
+        <div class="verse"><span class="verse-num">18</span> 이에 그가 세바와 살문나에게 말하되 너희가 다볼에서 죽인 자들은 어떠한 사람들이더냐 하니 대답하되 그들이 너와 같아서 하나 같이 왕자들의 모습과 같더라 하니라</div>
+        <div class="verse"><span class="verse-num">19</span> 그가 이르되 그들은 내 형제들이며 내 어머니의 아들들이니라 여호와께서 살아 계심을 두고 맹세하노니 너희가 만일 그들을 살렸더라면 나도 너희를 죽이지 아니하였으리라 하고</div>
+        <div class="verse"><span class="verse-num">20</span> 그의 맏아들 여델에게 이르되 일어나 그들을 죽이라 하였으나 그 소년이 그의 칼을 빼지 못하였으니 이는 아직 어려서 두려워함이었더라</div>
+        <div class="verse"><span class="verse-num">21</span> 세바와 살문나가 이르되 네가 일어나 우리를 치라 사람이 어떠하면 그의 힘도 그러하니라 하니 기드온이 일어나 세바와 살문나를 죽이고 그들의 낙타 목에 있던 초승달 장식들을 떼어서 가지니라</div>
+        <div class="verse"><span class="verse-num">22</span> 그 때에 이스라엘 사람들이 기드온에게 이르되 당신이 우리를 미디안의 손에서 구원하셨으니 당신과 당신의 아들과 당신의 손자가 우리를 다스리소서 하는지라</div>
+        <div class="verse"><span class="verse-num">23</span> 기드온이 그들에게 이르되 내가 너희를 다스리지 아니하겠고 나의 아들도 너희를 다스리지 아니할 것이요 여호와께서 너희를 다스리시리라 하니라</div>
+        <div class="verse"><span class="verse-num">24</span> 기드온이 또 그들에게 이르되 내가 너희에게 요청할 일이 있으니 너희는 각기 탈취한 귀고리를 내게 줄지니라 하였으니 이는 그들이 이스마엘 사람들이므로 금 귀고리가 있었음이라</div>
+        <div class="verse"><span class="verse-num">25</span> 무리가 대답하되 우리가 즐거이 드리리이다 하고 겉옷을 펴고 각기 탈취한 귀고리를 그 가운데에 던지니</div>
+        <div class="verse"><span class="verse-num">26</span> 기드온이 요청한 금 귀고리의 무게가 금 천칠백 세겔이요 그 외에 또 초승달 장식들과 패물과 미디안 왕들이 입었던 자색 의복과 또 그 외에 그들의 낙타 목에 둘렀던 사슬이 있었더라</div>
+        <div class="verse"><span class="verse-num">27</span> 기드온이 그 금으로 에봇 하나를 만들어 자기의 성읍 오브라에 두었더니 온 이스라엘이 그것을 음란하게 위하므로 그것이 기드온과 그의 집에 올무가 되니라</div>
+        <div class="verse"><span class="verse-num">28</span> 미디안이 이스라엘 자손 앞에 복종하여 다시는 그 머리를 들지 못하였으므로 기드온이 사는 사십 년 동안 그 땅이 평온하였더라</div>
+        <div class="verse"><span class="verse-num">29</span> 요아스의 아들 여룹바알이 돌아가서 자기 집에 거주하였는데</div>
+        <div class="verse"><span class="verse-num">30</span> 기드온이 아내가 많으므로 그의 몸에서 낳은 아들이 칠십 명이었고</div>
+        <div class="verse"><span class="verse-num">31</span> 세겜에 있는 그의 첩도 아들을 낳았으므로 그 이름을 아비멜렉이라 하였더라</div>
+        <div class="verse"><span class="verse-num">32</span> 요아스의 아들 기드온이 나이가 많아 죽으매 아비에셀 사람의 오브라에 있는 그의 아버지 요아스의 묘실에 장사되었더라</div>
+        <div class="verse"><span class="verse-num">33</span> 기드온이 이미 죽으매 이스라엘 자손이 돌아서서 바알들을 따라가 음행하였으며 또 바알브릿을 자기들의 신으로 삼고</div>
+        <div class="verse"><span class="verse-num">34</span> 이스라엘 자손이 주위의 모든 원수들의 손에서 자기들을 건져내신 여호와 자기들의 하나님을 기억하지 아니하며</div>
+        <div class="verse"><span class="verse-num">35</span> 또 여룹바알이라 하는 기드온이 이스라엘에 베푼 모든 은혜를 따라 그의 집을 후대하지도 아니하였더라</div>
+        </div>
+        <p class="amen-text">
+            이 말씀은 살아계신 하나님의 말씀입니다. 아멘
+        </p>
+    </div>
+
+    <div class="confession-box lords-prayer-box">
+        <div class="confession-title">주기도문</div>
+        하늘에 계신 우리 아버지,<br>
+        아버지의 이름을 거룩하게 하시며 아버지의 나라가 오게 하시며,<br>
+        아버지의 뜻이 하늘에서와 같이 땅에서도 이루어지게 하소서.<br>
+        오늘 우리에게 일용할 양식을 주시고,<br>
+        우리가 우리에게 잘못한 사람을 용서하여 준 것같이 우리 죄를 용서하여 주시고,<br>
+        우리를 시험에 빠지지 않게 하시고 악에서 구하소서.<br>
+        나라와 권능과 영광이 영원히 아버지의 것입니다. 아멘.
+    </div>
+
+    <div class="closing-words">
+        모든 성경은 유익합니다.<br>
+        모든 성경을 모든 가정에서<br>
+        성경 말씀을 읽고 듣게 되면 성경말씀은 마음판에 새겨져 삶이 말씀을 증거할 것입니다.<br>
+        <span class="closing-highlight">성경 한 권이면 충분합니다.</span>
+    </div>
+
+    <div class="footer">
+        &copy; 예수님을 읽다, 예수님을 살다 · 정재학 목사
+    </div>
+
+</div>
+
+    <div class="nav-row"><a href="G043J0104.html">◀ 이전</a><a href="G045J0912.html">다음 ▶</a></div>
+
+
+</div>
+<a class="home-btn" href="index.html">☰ 목록</a>
+<div class="font-ctrl" aria-label="글자 크기">
+    <button type="button" onclick="fontStep(-1)" aria-label="글자 작게">가<small>−</small></button>
+    <span id="fontLv">100%</span>
+    <button type="button" onclick="fontStep(1)" aria-label="글자 크게">가<small>+</small></button>
+</div>
+<script>
+// 글자 크기: 이 기기에 저장되어 다음에 열어도 유지됩니다
+(function(){
+  var LV=[0.85,1,1.15,1.3,1.5], KEY='rj-font', c=document.querySelector('.container');
+  var i=parseInt(localStorage.getItem(KEY)||'1',10); if(!(i>=0&&i<LV.length)) i=1;
+  function apply(){ c.style.zoom=LV[i]; document.getElementById('fontLv').textContent=Math.round(LV[i]*100)+'%'; }
+  window.fontStep=function(d){ i=Math.max(0,Math.min(LV.length-1,i+d)); localStorage.setItem(KEY,i); apply(); };
+  apply();
+})();
+</script>
+
+<script>
+// 성경 듣기: 임시로 기기의 음성 읽기 기능을 사용합니다 (추후 리딩지저스 앱 음성으로 교체 예정)
+function listen(btn, id){
+  const s = window.speechSynthesis;
+  if(!s){ alert('이 기기에서는 음성 읽기를 지원하지 않습니다.'); return; }
+  const wasOn = btn.classList.contains('on');
+  s.cancel(); document.querySelectorAll('.listen-btn.on').forEach(b=>{b.classList.remove('on'); b.textContent='🔊 듣기';});
+  if(wasOn) return;
+  const el = document.getElementById(id);
+  const text = [...el.querySelectorAll('.verse')].map(v=>v.textContent.replace(/^\s*[\d\-]+\s*/,'')).join(' ');
+  const u = new SpeechSynthesisUtterance(text); u.lang='ko-KR'; u.rate=0.95;
+  u.onend = ()=>{btn.classList.remove('on'); btn.textContent='🔊 듣기';};
+  btn.classList.add('on'); btn.textContent='⏹ 멈춤'; s.speak(u);
+}
+</script>
+</body>
+</html>
