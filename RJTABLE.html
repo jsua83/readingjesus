@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>리딩지저스 45주 성경통독표</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nanum Gothic', 'Malgun Gothic', sans-serif;
+            font-size: 20px; 
+            line-height: 1.9;
+            color: #222222;
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        /* --- 1. 상단 타이틀 섹션 --- */
+        .header-section {
+            text-align: center;
+            background-color: #1a365d;
+            color: #ffffff;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 10px rgba(26, 54, 93, 0.2);
+        }
+        .header-section h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 15px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            padding-bottom: 15px;
+        }
+        .header-section .sub-title {
+            font-size: 22px;
+            color: #90cdf4;
+            font-weight: 700;
+            margin: 8px 0;
+        }
+
+        /* --- 공통 박스 디자인 --- */
+        .confession-box {
+            background-color: #fef8ec;
+            border: 2px solid #f6e0b5;
+            border-left: 8px solid #d69e2e;
+            padding: 20px 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .confession-title {
+            font-weight: 800;
+            color: #975a16;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-decoration: underline;
+            text-underline-position: under;
+        }
+        
+        .lords-prayer-box {
+            background-color: #ebf8ff;
+            border: 2px solid #bee3f8;
+            border-left: 8px solid #3182ce;
+        }
+        .lords-prayer-box .confession-title {
+            color: #2b6cb0;
+        }
+
+        /* --- 2. 찬송가 섹션 --- */
+        .hymn-section {
+            text-align: center;
+            margin: 50px 0;
+            background-color: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .hymn-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .hymn-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 3. 5가지 포인트 섹션 --- */
+        .points-wrapper {
+            background-color: #f0fdf4;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            border: 1px solid #bbf7d0;
+        }
+        .points-main-title {
+            color: #166534;
+            font-size: 26px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px dashed #86efac;
+            padding-bottom: 15px;
+        }
+        
+        .point-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            border-left: 6px solid #22c55e;
+            font-size: 20px;
+        }
+        .point-title {
+            display: block;
+            font-weight: 800;
+            color: #15803d;
+            font-size: 22px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f0fdf4;
+        }
+        .quote {
+            background-color: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 10px 15px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        /* --- 도입 문구 --- */
+        .intro-text {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: #2b6cb0;
+            margin: 50px 0;
+            background-color: #ebf8ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* --- 4. 성경 본문 섹션 --- */
+        .bible-section {
+            margin-top: 60px;
+        }
+        .bible-main-title {
+            color: #2c5282;
+            font-size: 28px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chapter-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: #c53030;
+            margin: 50px 0 20px 0;
+            background-color: #fff5f5;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 6px solid #c53030;
+        }
+        .verse {
+            margin-bottom: 12px;
+            font-size: 22px; 
+            text-align: justify;
+        }
+        .verse-num {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #4a5568;
+            font-weight: bold;
+            font-size: 16px;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .amen-text {
+            text-align: right;
+            font-weight: 800;
+            font-size: 24px;
+            color: #e53e3e;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px dashed #e2e8f0;
+        }
+
+        /* --- 5. 마무리 및 푸터 --- */
+        .closing-words {
+            text-align: center;
+            margin: 60px 0 40px 0;
+            padding: 40px 30px;
+            background-color: #2d3748;
+            color: #f7fafc;
+            border-radius: 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 2.2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .closing-highlight {
+            color: #ecc94b;
+            font-size: 26px;
+            display: block;
+            margin-top: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #718096;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; }
+            .header-section h1 { font-size: 24px; }
+            .header-section .sub-title { font-size: 18px; }
+            .points-main-title { font-size: 22px; }
+            .point-title { font-size: 20px; }
+            .verse { font-size: 20px; }
+        }
+    
+        .header-section .series { font-size: 18px; color: #fbd38d; letter-spacing: 2px; font-weight: 700; margin: 0 0 6px 0; }
+        .hymn-pick { text-align:left; background:#fff; border:1px dashed #a0aec0; border-radius:10px; padding:15px 20px; margin:15px auto 0; max-width:560px; font-size:18px; }
+        .hymn-pick b { color:#2b6cb0; }
+        .hymn-placeholder { margin:15px auto 0; max-width:560px; height:180px; border:2px dashed #cbd5e0; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#a0aec0; font-size:18px; background:#fff; }
+        .help-box { background:#fffaf0; border:2px solid #fbd38d; border-left:8px solid #dd6b20; border-radius:12px; padding:25px 25px; margin:40px 0; }
+        .help-title { font-size:24px; font-weight:800; color:#c05621; margin-bottom:15px; }
+        .help-box p { margin:0 0 16px 0; font-size:21px; text-align:justify; }
+        .help-box p { line-height:1.9; text-align:left; word-break:keep-all; }
+        .help-box .hl { font-weight:800; color:#1a202c; background:linear-gradient(transparent 58%, #fde68a 58%); padding:0 2px; }
+        .help-box .hl-key { font-weight:800; color:#c53030; background:linear-gradient(transparent 58%, #fed7d7 58%); padding:0 2px; }
+        .read-tags { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+        .rt { font-size:17px; padding:5px 12px; border-radius:20px; background:#fff; border:1px solid #fbd38d; color:#4a5568; }
+        .rt b { margin-right:4px; }
+        .rt.basic b { color:#2b6cb0; }
+        .rt.core { background:#fff5f5; border-color:#feb2b2; }
+        .rt.core b { color:#c53030; }
+        .help-theme { font-size:23px; font-weight:800; color:#1a202c; margin:4px 0 14px; padding-left:12px; border-left:5px solid #dd6b20; line-height:1.5; }
+        .src-note { font-size:15px; color:#718096; text-align:right; margin-top:5px; }
+        .listen-btn { display:inline-block; margin-left:10px; padding:2px 14px; font-size:16px; border-radius:20px; border:1px solid #3182ce; background:#ebf8ff; color:#2b6cb0; cursor:pointer; vertical-align:middle; }
+        .listen-btn.on { background:#3182ce; color:#fff; }
+        .nav-row { display:flex; justify-content:space-between; gap:10px; margin:30px 0 10px; flex-wrap:wrap; }
+        .nav-row a { flex:1; text-align:center; padding:12px; border-radius:10px; background:#edf2f7; color:#1a365d; text-decoration:none; font-weight:700; font-size:18px; }
+        .home-btn { position:fixed; right:16px; bottom:18px; z-index:50; background:#1a365d; color:#fff; text-decoration:none; font-weight:800; font-size:18px; padding:12px 20px; border-radius:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); }
+        .font-ctrl { position:fixed; left:16px; bottom:18px; z-index:50; display:flex; align-items:center; gap:4px; background:#fff; border:1px solid #cbd5e0; border-radius:30px; padding:4px; box-shadow:0 4px 12px rgba(0,0,0,0.18); font-family:inherit; }
+        .font-ctrl button { border:none; background:#edf2f7; color:#1a365d; font-weight:800; font-size:18px; width:48px; height:40px; border-radius:22px; cursor:pointer; font-family:inherit; }
+        .font-ctrl button small { font-size:14px; margin-left:1px; }
+        .font-ctrl span { font-size:13px; color:#4a5568; min-width:40px; text-align:center; }
+        .home-btn:hover { background:#2b6cb0; }
+        body { padding-bottom:70px; }
+        .slides { display:grid; grid-template-columns:1fr; gap:18px; }
+        .slide { border-radius:10px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.12); background:#fff; position:relative; cursor:zoom-in; }
+        .slide img { width:100%; display:block; }
+        .slide .no { position:absolute; top:8px; right:10px; background:rgba(26,54,93,0.85); color:#fff; font-size:14px; padding:2px 10px; border-radius:12px; }
+        .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:99; align-items:center; justify-content:center; flex-direction:column; }
+        .lightbox.show { display:flex; }
+        .lightbox img { max-width:100vw; max-height:85vh; }
+        .lightbox .bar { color:#fff; margin-top:12px; font-size:18px; display:flex; gap:20px; align-items:center; }
+        .lightbox button { font-size:20px; padding:8px 18px; border-radius:8px; border:none; background:#e2e8f0; cursor:pointer; }
+        .sheet-head { background:#ea580c; color:#fff; font-weight:800; font-size:22px; padding:8px 15px; border-radius:6px; margin:35px 0 15px; }
+        .sheet-item { font-size:21px; margin:0 0 18px 0; line-height:2.1; }
+        .blank { display:inline-block; min-width:90px; border-bottom:2px solid #1a365d; text-align:center; color:transparent; cursor:pointer; padding:0 6px; border-radius:4px; background:#f7fafc; }
+        .blank.open { color:#c53030; font-weight:800; background:#fff5f5; }
+        .think { background:#ebf8ff; border-left:8px solid #2b6cb0; border-radius:10px; padding:18px 20px; color:#1e40af; font-weight:700; font-size:21px; margin:25px 0; }
+        .think .t { color:#c53030; font-size:22px; margin-bottom:8px; }
+        .memo { width:100%; box-sizing:border-box; min-height:90px; font-size:18px; padding:10px; border:1px solid #cbd5e0; border-radius:8px; font-family:inherit; margin:6px 0 4px; }
+        .memo-note { font-size:14px; color:#a0aec0; }
+        .week-card { border:1px solid #e2e8f0; border-radius:12px; padding:20px; margin:20px 0; }
+        .week-card h3 { margin:0 0 12px; color:#1a365d; font-size:22px; }
+        .week-card a { display:block; padding:10px 14px; margin:6px 0; border-radius:8px; background:#f7fafc; color:#2d3748; text-decoration:none; font-size:19px; }
+        .week-card a.rj { background:#ebf8ff; font-weight:700; }
+        .week-card a.lj { background:#fff7ed; font-weight:700; }
+        .intro-card { background:#f7fafc; }
+        .intro-head { font-size:20px; font-weight:800; color:#1a365d; margin-bottom:10px; word-break:keep-all; line-height:1.5; }
+        .week-card summary { font-size:21px; font-weight:800; color:#1a365d; cursor:pointer; padding:4px 0; }
+        .week-card[open] summary { margin-bottom:10px; }
+        .week-card a.off { color:#a0aec0; font-weight:400; }
+        .week-card a.off small { font-size:14px; }
+        .week-card a.vid { background:#fff5f5; color:#9b2c2c; font-weight:700; border:1px solid #fed7d7; }
+        .vid-ic { display:inline-block; background:#e53e3e; color:#fff; border-radius:6px; font-size:13px; padding:1px 7px; margin-right:4px; vertical-align:middle; }
+
+        /* ===== 화면 크기 자동 맞춤 (휴대폰 · 태블릿 · PC) ===== */
+        html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+        img { max-width:100%; height:auto; }
+        .verse, .help-box p, .sheet-item, .closing-words, .intro-text, .help-title, .help-theme, .hymn-pick, .think { word-break:keep-all; overflow-wrap:break-word; }
+        .verse { text-align:left; padding-left:44px; text-indent:-44px; }
+        .verse-num { text-indent:0; }
+        /* 휴대폰 (세로) */
+        @media (max-width: 600px) {
+            body { padding:0; font-size:18px; }
+            .container { border-radius:0; box-shadow:none; padding:18px 14px 30px; }
+            .header-section { padding:26px 14px; border-radius:12px; }
+            .header-section h1 { font-size:23px; }
+            .chapter-title { font-size:22px; }
+            .verse { font-size:19px; line-height:1.85; }
+            .help-box { padding:18px 16px; margin:28px 0; border-left-width:6px; }
+            .help-title { font-size:21px; }
+            .help-box p { font-size:19px; }
+            .sheet-item, .think { font-size:19px; }
+            .sheet-head { font-size:20px; }
+            .home-btn { font-size:16px; padding:10px 16px; right:12px; bottom:14px; }
+        }
+        /* 작은 휴대폰 */
+        @media (max-width: 360px) {
+            .verse, .help-box p, .sheet-item { font-size:18px; }
+            .header-section h1 { font-size:21px; }
+        }
+        /* 태블릿 (갤럭시탭 · 아이패드) */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body { padding:20px 16px; }
+            .container { max-width:none; padding:36px 40px; }
+            .verse { font-size:23px; line-height:1.95; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+        /* PC · 태블릿 가로 */
+        @media (min-width: 1025px) {
+            .container { max-width:960px; padding:44px 56px; }
+            .verse { font-size:23px; }
+            .help-box p { font-size:22px; }
+            .slides { grid-template-columns:1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+<style>
+    .tt-sec { font-size:16px; color:#1a365d; margin:26px 0 8px; }
+    .tt-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; border:1px solid #cfcfcf; border-radius:6px; }
+    .tt { border-collapse:collapse; width:100%; min-width:760px; font-size:14px; text-align:center; background:#fff; }
+    .tt th, .tt td { border:1px solid #d6d6d6; padding:7px 4px; white-space:nowrap; }
+    .tt thead th { background:#dedede; color:#222; font-weight:800; }
+    .tt th.wk { color:#fff; font-weight:800; position:sticky; left:0; z-index:1; min-width:46px; }
+    .tt th.wk a { color:#fff; text-decoration:none; }
+    .tt td.bk { background:#ececec; }
+    .tt td a { color:#222; text-decoration:none; display:block; }
+    .tt td a:hover, .tt td a:active { color:#c53030; text-decoration:underline; }
+    .tt-note { font-size:14px; color:#555; line-height:1.7; margin:6px 0 0; word-break:keep-all; }
+</style>
+    <div class="header-section">
+        <h1>리딩지저스 45주 성경통독표</h1>
+        <p class="series" style="margin:10px 0 0">READING JESUS · LIVING JESUS</p>
+    </div>
+    <p class="tt-note">· 주차(1주, 2주…)를 누르면 그 주의 <b>개관</b>으로, 각 일차 칸을 누르면 <b>그날의 말씀</b>으로 이동합니다.<br>· 휴대폰에서는 표를 옆으로 밀어서 보세요.</p>
+<h3 class="tt-sec">· 리딩지저스 1권 - 2권 (창세기 - 에스더)</h3><div class="tt-wrap"><table class="tt"><thead><tr><th></th><th>교재·영상</th><th>성경</th><th>1일차</th><th>2일차</th><th>3일차</th><th>4일차</th><th>5일차</th><th>6일차</th></tr></thead><tbody>
+<tr><th class="wk" style="background:#4a1f2e">인트로</th><td>1권 도입</td><td class="bk"><a href="https://youtu.be/obvBe-eO498" target="_blank" rel="noopener">구약개관</a></td><td colspan="6">45주 성경통독을 시작하기 전에 구약개관을 먼저 읽거나 시청하세요.</td></tr>
+<tr><th class="wk" style="background:#4a1f2e"><a href="RJ01W.html">1주</a></th><td>1권 1강</td><td class="bk">창세기1</td><td><a href="G001G0104.html">창 1-4</a></td><td><a href="G002G0508.html">창 5-8</a></td><td><a href="G003G0912.html">창 9-12</a></td><td><a href="G004G1316.html">창 13-16</a></td><td><a href="G005G1720.html">창 17-20</a></td><td><a href="G006G2124.html">창 21-24</a></td></tr>
+<tr><th class="wk" style="background:#4a1f2e"><a href="RJ02W.html">2주</a></th><td>1권 2강</td><td class="bk">창세기2</td><td><a href="G007G2528.html">창 25-28</a></td><td><a href="G008G2932.html">창 29-32</a></td><td><a href="G009G3336.html">창 33-36</a></td><td><a href="G010G3740.html">창 37-40</a></td><td><a href="G011G4145.html">창 41-45</a></td><td><a href="G012G4650.html">창 46-50</a></td></tr>
+<tr><th class="wk" style="background:#4a1f2e"><a href="RJ03W.html">3주</a></th><td>1권 3강</td><td class="bk">출애굽기</td><td><a href="G013E0106.html">출 1-6</a></td><td><a href="G014E0712.html">출 7-12</a></td><td><a href="G015E1319.html">출 13-19</a></td><td><a href="G016E2026.html">출 20-26</a></td><td><a href="G017E2733.html">출 27-33</a></td><td><a href="G018E3440.html">출 34-40</a></td></tr>
+<tr><th class="wk" style="background:#4a1f2e"><a href="RJ04W.html">4주</a></th><td>1권 4강</td><td class="bk">레위기</td><td><a href="G019R0105.html">레 1-5</a></td><td><a href="G020R0610.html">레 6-10</a></td><td><a href="G021R1115.html">레 11-15</a></td><td><a href="G022R1620.html">레 16-20</a></td><td><a href="G023R2125.html">레 21-25</a></td><td><a href="G024R2627.html">레 26-27</a></td></tr>
+<tr><th class="wk" style="background:#4a1f2e"><a href="RJ05W.html">5주</a></th><td>1권 5강</td><td class="bk">민수기</td><td><a href="G025N0106.html">민 1-6</a></td><td><a href="G026N0712.html">민 7-12</a></td><td><a href="G027N1318.html">민 13-18</a></td><td><a href="G028N1924.html">민 19-24</a></td><td><a href="G029N2530.html">민 25-30</a></td><td><a href="G030N3136.html">민 31-36</a></td></tr>
+<tr><th class="wk" style="background:#4a1f2e"><a href="RJ06W.html">6주</a></th><td>1권 6강</td><td class="bk">신명기</td><td><a href="G031D0106.html">신 1-6</a></td><td><a href="G032D0712.html">신 7-12</a></td><td><a href="G033D1318.html">신 13-18</a></td><td><a href="G034D1924.html">신 19-24</a></td><td><a href="G035D2529.html">신 25-29</a></td><td><a href="G036D3034.html">신 30-34</a></td></tr>
+<tr><th class="wk" style="background:#4a1f2e"><a href="RJ07W.html">7주</a></th><td>1권 7강</td><td class="bk">여호수아</td><td><a href="G037J0104.html">수 1-4</a></td><td><a href="G038J0508.html">수 5-8</a></td><td><a href="G039J0912.html">수 9-12</a></td><td><a href="G040J1316.html">수 13-16</a></td><td><a href="G041J1720.html">수 17-20</a></td><td><a href="G042J2124.html">수 21-24</a></td></tr>
+<tr><th class="wk" style="background:#2f3d27"><a href="RJ08W.html">8주</a></th><td>2권 1강</td><td class="bk">사사기</td><td><a href="G043J0104.html">삿 1-4</a></td><td><a href="G044J0508.html">삿 5-8</a></td><td><a href="G045J0912.html">삿 9-12</a></td><td><a href="G046J1316.html">삿 13-16</a></td><td><a href="G047J1721.html">삿 17-21</a></td><td><a href="G048R0104.html">룻 1-4</a></td></tr>
+<tr><th class="wk" style="background:#2f3d27"><a href="RJ09W.html">9주</a></th><td>2권 2강</td><td class="bk">사무엘상·하1</td><td><a href="G049S0105.html">삼상 1-5</a></td><td><a href="G050S0610.html">삼상 6-10</a></td><td><a href="G051S1115.html">삼상 11-15</a></td><td><a href="G052S1620.html">삼상 16-20</a></td><td><a href="G053S2125.html">삼상 21-25</a></td><td><a href="G054S2631.html">삼상 26-31</a></td></tr>
+<tr><th class="wk" style="background:#2f3d27"><a href="RJ10W.html">10주</a></th><td>2권 3강</td><td class="bk">사무엘상·하2</td><td><a href="G055S0104.html">삼하 1-4</a></td><td><a href="G056S0508.html">삼하 5-8</a></td><td><a href="G057S0912.html">삼하 9-12</a></td><td><a href="G058S1316.html">삼하 13-16</a></td><td><a href="G059S1720.html">삼하 17-20</a></td><td><a href="G060S2124.html">삼하 21-24</a></td></tr>
+<tr><th class="wk" style="background:#2f3d27"><a href="RJ11W.html">11주</a></th><td rowspan="2">2권 4강</td><td class="bk" rowspan="2">열왕기상·하</td><td><a href="G061K0104.html">왕상 1-4</a></td><td><a href="G062K0507.html">왕상 5-7</a></td><td><a href="G063K0810.html">왕상 8-10</a></td><td><a href="G064K1114.html">왕상 11-14</a></td><td><a href="G065K1518.html">왕상 15-18</a></td><td><a href="G066K1922.html">왕상 19-22</a></td></tr>
+<tr><th class="wk" style="background:#2f3d27"><a href="RJ12W.html">12주</a></th><td><a href="G067K0104.html">왕하 1-4</a></td><td><a href="G068K0508.html">왕하 5-8</a></td><td><a href="G069K0912.html">왕하 9-12</a></td><td><a href="G070K1316.html">왕하 13-16</a></td><td><a href="G071K1720.html">왕하 17-20</a></td><td><a href="G072K2125.html">왕하 21-25</a></td></tr>
+<tr><th class="wk" style="background:#2f3d27"><a href="RJ13W.html">13주</a></th><td>2권 5강</td><td class="bk">역대상·하</td><td><a href="G073C0105.html">대상 1-5</a></td><td><a href="G074C0610.html">대상 6-10</a></td><td><a href="G075C1115.html">대상 11-15</a></td><td><a href="G076C1620.html">대상 16-20</a></td><td><a href="G077C2125.html">대상 21-25</a></td><td><a href="G078C2629.html">대상 26-29</a></td></tr>
+<tr><th class="wk" style="background:#2f3d27"><a href="RJ14W.html">14주</a></th><td>2권 6강</td><td class="bk">유배기</td><td><a href="G079C0106.html">대하 1-6</a></td><td><a href="G080C0712.html">대하 7-12</a></td><td><a href="G081C1318.html">대하 13-18</a></td><td><a href="G082C1924.html">대하 19-24</a></td><td><a href="G083C2530.html">대하 25-30</a></td><td><a href="G084C3136.html">대하 31-36</a></td></tr>
+<tr><th class="wk" style="background:#2f3d27"><a href="RJ15W.html">15주</a></th><td>2권 7강</td><td class="bk">에스라·느헤미야·에스더</td><td><a href="G085E0105.html">스 1-5</a></td><td><a href="G086E0610.html">스 6-10</a></td><td><a href="G087N0106.html">느 1-6</a></td><td><a href="G088N0713.html">느 7-13</a></td><td><a href="G089E0105.html">에 1-5</a></td><td><a href="G090E0610.html">에 6-10</a></td></tr>
+</tbody></table></div>
+<h3 class="tt-sec">· 리딩지저스 3권 - 4권 (욥기 - 말라기)</h3><div class="tt-wrap"><table class="tt"><thead><tr><th></th><th>교재·영상</th><th>성경</th><th>1일차</th><th>2일차</th><th>3일차</th><th>4일차</th><th>5일차</th><th>6일차</th></tr></thead><tbody>
+<tr><th class="wk" style="background:#b08433"><a href="RJ16W.html">16주</a></th><td>3권 1강</td><td class="bk">욥기</td><td><a href="G091J0107.html">욥 1-7</a></td><td><a href="G092J0814.html">욥 8-14</a></td><td><a href="G093J1521.html">욥 15-21</a></td><td><a href="G094J2228.html">욥 22-28</a></td><td><a href="G095J2935.html">욥 29-35</a></td><td><a href="G096J3642.html">욥 36-42</a></td></tr>
+<tr><th class="wk" style="background:#b08433"><a href="RJ17W.html">17주</a></th><td>3권 2강</td><td class="bk">시편1</td><td><a href="G097P0106.html">시 1-6</a></td><td><a href="G098P0712.html">시 7-12</a></td><td><a href="G099P1318.html">시 13-18</a></td><td><a href="G100P1924.html">시 19-24</a></td><td><a href="G101P2530.html">시 25-30</a></td><td><a href="G102P3136.html">시 31-36</a></td></tr>
+<tr><th class="wk" style="background:#b08433"><a href="RJ18W.html">18주</a></th><td>3권 3강</td><td class="bk">시편2</td><td><a href="G103P3742.html">시 37-42</a></td><td><a href="G104P4348.html">시 43-48</a></td><td><a href="G105P4954.html">시 49-54</a></td><td><a href="G106P5560.html">시 55-60</a></td><td><a href="G107P6166.html">시 61-66</a></td><td><a href="G108P6772.html">시 67-72</a></td></tr>
+<tr><th class="wk" style="background:#b08433"><a href="RJ19W.html">19주</a></th><td>3권 4강</td><td class="bk">시편3</td><td><a href="G109P7378.html">시 73-78</a></td><td><a href="G110P7984.html">시 79-84</a></td><td><a href="G111P8590.html">시 85-90</a></td><td><a href="G112P9196.html">시 91-96</a></td><td><a href="G113P97102.html">시 97-102</a></td><td><a href="G114P103109.html">시 103-109</a></td></tr>
+<tr><th class="wk" style="background:#b08433"><a href="RJ20W.html">20주</a></th><td>3권 5강</td><td class="bk">시편4</td><td><a href="G115P110115.html">시 110-115</a></td><td><a href="G116P116120.html">시 116-120</a></td><td><a href="G117P121125.html">시 121-125</a></td><td><a href="G118P126130.html">시 126-130</a></td><td><a href="G119P131140.html">시 131-140</a></td><td><a href="G120P141150.html">시 141-150</a></td></tr>
+<tr><th class="wk" style="background:#b08433"><a href="RJ21W.html">21주</a></th><td>3권 6강</td><td class="bk">잠언</td><td><a href="G121P0105.html">잠 1-5</a></td><td><a href="G122P0610.html">잠 6-10</a></td><td><a href="G123P1115.html">잠 11-15</a></td><td><a href="G124P1620.html">잠 16-20</a></td><td><a href="G125P2125.html">잠 21-25</a></td><td><a href="G126P2631.html">잠 26-31</a></td></tr>
+<tr><th class="wk" style="background:#b08433"><a href="RJ22W.html">22주</a></th><td>3권 7강</td><td class="bk">전도서·아가</td><td><a href="G127E0103.html">전 1-3</a></td><td><a href="G128E0406.html">전 4-6</a></td><td><a href="G129E0709.html">전 7-9</a></td><td><a href="G130E1012.html">전 10-12</a></td><td><a href="G131S0104.html">아 1-4</a></td><td><a href="G132S0508.html">아 5-8</a></td></tr>
+<tr><th class="wk" style="background:#22396b"><a href="RJ23W.html">23주</a></th><td rowspan="2">4권 1강</td><td class="bk" rowspan="2">이사야</td><td><a href="G133I0105.html">사 1-5</a></td><td><a href="G134I0610.html">사 6-10</a></td><td><a href="G135I1115.html">사 11-15</a></td><td><a href="G136I1620.html">사 16-20</a></td><td><a href="G137I2125.html">사 21-25</a></td><td><a href="G138I2630.html">사 26-30</a></td></tr>
+<tr><th class="wk" style="background:#22396b"><a href="RJ24W.html">24주</a></th><td><a href="G139I3136.html">사 31-36</a></td><td><a href="G140I3742.html">사 37-42</a></td><td><a href="G141I4348.html">사 43-48</a></td><td><a href="G142I4954.html">사 49-54</a></td><td><a href="G143I5560.html">사 55-60</a></td><td><a href="G144I6166.html">사 61-66</a></td></tr>
+<tr><th class="wk" style="background:#22396b"><a href="RJ25W.html">25주</a></th><td rowspan="2">4권 2강</td><td class="bk" rowspan="2">예레미야</td><td><a href="G145J0105.html">렘 1-5</a></td><td><a href="G146J0610.html">렘 6-10</a></td><td><a href="G147J1115.html">렘 11-15</a></td><td><a href="G148J1620.html">렘 16-20</a></td><td><a href="G149J2125.html">렘 21-25</a></td><td><a href="G150J2630.html">렘 26-30</a></td></tr>
+<tr><th class="wk" style="background:#22396b"><a href="RJ26W.html">26주</a></th><td><a href="G151J3135.html">렘 31-35</a></td><td><a href="G152J3640.html">렘 36-40</a></td><td><a href="G153J4145.html">렘 41-45</a></td><td><a href="G154J4650.html">렘 46-50</a></td><td><a href="G155J5152.html">렘 51-52</a></td><td><a href="G156J0105.html">애 1-5</a></td></tr>
+<tr><th class="wk" style="background:#22396b"><a href="RJ27W.html">27주</a></th><td rowspan="2">4권 3강</td><td class="bk" rowspan="2">에스겔</td><td><a href="G157E0104.html">겔 1-4</a></td><td><a href="G158E0508.html">겔 5-8</a></td><td><a href="G159E0912.html">겔 9-12</a></td><td><a href="G160E1316.html">겔 13-16</a></td><td><a href="G161E1720.html">겔 17-20</a></td><td><a href="G162E2124.html">겔 21-24</a></td></tr>
+<tr><th class="wk" style="background:#22396b"><a href="RJ28W.html">28주</a></th><td><a href="G163E2528.html">겔 25-28</a></td><td><a href="G164E2932.html">겔 29-32</a></td><td><a href="G165E3336.html">겔 33-36</a></td><td><a href="G166E3740.html">겔 37-40</a></td><td><a href="G167E4144.html">겔 41-44</a></td><td><a href="G168E4548.html">겔 45-48</a></td></tr>
+<tr><th class="wk" style="background:#22396b"><a href="RJ29W.html">29주</a></th><td>4권 4강</td><td class="bk">다니엘</td><td><a href="G169D0104.html">단 1-4</a></td><td><a href="G170D0508.html">단 5-8</a></td><td><a href="G171D0912.html">단 9-12</a></td><td><a href="G172H0105.html">호 1-5</a></td><td><a href="G173H0610.html">호 6-10</a></td><td><a href="G174H1114.html">호 11-14</a></td></tr>
+<tr><th class="wk" style="background:#22396b"><a href="RJ30W.html">30주</a></th><td rowspan="2">4권 5강</td><td class="bk" rowspan="2">소선지서</td><td><a href="G175J0103.html">욜 1-암 3</a></td><td><a href="G176A0409.html">암 4-9</a></td><td><a href="G177O0104.html">옵 1-욘 4</a></td><td><a href="G178M0107.html">미 1-7</a></td><td><a href="G179N0103.html">나 1-합 3</a></td><td><a href="G180Z0103.html">습 1-3</a></td></tr>
+<tr><th class="wk" style="background:#22396b"><a href="RJ31W.html">31주</a></th><td><a href="G181H0102.html">학 1-2</a></td><td><a href="G182Z0105.html">슥 1-5</a></td><td><a href="G183Z0610.html">슥 6-10</a></td><td><a href="G184Z1114.html">슥 11-14</a></td><td><a href="G185M0102.html">말 1-2</a></td><td><a href="G186M0304.html">말 3-4</a></td></tr>
+</tbody></table></div>
+<h3 class="tt-sec">· 리딩지저스 5권 - 6권 (마태복음 - 요한계시록)</h3><div class="tt-wrap"><table class="tt"><thead><tr><th></th><th>교재·영상</th><th>성경</th><th>1일차</th><th>2일차</th><th>3일차</th><th>4일차</th><th>5일차</th><th>6일차</th></tr></thead><tbody>
+<tr><th class="wk" style="background:#3e2d5c"><a href="RJ32W.html">32주</a></th><td>5권 1강</td><td class="bk">복음서1</td><td><a href="G187M0103.html">마 1-3</a></td><td><a href="G188M0406.html">마 4-6</a></td><td><a href="G189M0709.html">마 7-9</a></td><td><a href="G190M1012.html">마 10-12</a></td><td><a href="G191M1315.html">마 13-15</a></td><td><a href="G192M1618.html">마 16-18</a></td></tr>
+<tr><th class="wk" style="background:#3e2d5c"><a href="RJ33W.html">33주</a></th><td>5권 2강</td><td class="bk">복음서2</td><td><a href="G193M1921.html">마 19-21</a></td><td><a href="G194M2224.html">마 22-24</a></td><td><a href="G195M2528.html">마 25-28</a></td><td><a href="G196M0105.html">막 1-5</a></td><td><a href="G197M0610.html">막 6-10</a></td><td><a href="G198M1116.html">막 11-16</a></td></tr>
+<tr><th class="wk" style="background:#3e2d5c"><a href="RJ34W.html">34주</a></th><td>5권 3강</td><td class="bk">복음서3</td><td><a href="G199L0104.html">눅 1-4</a></td><td><a href="G200L0508.html">눅 5-8</a></td><td><a href="G201L0912.html">눅 9-12</a></td><td><a href="G202L1316.html">눅 13-16</a></td><td><a href="G203L1720.html">눅 17-20</a></td><td><a href="G204L2124.html">눅 21-24</a></td></tr>
+<tr><th class="wk" style="background:#3e2d5c"><a href="RJ35W.html">35주</a></th><td>5권 4강</td><td class="bk">복음서4</td><td><a href="G205J0104.html">요 1-4</a></td><td><a href="G206J0508.html">요 5-8</a></td><td><a href="G207J0912.html">요 9-12</a></td><td><a href="G208J1316.html">요 13-16</a></td><td><a href="G209J1719.html">요 17-19</a></td><td><a href="G210J2021.html">요 20-21</a></td></tr>
+<tr><th class="wk" style="background:#3e2d5c"><a href="RJ36W.html">36주</a></th><td>5권 5강</td><td class="bk">사도행전1</td><td><a href="G211A0103.html">행 1-3</a></td><td><a href="G212A0405.html">행 4-5</a></td><td><a href="G213A0608.html">행 6-8</a></td><td><a href="G214A0910.html">행 9-10</a></td><td><a href="G215A1113.html">행 11-13</a></td><td><a href="G216A1415.html">행 14-15</a></td></tr>
+<tr><th class="wk" style="background:#3e2d5c"><a href="RJ37W.html">37주</a></th><td>5권 6강</td><td class="bk">사도행전2</td><td><a href="G217A1618.html">행 16-18</a></td><td><a href="G218A1920.html">행 19-20</a></td><td><a href="G219A2122.html">행 21-22</a></td><td><a href="G220A2324.html">행 23-24</a></td><td><a href="G221A2526.html">행 25-26</a></td><td><a href="G222A2728.html">행 27-28</a></td></tr>
+<tr><th class="wk" style="background:#3e2d5c"><a href="RJ38W.html">38주</a></th><td>5권 7강</td><td class="bk">로마서</td><td><a href="G223R0103.html">롬 1-3</a></td><td><a href="G224R0406.html">롬 4-6</a></td><td><a href="G225R0708.html">롬 7-8</a></td><td><a href="G226R0911.html">롬 9-11</a></td><td><a href="G227R1214.html">롬 12-14</a></td><td><a href="G228R1516.html">롬 15-16</a></td></tr>
+<tr><th class="wk" style="background:#1f5252"><a href="RJ39W.html">39주</a></th><td>6권 1강</td><td class="bk">바울 서신1</td><td><a href="G229C0104.html">고전 1-4</a></td><td><a href="G230C0508.html">고전 5-8</a></td><td><a href="G231C0912.html">고전 9-12</a></td><td><a href="G232C1316.html">고전 13-16</a></td><td><a href="G233C0103.html">고후 1-3</a></td><td><a href="G234C0406.html">고후 4-6</a></td></tr>
+<tr><th class="wk" style="background:#1f5252"><a href="RJ40W.html">40주</a></th><td>6권 2강</td><td class="bk">바울 서신2</td><td><a href="G235C0709.html">고후 7-9</a></td><td><a href="G236C1013.html">고후 10-13</a></td><td><a href="G237G0106.html">갈 1-6</a></td><td><a href="G238E0103.html">엡 1-3</a></td><td><a href="G239E0406.html">엡 4-6</a></td><td><a href="G240B0104.html">빌 1-4</a></td></tr>
+<tr><th class="wk" style="background:#1f5252"><a href="RJ41W.html">41주</a></th><td>6권 3강</td><td class="bk">바울 서신3</td><td><a href="G241G0104.html">골 1-4</a></td><td><a href="G242D0105.html">살전 1-5</a></td><td><a href="G243D0103.html">살후 1-3</a></td><td><a href="G244D0106.html">딤전 1-6</a></td><td><a href="G245D0104.html">딤후 1-4</a></td><td><a href="G246D0101.html">딛-몬</a></td></tr>
+<tr><th class="wk" style="background:#1f5252"><a href="RJ42W.html">42주</a></th><td>6권 4강</td><td class="bk">일반 서신1(히브리서)</td><td><a href="G247H0103.html">히 1-3</a></td><td><a href="G248H0406.html">히 4-6</a></td><td><a href="G249H0709.html">히 7-9</a></td><td><a href="G250H1013.html">히 10-13</a></td><td><a href="G251J0103.html">약 1-3</a></td><td><a href="G252J0405.html">약 4-5</a></td></tr>
+<tr><th class="wk" style="background:#1f5252"><a href="RJ43W.html">43주</a></th><td>6권 5강</td><td class="bk">일반 서신2(요한일서)</td><td><a href="G253P0105.html">벧전 1-5</a></td><td><a href="G254P0103.html">벧후 1-3</a></td><td><a href="G255J0103.html">요일 1-3</a></td><td><a href="G256J0405.html">요일 4-5</a></td><td><a href="G257J0101.html">요이-요삼</a></td><td><a href="G258Y0101.html">유다서</a></td></tr>
+<tr><th class="wk" style="background:#1f5252"><a href="RJ44W.html">44주</a></th><td>6권 6강</td><td class="bk">요한계시록1</td><td><a href="G259R0101.html">계 1</a></td><td><a href="G260R0203.html">계 2-3</a></td><td><a href="G261R0405.html">계 4-5</a></td><td><a href="G262R0607.html">계 6-7</a></td><td><a href="G263R0809.html">계 8-9</a></td><td><a href="G264R1011.html">계 10-11</a></td></tr>
+<tr><th class="wk" style="background:#1f5252"><a href="RJ45W.html">45주</a></th><td>6권 7강</td><td class="bk">요한계시록2</td><td><a href="G265R1213.html">계 12-13</a></td><td><a href="G266R1415.html">계 14-15</a></td><td><a href="G267R1617.html">계 16-17</a></td><td><a href="G268R1819.html">계 18-19</a></td><td><a href="G269R2021.html">계 20-21</a></td><td><a href="G270R2222.html">계 22</a></td></tr>
+</tbody></table></div>
+    <div class="footer">
+        &copy; 예수님을 읽다, 예수님을 살다 · 정재학 목사
+    </div>
+</div>
+<a class="home-btn" href="index.html">☰ 목록</a>
+<div class="font-ctrl" aria-label="글자 크기">
+    <button type="button" onclick="fontStep(-1)" aria-label="글자 작게">가<small>−</small></button>
+    <span id="fontLv">100%</span>
+    <button type="button" onclick="fontStep(1)" aria-label="글자 크게">가<small>+</small></button>
+</div>
+<script>
+// 글자 크기: 이 기기에 저장되어 다음에 열어도 유지됩니다
+(function(){
+  var LV=[0.85,1,1.15,1.3,1.5], KEY='rj-font', c=document.querySelector('.container');
+  var i=parseInt(localStorage.getItem(KEY)||'1',10); if(!(i>=0&&i<LV.length)) i=1;
+  function apply(){ c.style.zoom=LV[i]; document.getElementById('fontLv').textContent=Math.round(LV[i]*100)+'%'; }
+  window.fontStep=function(d){ i=Math.max(0,Math.min(LV.length-1,i+d)); localStorage.setItem(KEY,i); apply(); };
+  apply();
+})();
+</script>
+
+</body>
+</html>
